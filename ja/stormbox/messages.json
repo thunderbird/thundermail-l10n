@@ -98,8 +98,6 @@
     "identities": "差出人情報",
     "trash": "ごみ箱",
     "allContacts": "すべての連絡先",
-    "addIdentity": "差出人情報を追加",
-    "addContact": "連絡先を追加",
     "noMatches": "一致する項目はありません。",
     "noIdentitiesYet": "差出人情報はまだありません。",
     "trashIsEmpty": "ごみ箱は空です。",
@@ -385,8 +383,8 @@
     "replyAll": "全員に返信",
     "forward": "転送",
     "tags": "タグ",
-    "viewThisMessageInDarkMode": "このメッセージをダークモードで表示",
-    "viewThisMessageInLightMode": "このメッセージをライトモードで表示",
+    "viewMessageInDarkMode": "メッセージをダークモードで表示します",
+    "viewMessageInLightMode": "メッセージをライトモードで表示します",
     "canceling": "キャンセル中…",
     "cancelSend": "送信をキャンセル",
     "messageHeader": "メッセージヘッダー",
@@ -495,8 +493,6 @@
     "theTimeZoneCouldNotBeSyncedTryAgain": "タイムゾーンを同期できませんでした。もう一度お試しください。",
     "chooseADateAndTime": "日時を選択",
     "currentTimeZone": "現在のタイムゾーン: {zone}",
-    "closeScheduleDialog": "送信予約画面を閉じる",
-    "close": "閉じる",
     "sendDateAndTime": "送信日時",
     "timeZone": "タイムゾーン",
     "timeZone2": "タイムゾーン: {value1}",
@@ -614,7 +610,6 @@
     "thisIsAlreadyTheDefaultAddressBook": "これはすでに既定のアドレス帳です。",
     "cancel": "キャンセル",
     "saving": "保存しています…",
-    "saveAddressBook": "アドレス帳を保存",
     "personal": "個人用",
     "theMailServerDoesNotAllowThisAddressBook": "メールサーバーはこのアドレス帳の編集を許可していません。",
     "notSet": "(未設定)",
@@ -666,8 +661,7 @@
     "optional": "任意",
     "emailIsOptional": "メールアドレスは任意です。",
     "cancel": "キャンセル",
-    "saving": "保存しています…",
-    "saveContact": "連絡先を保存"
+    "saving": "保存しています…"
   },
   "contactDetailsView": {
     "noName": "(名前なし)",
@@ -759,7 +753,7 @@
     "thisAddressBookCannotAcceptThoseContacts": "このアドレス帳にはこれらの連絡先を移動できません",
     "chooseADifferentWritableAddressBook": "書き込み可能な別のアドレス帳を選んでください",
     "addressBooks": "アドレス帳",
-    "createAddressBook": "アドレス帳を作成",
+    "addAddressBook": "アドレス帳を追加します",
     "newContact": "新しい連絡先",
     "allContacts": "すべての連絡先",
     "manage": "管理",
@@ -767,7 +761,8 @@
     "trash": "ごみ箱",
     "personal": "個人用",
     "moveHere": "ここに移動",
-    "movingContactToPlural": "{count} 件の連絡先を {addressBook} に移動中"
+    "movingContactToPlural": "{count} 件の連絡先を {addressBook} に移動中",
+    "createNewContact": "新しい連絡先を作成します"
   },
   "directoryList": {
     "noAddressBook": "アドレス帳なし",
@@ -796,7 +791,9 @@
     "trashedContact": "ごみ箱の連絡先",
     "identities": "差出人情報",
     "identity": "差出人情報",
-    "contactItem": "連絡先"
+    "contactItem": "連絡先",
+    "newIdentity": "新しい差出人情報",
+    "createNewIdentity": "新しい差出人情報を作成します"
   },
   "identityAddressRepeater": {
     "replyToAddresses": "返信先アドレス",
@@ -834,7 +831,6 @@
     "hTMLAndPlainTextMustEachBeUnder2": "HTML とプレーンテキストは、それぞれ 2,048 バイト未満にしてください。",
     "cancel": "キャンセル",
     "saving": "保存しています…",
-    "saveIdentity": "差出人情報を保存",
     "emailAddress": "メールアドレス",
     "replyToAddresses": "返信先アドレス",
     "notSet": "(未設定)",
@@ -880,7 +876,6 @@
     "newMessage": "新しいメッセージ",
     "quickFilter": "クイックフィルター",
     "settings": "設定",
-    "closeSettings": "設定を閉じる",
     "keyboardShortcuts": "キーボードショートカット",
     "followSystemTheme": "システムのテーマを使用",
     "matchYourDeviceSLightOrDarkSettingOff": "端末のライトモードまたはダークモードに合わせます。オフにすると、上部のバーにモードを切り替えるボタンが表示されます。",
@@ -955,8 +950,7 @@
     "movedDown": "{name} を下に移動しました。現在、全 {total} 個中 {position} 番目です。"
   },
   "tagManagerDialog": {
-    "tags": "タグ",
-    "closeTags": "タグの管理画面を閉じる"
+    "tags": "タグ"
   },
   "featureSpotlightScripts": {
     "weekendPlans": "週末の予定",
@@ -1499,7 +1493,9 @@
     "mebibytes": "MiB",
     "progressTitle": "{label}…",
     "unnamedFolder": "(名前なし)",
-    "attachment": "添付ファイル"
+    "attachment": "添付ファイル",
+    "close": "閉じる",
+    "save": "保存"
   },
   "storageUsageBar": {
     "of": "{value2} の {value1}%"

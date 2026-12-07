@@ -98,8 +98,6 @@
     "identities": "Identitäten",
     "trash": "Papierkorb",
     "allContacts": "Alle Kontakte",
-    "addIdentity": "Identität hinzufügen",
-    "addContact": "Kontakt hinzufügen",
     "noMatches": "Keine Treffer.",
     "noIdentitiesYet": "Noch keine Identitäten vorhanden.",
     "trashIsEmpty": "Der Papierkorb ist leer.",
@@ -385,8 +383,8 @@
     "replyAll": "Allen antworten",
     "forward": "Weiterleiten",
     "tags": "Schlagwörter",
-    "viewThisMessageInDarkMode": "Diese Nachricht im dunklen Modus anzeigen",
-    "viewThisMessageInLightMode": "Diese Nachricht im hellen Modus anzeigen",
+    "viewMessageInDarkMode": "Nachricht im Dunkelmodus anzeigen",
+    "viewMessageInLightMode": "Nachricht im hellen Modus anzeigen",
     "canceling": "Wird abgebrochen…",
     "cancelSend": "Versand abbrechen",
     "messageHeader": "Nachrichtenkopf",
@@ -495,8 +493,6 @@
     "theTimeZoneCouldNotBeSyncedTryAgain": "Die Zeitzone konnte nicht synchronisiert werden. Versuchen Sie es erneut.",
     "chooseADateAndTime": "Datum und Uhrzeit auswählen",
     "currentTimeZone": "Aktuelle Zeitzone: {zone}",
-    "closeScheduleDialog": "Dialog zur Sendeplanung schließen",
-    "close": "Schließen",
     "sendDateAndTime": "Sendedatum und Uhrzeit",
     "timeZone": "Zeitzone",
     "timeZone2": "Zeitzone: {value1}",
@@ -614,7 +610,6 @@
     "thisIsAlreadyTheDefaultAddressBook": "Dies ist bereits das Standardadressbuch.",
     "cancel": "Abbrechen",
     "saving": "Wird gespeichert…",
-    "saveAddressBook": "Adressbuch speichern",
     "personal": "Persönlich",
     "theMailServerDoesNotAllowThisAddressBook": "Der Mailserver erlaubt es nicht, dieses Adressbuch zu bearbeiten.",
     "notSet": "(nicht festgelegt)",
@@ -666,8 +661,7 @@
     "optional": "Optional",
     "emailIsOptional": "Die E-Mail-Adresse ist optional.",
     "cancel": "Abbrechen",
-    "saving": "Wird gespeichert…",
-    "saveContact": "Kontakt speichern"
+    "saving": "Wird gespeichert…"
   },
   "contactDetailsView": {
     "noName": "(kein Name)",
@@ -759,7 +753,7 @@
     "thisAddressBookCannotAcceptThoseContacts": "Dieses Adressbuch kann diese Kontakte nicht aufnehmen.",
     "chooseADifferentWritableAddressBook": "Wählen Sie ein anderes beschreibbares Adressbuch.",
     "addressBooks": "Adressbücher",
-    "createAddressBook": "Adressbuch erstellen",
+    "addAddressBook": "Adressbuch hinzufügen",
     "newContact": "Neuer Kontakt",
     "allContacts": "Alle Kontakte",
     "manage": "Verwalten",
@@ -767,7 +761,8 @@
     "trash": "Papierkorb",
     "personal": "Persönlich",
     "moveHere": "Hierher verschieben",
-    "movingContactToPlural": "{count} Kontakt wird nach {addressBook} verschoben | {count} Kontakte werden nach {addressBook} verschoben"
+    "movingContactToPlural": "{count} Kontakt wird nach {addressBook} verschoben | {count} Kontakte werden nach {addressBook} verschoben",
+    "createNewContact": "Neuen Kontakt anlegen"
   },
   "directoryList": {
     "noAddressBook": "Kein Adressbuch",
@@ -796,7 +791,9 @@
     "trashedContact": "Kontakt im Papierkorb",
     "identities": "Identitäten",
     "identity": "Identität",
-    "contactItem": "Kontakt"
+    "contactItem": "Kontakt",
+    "newIdentity": "Neue Identität",
+    "createNewIdentity": "Neue Identität erstellen"
   },
   "identityAddressRepeater": {
     "replyToAddresses": "Antwortadressen",
@@ -834,7 +831,6 @@
     "hTMLAndPlainTextMustEachBeUnder2": "HTML und Reintext müssen jeweils unter 2.048 Byte liegen.",
     "cancel": "Abbrechen",
     "saving": "Wird gespeichert…",
-    "saveIdentity": "Identität speichern",
     "emailAddress": "E-Mail-Adresse",
     "replyToAddresses": "Antwortadressen",
     "notSet": "(nicht festgelegt)",
@@ -880,7 +876,6 @@
     "newMessage": "Neue Nachricht",
     "quickFilter": "Schnellfilter",
     "settings": "Einstellungen",
-    "closeSettings": "Einstellungen schließen",
     "keyboardShortcuts": "Tastenkombinationen",
     "followSystemTheme": "System-Farbschema verwenden",
     "matchYourDeviceSLightOrDarkSettingOff": "Übernimmt den hellen oder dunklen Modus Ihres Geräts. Wenn Sie diese Option deaktivieren, können Sie den Modus über eine Schaltfläche in der oberen Leiste wechseln.",
@@ -955,8 +950,7 @@
     "movedDown": "{name} wurde nach unten verschoben, jetzt an Position {position} von {total}."
   },
   "tagManagerDialog": {
-    "tags": "Schlagwörter",
-    "closeTags": "Schlagwortverwaltung schließen"
+    "tags": "Schlagwörter"
   },
   "featureSpotlightScripts": {
     "weekendPlans": "Pläne fürs Wochenende",
@@ -1499,7 +1493,9 @@
     "mebibytes": "MiB",
     "progressTitle": "{label}…",
     "unnamedFolder": "(ohne Namen)",
-    "attachment": "Anhang"
+    "attachment": "Anhang",
+    "close": "Schließen",
+    "save": "Speichern"
   },
   "storageUsageBar": {
     "of": "{value1} % von {value2}"

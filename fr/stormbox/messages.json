@@ -98,8 +98,6 @@
     "identities": "Identités",
     "trash": "Corbeille",
     "allContacts": "Tous les contacts",
-    "addIdentity": "Ajouter une identité",
-    "addContact": "Ajouter un contact",
     "noMatches": "Aucune correspondance.",
     "noIdentitiesYet": "Aucune identité pour le moment.",
     "trashIsEmpty": "La corbeille est vide.",
@@ -385,8 +383,8 @@
     "replyAll": "Répondre à tous",
     "forward": "Transférer",
     "tags": "Étiquettes",
-    "viewThisMessageInDarkMode": "Afficher ce message en mode sombre",
-    "viewThisMessageInLightMode": "Afficher ce message en mode clair",
+    "viewMessageInDarkMode": "Afficher le message en mode sombre",
+    "viewMessageInLightMode": "Afficher le message en mode clair",
     "canceling": "Annulation…",
     "cancelSend": "Annuler l’envoi",
     "messageHeader": "En-tête du message",
@@ -495,8 +493,6 @@
     "theTimeZoneCouldNotBeSyncedTryAgain": "Impossible de synchroniser le fuseau horaire. Réessayez.",
     "chooseADateAndTime": "Choisir une date et une heure",
     "currentTimeZone": "Fuseau horaire actuel : {zone}",
-    "closeScheduleDialog": "Fermer la fenêtre de programmation d’envoi",
-    "close": "Fermer",
     "sendDateAndTime": "Date et heure d’envoi",
     "timeZone": "Fuseau horaire",
     "timeZone2": "Fuseau horaire : {value1}",
@@ -614,7 +610,6 @@
     "thisIsAlreadyTheDefaultAddressBook": "Il s’agit déjà du carnet d’adresses par défaut.",
     "cancel": "Annuler",
     "saving": "Enregistrement…",
-    "saveAddressBook": "Enregistrer le carnet d’adresses",
     "personal": "Personnel",
     "theMailServerDoesNotAllowThisAddressBook": "Le serveur de messagerie n’autorise pas la modification de ce carnet d’adresses.",
     "notSet": "(non défini)",
@@ -666,8 +661,7 @@
     "optional": "Facultatif",
     "emailIsOptional": "L’adresse e-mail est facultative.",
     "cancel": "Annuler",
-    "saving": "Enregistrement…",
-    "saveContact": "Enregistrer le contact"
+    "saving": "Enregistrement…"
   },
   "contactDetailsView": {
     "noName": "(sans nom)",
@@ -759,7 +753,7 @@
     "thisAddressBookCannotAcceptThoseContacts": "Ce carnet d’adresses ne peut pas accueillir ces contacts.",
     "chooseADifferentWritableAddressBook": "Choisissez un autre carnet d’adresses accessible en écriture.",
     "addressBooks": "Carnets d’adresses",
-    "createAddressBook": "Créer un carnet d’adresses",
+    "addAddressBook": "Ajouter un carnet d’adresses",
     "newContact": "Nouveau contact",
     "allContacts": "Tous les contacts",
     "manage": "Gérer",
@@ -767,7 +761,8 @@
     "trash": "Corbeille",
     "personal": "Personnel",
     "moveHere": "Déplacer ici",
-    "movingContactToPlural": "Déplacement de {count} contact vers {addressBook} | Déplacement de {count} contacts vers {addressBook} | Déplacement de {count} contacts vers {addressBook}"
+    "movingContactToPlural": "Déplacement de {count} contact vers {addressBook} | Déplacement de {count} contacts vers {addressBook} | Déplacement de {count} contacts vers {addressBook}",
+    "createNewContact": "Créer un nouveau contact"
   },
   "directoryList": {
     "noAddressBook": "Aucun carnet d’adresses",
@@ -796,7 +791,9 @@
     "trashedContact": "contact dans la corbeille",
     "identities": "identités",
     "identity": "identité",
-    "contactItem": "contact"
+    "contactItem": "contact",
+    "newIdentity": "Nouvelle identité",
+    "createNewIdentity": "Créer une nouvelle identité"
   },
   "identityAddressRepeater": {
     "replyToAddresses": "Adresses de réponse",
@@ -834,7 +831,6 @@
     "hTMLAndPlainTextMustEachBeUnder2": "Le HTML et le texte brut doivent chacun faire moins de 2 048 octets.",
     "cancel": "Annuler",
     "saving": "Enregistrement…",
-    "saveIdentity": "Enregistrer l’identité",
     "emailAddress": "Adresse e-mail",
     "replyToAddresses": "Adresses de réponse",
     "notSet": "(non défini)",
@@ -880,7 +876,6 @@
     "newMessage": "nouveau message",
     "quickFilter": "Filtre rapide",
     "settings": "Paramètres",
-    "closeSettings": "Fermer les paramètres",
     "keyboardShortcuts": "Raccourcis clavier",
     "followSystemTheme": "Suivre le thème du système",
     "matchYourDeviceSLightOrDarkSettingOff": "Utilise le mode clair ou sombre de votre appareil. Si vous désactivez cette option, un bouton dans la barre supérieure vous permettra de changer de mode.",
@@ -955,8 +950,7 @@
     "movedDown": "{name} a été déplacée vers le bas, à la position {position} sur {total}."
   },
   "tagManagerDialog": {
-    "tags": "Étiquettes",
-    "closeTags": "Fermer la gestion des étiquettes"
+    "tags": "Étiquettes"
   },
   "featureSpotlightScripts": {
     "weekendPlans": "Projets pour le week-end",
@@ -1499,7 +1493,9 @@
     "mebibytes": "Mio",
     "progressTitle": "{label}…",
     "unnamedFolder": "(sans nom)",
-    "attachment": "Pièce jointe"
+    "attachment": "Pièce jointe",
+    "close": "Fermer",
+    "save": "Enregistrer"
   },
   "storageUsageBar": {
     "of": "{value1} % sur {value2}"

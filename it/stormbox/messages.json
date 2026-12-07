@@ -98,8 +98,6 @@
     "identities": "Identità",
     "trash": "Cestino",
     "allContacts": "Tutti i contatti",
-    "addIdentity": "Aggiungi identità",
-    "addContact": "Aggiungi contatto",
     "noMatches": "Nessuna corrispondenza.",
     "noIdentitiesYet": "Ancora nessuna identità.",
     "trashIsEmpty": "Il cestino è vuoto.",
@@ -385,8 +383,8 @@
     "replyAll": "Rispondi a tutti",
     "forward": "Inoltra",
     "tags": "Etichette",
-    "viewThisMessageInDarkMode": "Visualizza questo messaggio in modalità scura",
-    "viewThisMessageInLightMode": "Visualizza questo messaggio in modalità chiara",
+    "viewMessageInDarkMode": "Visualizza il messaggio in modalità scura",
+    "viewMessageInLightMode": "Visualizza il messaggio in modalità chiara",
     "canceling": "Annullamento in corso…",
     "cancelSend": "Annulla invio",
     "messageHeader": "Intestazione del messaggio",
@@ -495,8 +493,6 @@
     "theTimeZoneCouldNotBeSyncedTryAgain": "Impossibile sincronizzare il fuso orario. Riprova.",
     "chooseADateAndTime": "Scegli data e ora",
     "currentTimeZone": "Fuso orario attuale: {zone}",
-    "closeScheduleDialog": "Chiudi la finestra di programmazione dell’invio",
-    "close": "Chiudi",
     "sendDateAndTime": "Data e ora di invio",
     "timeZone": "Fuso orario",
     "timeZone2": "Fuso orario: {value1}",
@@ -614,7 +610,6 @@
     "thisIsAlreadyTheDefaultAddressBook": "Questa rubrica è già quella predefinita.",
     "cancel": "Annulla",
     "saving": "Salvataggio…",
-    "saveAddressBook": "Salva rubrica",
     "personal": "Personale",
     "theMailServerDoesNotAllowThisAddressBook": "Il server di posta non consente di modificare questa rubrica.",
     "notSet": "(non impostato)",
@@ -666,8 +661,7 @@
     "optional": "Facoltativo",
     "emailIsOptional": "L’indirizzo email è facoltativo.",
     "cancel": "Annulla",
-    "saving": "Salvataggio…",
-    "saveContact": "Salva contatto"
+    "saving": "Salvataggio…"
   },
   "contactDetailsView": {
     "noName": "(senza nome)",
@@ -759,7 +753,7 @@
     "thisAddressBookCannotAcceptThoseContacts": "Non è possibile aggiungere questi contatti alla rubrica.",
     "chooseADifferentWritableAddressBook": "Scegli un’altra rubrica modificabile.",
     "addressBooks": "Rubriche",
-    "createAddressBook": "Crea rubrica",
+    "addAddressBook": "Aggiungi rubrica",
     "newContact": "Nuovo contatto",
     "allContacts": "Tutti i contatti",
     "manage": "Gestisci",
@@ -767,7 +761,8 @@
     "trash": "Cestino",
     "personal": "Personale",
     "moveHere": "Sposta qui",
-    "movingContactToPlural": "Spostamento di {count} contatto in {addressBook} | Spostamento di {count} contatti in {addressBook} | Spostamento di {count} contatti in {addressBook}"
+    "movingContactToPlural": "Spostamento di {count} contatto in {addressBook} | Spostamento di {count} contatti in {addressBook} | Spostamento di {count} contatti in {addressBook}",
+    "createNewContact": "Crea un nuovo contatto"
   },
   "directoryList": {
     "noAddressBook": "Nessuna rubrica",
@@ -796,7 +791,9 @@
     "trashedContact": "contatto nel cestino",
     "identities": "identità",
     "identity": "identità",
-    "contactItem": "contatto"
+    "contactItem": "contatto",
+    "newIdentity": "Nuova identità",
+    "createNewIdentity": "Crea una nuova identità"
   },
   "identityAddressRepeater": {
     "replyToAddresses": "Indirizzi per le risposte",
@@ -834,7 +831,6 @@
     "hTMLAndPlainTextMustEachBeUnder2": "Le versioni HTML e di solo testo devono essere entrambe inferiori a 2048 byte.",
     "cancel": "Annulla",
     "saving": "Salvataggio…",
-    "saveIdentity": "Salva identità",
     "emailAddress": "Indirizzo email",
     "replyToAddresses": "Indirizzi per le risposte",
     "notSet": "(non impostato)",
@@ -880,7 +876,6 @@
     "newMessage": "nuovo messaggio",
     "quickFilter": "Filtro veloce",
     "settings": "Impostazioni",
-    "closeSettings": "Chiudi impostazioni",
     "keyboardShortcuts": "Scorciatoie da tastiera",
     "followSystemTheme": "Segui il tema di sistema",
     "matchYourDeviceSLightOrDarkSettingOff": "Usa la modalità chiara o scura del dispositivo. Disattivando l’opzione, nella barra superiore apparirà un pulsante per cambiare modalità.",
@@ -955,8 +950,7 @@
     "movedDown": "{name} spostata in basso, ora in posizione {position} di {total}."
   },
   "tagManagerDialog": {
-    "tags": "Etichette",
-    "closeTags": "Chiudi la gestione delle etichette"
+    "tags": "Etichette"
   },
   "featureSpotlightScripts": {
     "weekendPlans": "Programmi per il fine settimana",
@@ -1499,7 +1493,9 @@
     "mebibytes": "MiB",
     "progressTitle": "{label}…",
     "unnamedFolder": "(senza nome)",
-    "attachment": "Allegato"
+    "attachment": "Allegato",
+    "close": "Chiudi",
+    "save": "Salva"
   },
   "storageUsageBar": {
     "of": "{value1}% di {value2}"
