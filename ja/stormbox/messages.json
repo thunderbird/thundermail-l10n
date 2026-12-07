@@ -261,10 +261,9 @@
     "tryAgain": "再試行"
   },
   "maximizeButton": {
+    "maximize": "最大化",
     "restoreComposer": "作成ウィンドウを元のサイズに戻す",
-    "maximizeComposer": "作成ウィンドウを最大化",
-    "restoreMessageView": "メッセージ表示を元のサイズに戻す",
-    "maximizeMessageView": "メッセージ表示を最大化"
+    "restoreMessageView": "メッセージ表示を元のサイズに戻す"
   },
   "messageAttachmentBar": {
     "unknownType": "不明な形式",

@@ -261,10 +261,9 @@
     "tryAgain": "Riprova"
   },
   "maximizeButton": {
+    "maximize": "Ingrandisci",
     "restoreComposer": "Ripristina la finestra di composizione",
-    "maximizeComposer": "Ingrandisci la finestra di composizione",
-    "restoreMessageView": "Ripristina la vista del messaggio",
-    "maximizeMessageView": "Ingrandisci la vista del messaggio"
+    "restoreMessageView": "Ripristina la vista del messaggio"
   },
   "messageAttachmentBar": {
     "unknownType": "Tipo sconosciuto",
