@@ -262,8 +262,7 @@
   },
   "maximizeButton": {
     "maximize": "最大化",
-    "restoreComposer": "作成ウィンドウを元のサイズに戻す",
-    "restoreMessageView": "メッセージ表示を元のサイズに戻す"
+    "restore": "元に戻す"
   },
   "messageAttachmentBar": {
     "unknownType": "不明な形式",

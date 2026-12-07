@@ -262,8 +262,7 @@
   },
   "maximizeButton": {
     "maximize": "Maximieren",
-    "restoreComposer": "Verfassen-Fenster wiederherstellen",
-    "restoreMessageView": "Nachrichtenansicht wiederherstellen"
+    "restore": "Verkleinern"
   },
   "messageAttachmentBar": {
     "unknownType": "Unbekannter Typ",

@@ -262,8 +262,7 @@
   },
   "maximizeButton": {
     "maximize": "Agrandir",
-    "restoreComposer": "Restaurer la fenêtre de rédaction",
-    "restoreMessageView": "Restaurer la vue du message"
+    "restore": "Restaurer"
   },
   "messageAttachmentBar": {
     "unknownType": "Type inconnu",
