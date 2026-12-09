@@ -1,6 +1,6 @@
 {
   "appDrawer": {
-    "openLabel": "App-Übersicht öffnen",
+    "openLabel": "App-Schublade öffnen",
     "menuLabel": "Apps"
   },
   "bubbleSelect": {
@@ -10,12 +10,12 @@
     "copyLink": "Link kopieren"
   },
   "copyToClipboard": {
-    "default": "In die Zwischenablage kopieren",
-    "copied": "Kopiert",
-    "error": "Fehler beim Kopieren in die Zwischenablage"
+    "default": "Link kopieren",
+    "copied": "Link kopiert",
+    "error": "Fehler beim Kopieren des Links"
   },
   "refreshIcon": {
-    "refreshLink": "Link aktualisieren"
+    "refreshLink": "Link ändern"
   },
   "noticeBar": {
     "close": "Schließen"
@@ -41,11 +41,11 @@
   "footer": {
     "privacyPolicy": "Datenschutzerklärung",
     "cookies": "Cookies",
-    "legal": "Rechtliches",
+    "legal": "Impressum",
     "sendDMCANotice": "DMCA-Benachrichtigung senden",
-    "reportFraud": "Betrug melden",
-    "participationGuidelines": "Richtlinien zum Mitmachen",
-    "contributeToThisSite": "Zu dieser Website beitragen",
+    "reportFraud": "Missbrauch melden",
+    "participationGuidelines": "Teilnahmebestimmungen",
+    "contributeToThisSite": "Zum Inhalt beitragen",
     "copywrite": "Thunderbird Technologies Corporation. Wir sind stolz darauf, Teil der Mozilla-Familie zu sein. Teile dieses Inhalts unterliegen dem Copyright ©1998–{currentYear} von einzelnen Mitwirkenden."
   },
   "icons": {
@@ -64,14 +64,14 @@
   },
   "switchToggle": {
     "off": "Aus",
-    "on": "Ein"
+    "on": "An"
   },
   "textInput": {
     "passwordIndicator": {
       "show": "Passwort anzeigen",
       "hide": "Passwort ausblenden"
     },
-    "maxLengthAlt": "{currentCount} von {maxCount} Zeichen verwendet."
+    "maxLengthAlt": "{currentCount} von {maxCount} Zeichen verbleiben."
   },
   "userAvatar": {
     "altText": "Avatar von {username}"
@@ -81,6 +81,6 @@
     "menuLabel": "Benutzermenü"
   },
   "loadingSkeleton": {
-    "loadingMessage": "Laden…"
+    "loadingMessage": "Laden."
   }
 }
