@@ -1,0 +1,657 @@
+{
+  "navigationLinks": {
+    "mail": "メール",
+    "account": "アカウント",
+    "settings": "設定",
+    "dashboard": "ダッシュボード",
+    "privacyAndData": "プライバシーとデータ",
+    "manageEmails": "メールアドレスの管理",
+    "customDomains": "独自ドメイン",
+    "security": "セキュリティ",
+    "securitySettings": "セキュリティ設定",
+    "login": "ログイン"
+  },
+  "components": {
+    "cardContainer": {
+      "unpin": "ピン留めを解除",
+      "pin": "ピン留め"
+    },
+    "serverSettingsCardItem": {
+      "copyError": "クリップボードにコピーできませんでした。"
+    },
+    "needSupportCard": {
+      "needSupport": "お困りですか？"
+    },
+    "thunderbirdApps": {
+      "heading": "Thunderbird のアプリ",
+      "paragraph": "メールの送信、大きなファイルの共有、予定の管理ができます。"
+    },
+    "userMenu": {
+      "myAccount": "アカウント",
+      "manageSubscription": "サブスクリプションの管理",
+      "support": "サポート",
+      "logout": "ログアウト"
+    },
+    "planCard": {
+      "features": {
+        "mailStorage": "メールの保存容量 {size}",
+        "inboxesAndAddresses": "受信トレイ {inboxes} 個、メールアドレス {addresses} 個",
+        "customDomains": "独自ドメイン {count} 個",
+        "sendStorage": "Send の保存容量 {size}"
+      }
+    },
+    "trafficBanner": {
+      "message": "現在アクセスが集中しています。ページの読み込みに時間がかかったり、一部の機能が利用できなかったりする場合があります。しばらくお待ちください。"
+    },
+    "genericModal": {
+      "close": "閉じる"
+    }
+  },
+  "views": {
+    "settings": {
+      "accountAccess": "アカウントへのアクセス",
+      "accountAccessDescription": "このアカウントでログイン中の端末と、継続的なアクセスを許可しているアプリを確認できます。",
+      "manageAccountAccess": "アカウントへのアクセスを管理"
+    },
+    "dashboard": {
+      "accountCard": {
+        "accountSettings": "アカウント設定",
+        "accountSettingsDescription": "アカウントの基本設定を管理できます。",
+        "email": "メールアドレス",
+        "password": "パスワード",
+        "mfa": "多要素認証",
+        "manage": "管理",
+        "recoveryEmailAddress": "復旧用メールアドレス",
+        "recoveryPhoneNumber": "復旧用電話番号",
+        "change": "変更",
+        "set": "設定",
+        "enabled": "有効",
+        "notSet": "未設定",
+        "displayName": "表示名",
+        "newDisplayName": "新しい表示名",
+        "save": "保存",
+        "saving": "保存中…",
+        "cancel": "キャンセル",
+        "anErrorOccurred": "エラーが発生しました。",
+        "anErrorOccurredWhileChangingDisplayName": "表示名の変更中にエラーが発生しました。"
+      },
+      "accountDeletionCard": {
+        "heading": "アカウントの削除",
+        "subheading": "アカウントとその関連データを完全に削除します。",
+        "description": "Thundermail アカウントを削除してサービスを解約するには、サポートにお問い合わせください。一度削除したアカウントは復元できず、データにもアクセスできなくなります。",
+        "buttonLabel": "サポートに問い合わせる"
+      },
+      "yourCurrentSubscription": {
+        "yourCurrentSubscription": "現在のサブスクリプション",
+        "loading": "読み込み中...",
+        "loadingError": "サブスクリプションの情報を取得できませんでした。しばらくしてからもう一度お試しください。",
+        "mailStorage": "メールの保存容量",
+        "sendStorage": "Send の保存容量",
+        "domains": "独自ドメイン",
+        "emailAddresses": "メールアドレス",
+        "monthly": "/ 月{newLine}（年払い）",
+        "autoRenewsOn": "次回の自動更新日:",
+        "manageSubscriptionButtonLabel": "サブスクリプションの管理",
+        "footerText": "決済を担当する Paddle の安全なサイトが開きます。"
+      }
+    },
+    "error": {
+      "dismiss": "メッセージを閉じる",
+      "fallbackError": "不明なエラー",
+      "notFoundError": "お探しのページが見つかりません。",
+      "rateLimitError": "リクエストの処理を一時停止しました。",
+      "notFoundMessage": {
+        "textAuth": "{link}からダッシュボードに戻れます。",
+        "textNoAuth": "{link}からログインしてください。",
+        "link": "こちら"
+      },
+      "serverErrorMessage": {
+        "text": "詳しくは、{link}をご覧ください。",
+        "link": "稼働状況ページ"
+      },
+      "rateLimitMessage": {
+        "text": "1 分ほど待ってから、{link}をクリックしてもう一度お試しください。",
+        "link": "こちら"
+      }
+    },
+    "mail": {
+      "sections": {
+        "dashboard": {
+          "welcomeHeader": {
+            "welcome": "ようこそ",
+            "storageOf": "{total} 中 {used} を使用",
+            "errorMessage": "サブスクリプションの情報を読み込めませんでした。",
+            "mailStorage": "メールの保存容量",
+            "sendStorage": "Send の保存容量",
+            "sendErrorMessage": "Send の保存容量を読み込めませんでした。"
+          },
+          "getStartedWithThundermail": {
+            "title": "Thundermail を使い始める",
+            "description": "新しいメールアドレスをアプリに設定すると、メールを送受信できます。",
+            "tabs": {
+              "desktop": "デスクトップ",
+              "mobile": "モバイル",
+              "other": "その他"
+            },
+            "desktopPanel": {
+              "connectTitle": "デスクトップ版 Thunderbird に接続",
+              "connectDescription": "デスクトップ版 Thunderbird に Thundermail アカウントを自動で追加します。",
+              "connectButton": "今すぐ接続",
+              "connectButtonTooltip": "デスクトップ版 Thunderbird が開かない場合は、{downloadLink}してから、もう一度「今すぐ接続」をクリックしてください。",
+              "connectButtonTooltipDownloadLink": "アプリをダウンロードしてインストール",
+              "downloadTitle": "デスクトップ版 Thunderbird をダウンロード",
+              "downloadDescription": "Thundermail を快適にご利用いただくには、デスクトップアプリをおすすめします。",
+              "downloadButton": "ダウンロード",
+              "autoConfigTitle": "自動設定",
+              "autoConfigDescription": "Thundermail のメールアドレスとパスワードを使って、デスクトップ版 Thunderbird に新しいアカウントを簡単に追加できます。",
+              "desktopConnectionFailed": "デスクトップ版 Thunderbird に接続できませんでした。"
+            },
+            "mobilePanel": {
+              "qrCodeTitle": "QR コードをスキャン",
+              "qrCodeDescription": "{thunderbirdForAndroid} の設定でアカウントの追加を選び、下の QR コードをスキャンしてください。",
+              "thunderbirdForAndroid": "Android 版 Thunderbird",
+              "qrCodeAlt": "Android 版 Thunderbird にアカウントをインポートするための QR コード",
+              "downloadTitle": "Android 版 Thunderbird をダウンロード",
+              "downloadDescription": "お使いのスマートフォンやタブレットにモバイルアプリをインストールしてください。",
+              "downloadButton": "ダウンロード",
+              "iosTitle": "iOS での設定にお困りですか？",
+              "iosDescription": "よく使われるメールアプリの接続手順をサポート記事でご案内しています。",
+              "iosSupportButtonLabel": "サポート記事を読む"
+            },
+            "otherAppsPanel": {
+              "title": "自動設定",
+              "description": "ほとんどのメールアプリは、メールアドレスとパスワードを入力すると自動でアカウントを設定します。アプリによっては{appPassword}が必要です。",
+              "appPassword": "アプリパスワード",
+              "manualConfigurationTitle": "手動設定",
+              "needHelpTitle": "お困りですか？",
+              "needHelpDescription": "よく使われるメールアプリの接続手順をサポート記事でご案内しています。",
+              "needHelpButtonLabel": "サポート記事を読む"
+            }
+          },
+          "viewServerSettings": "サーバー設定",
+          "incomingServer": "受信サーバー",
+          "outgoingServer": "送信サーバー",
+          "imap": "IMAP",
+          "jmap": "JMAP",
+          "smtp": "SMTP",
+          "server": "サーバー:",
+          "port": "ポート:",
+          "whatIsSmtp": "SMTP とは？",
+          "whatIsSmtpArticleTitle": "SMTP とは？",
+          "whatIsSmtpContent": "SMTP は Simple Mail Transfer Protocol の略です。Thunderbird などのメールソフトが、メールサーバーを介して他のメールアドレスにメッセージを送るためのプロトコルです。詳しくは「{supportUrl}」をご覧ください。",
+          "whatIsImap": "IMAP とは？",
+          "whatIsImapArticleTitle": "IMAP とは？",
+          "whatIsImapContent": "IMAP は Internet Message Access Protocol の略です。Thunderbird などのメールソフトが、メールサーバーに保存されているメッセージにアクセスするためのプロトコルです。詳しくは「{supportUrl}」をご覧ください。",
+          "whatIsJmap": "JMAP とは？",
+          "whatIsJmapArticleTitle": "JMAP とは？",
+          "whatIsJmapContent": "JMAP は JSON Meta Application Protocol の略です。ウェブアプリやモバイルアプリで、メールサーバーを介して安定してメッセージを送受信するためのプロトコルです。詳しくは「{supportUrl}」をご覧ください。",
+          "copyServer": "サーバーのホスト名をクリップボードにコピー",
+          "copyPort": "サーバーのポート番号をクリップボードにコピー"
+        },
+        "emailSettings": {
+          "emailSettings": "メール設定",
+          "appPassword": "アプリパスワード",
+          "appPasswords": "アプリパスワード",
+          "close": "閉じる",
+          "set": "設定済み",
+          "notSet": "未設定",
+          "changePasswordDescription": "アプリパスワードを作成すると、一般的なメールアプリからログインできます。",
+          "changePasswordDescriptionTwo": "パスワードを紛失した場合は、新しく作成してください。",
+          "createPasswordDescriptionTwo": "設定したパスワードを後から表示したり復元したりすることはできません。",
+          "appPasswordArticleTitle": "アプリパスワードの作成方法",
+          "createPasswordTooltip": "セキュリティ上、パスワードは保存されず、再表示もできません。詳しくは「{supportUrl}」をご覧ください。",
+          "changePasswordTooltip": "アプリパスワードを変更すると、現在ログインしているすべてのメールアプリからログアウトされます。",
+          "changePasswordButtonLabel": "アプリパスワードを変更",
+          "createPasswordButtonLabel": "アプリパスワードを作成",
+          "emailAliases": "メールエイリアス",
+          "emailAliasesDescription": "どのアドレス宛てのメールも、メインのメールボックスに届きます。",
+          "emailAliasesDescriptionTwo": "エイリアス {aliasLimit} 個中 {aliasUsed} 個を使用中",
+          "emailAliasesPrimaryChangeWarning": "メインのメールアドレスを変更すると、アプリへのログインに影響する場合があります。",
+          "catchAllTooltip": "利用可能なすべてのドメインにキャッチオールアドレスが設定されています。これ以上キャッチオールエイリアスを作成することはできません。{supportUrl}",
+          "catchAllUsed": "キャッチオールエイリアス {catchAllLimit} 個中 {catchAllUsed} 個を使用中",
+          "catchAll": "キャッチオール",
+          "primary": "メイン",
+          "subscription": "サブスクリプション",
+          "makePrimary": "メインに設定",
+          "delete": "削除",
+          "name": "エイリアス名",
+          "submit": "送信",
+          "requiredFieldsNotSet": "エイリアス名とドメインを指定してください。",
+          "nameHelp": "3～40 文字で入力してください。+ は使用できません。",
+          "nameCatchAllHelp": "このドメインの未登録の宛先でも受信できるキャッチオールアドレスを設定するには、空欄にするか * を入力してください。",
+          "nameValidationErrorMinLength": "3 文字以上で入力してください。",
+          "nameValidationErrorMaxLength": "40 文字以内で入力してください。",
+          "nameValidationErrorPlusSymbol": "+ は使用できません。",
+          "nameValidationErrorAsteriskSymbol": "エイリアス名の一部に * は使用できません。",
+          "domain": "ドメイン",
+          "addEmailAlias": "メールエイリアスを作成",
+          "newPassword": "新しいパスワード",
+          "confirmPassword": "パスワードの確認",
+          "save": "保存",
+          "saving": "保存中…",
+          "cancel": "キャンセル",
+          "passwordsDoNotMatch": "入力したパスワードが一致しません。",
+          "passwordSetSuccessfully": "アプリパスワードを保存しました。",
+          "generatedPasswordDescription": "生成されたアプリパスワードを今すぐコピーしてください。このパスワードは再表示できません。",
+          "copyGeneratedPassword": "アプリパスワードをコピー",
+          "anErrorOccurred": "エラーが発生しました。",
+          "anErrorOccurredWhileChangingPassword": "パスワードの変更中にエラーが発生しました。",
+          "displayNamePlaceholder": "表示名を入力",
+          "displayNameRequired": "表示名を入力してください。",
+          "emailAliasesArticleTitle": "メールエイリアスの設定方法",
+          "emailAliasesCatchAllArticleTitle": "キャッチオールエイリアスの設定方法",
+          "emailAliasSupportText": "エイリアスについては「{emailAliasesSupportLink}」を、キャッチオールエイリアスについては「{emailAliasesCatchAllSupportLink}」をご覧ください。",
+          "aliasActions": "エイリアスの操作",
+          "appPasswordManager": {
+            "description": "アプリパスワードを作成すると、一般的なメールアプリから Thundermail にログインできます。",
+            "tooltip": "セキュリティ上、アプリパスワードは保存されず、再表示もできません。詳しくは「{supportUrl}」をご覧ください。",
+            "moreInformation": "アプリパスワードについての詳細",
+            "listLabel": "アプリパスワードの一覧",
+            "loading": "アプリパスワードを読み込み中…",
+            "unnamed": "名前のないアプリパスワード",
+            "created": "作成日:",
+            "revokeNamed": "「{name}」を削除",
+            "nameLabel": "アプリまたは端末の名前",
+            "namePlaceholder": "ノート PC の Thunderbird",
+            "nameHelp": "どこで使うパスワードか分かる名前を付けてください。",
+            "generateButton": "アプリパスワードを生成",
+            "generating": "生成中…",
+            "handoffTitle": "「{name}」用のアプリパスワード",
+            "handoffInstruction": "このパスワードを今すぐコピーしてアプリに貼り付けてください。セキュリティ上、再表示はできません。",
+            "copyFailed": "自動でコピーできませんでした。パスワードを選択してコピーしてください。",
+            "done": "保存しました",
+            "revokeTitle": "アプリパスワードを削除しますか？",
+            "revokeDescription": "「{name}」でログインしているアプリは、メールボックスにアクセスできなくなります。他のアプリパスワードは引き続き使用できます。",
+            "revoking": "削除中…",
+            "confirmRevoke": "アプリパスワードを削除",
+            "revoked": "「{name}」を削除しました。",
+            "loadError": "アプリパスワードを読み込めませんでした。",
+            "retry": "再試行",
+            "genericError": "問題が発生しました。もう一度お試しください。",
+            "sessionExpired": "セッションの有効期限が切れました。もう一度ログインしてください。"
+          }
+        },
+        "customDomains": {
+          "customDomains": "独自ドメイン",
+          "customDomainsDescriptionInitial": "お持ちのドメインで、自分だけのメールアドレスを作成できます。",
+          "customDomainsDescriptionAdd": "お持ちのドメインをアカウントに追加すると、そのドメインを使ったメールエイリアスを作成できます。",
+          "domainsAdded": "独自ドメイン {domainLimit} 個中 {domainCount} 個を使用中",
+          "verified": "確認済み",
+          "pending": "確認待ち",
+          "failed": "確認失敗",
+          "emailsCount": "エイリアス 0 個 | エイリアス 1 個 | エイリアス {count} 個",
+          "addDomain": "ドメインを追加",
+          "enterCustomDomain": "独自ドメインを入力",
+          "domainPlaceholder": "example.com",
+          "domainHelp": "GoDaddy、Namecheap、Squarespace Domains などのドメイン登録事業者で取得したドメインを入力してください。",
+          "continue": "続ける",
+          "verifyStepTitle": "次の手順: Thundermail の DNS レコードを追加",
+          "verifyStepOneTitle": "1. ドメインの DNS 設定を開く",
+          "verifyStepOne": "GoDaddy、Squarespace Domains、Namecheap など、ドメインを取得した登録事業者のサイトにログインし、DNS 設定を開いてください。",
+          "verifyStepTwoTitle": "2. 古いメール用レコードを削除する",
+          "verifyStepTwo": "メールに関連する既存の MX、TXT、SRV レコードを削除してください。これで、このドメインのメールを Thundermail 経由で配送する準備が整います。",
+          "verifyStepThreeTitle": "3. Thundermail の DNS レコードを追加する",
+          "verifyStepThree": "ドメインの DNS 設定に以下のレコードを追加してください。各レコードの値は表示どおりに入力してください。",
+          "verifyStepNoteTip": "ヒント:",
+          "verifyStepNote": "{'ドメイン登録事業者の設定で、ドメイン名そのものを表す「@」が使えない場合は、「名前/ホスト」欄を空欄にしてください。SRV レコードでは、Thundermail の優先度に最も小さい数値を指定してください。'}",
+          "verifyStepButton": "ドメインを確認",
+          "viewDnsRecords": "DNS レコードを表示",
+          "recordsTableHeaderType": "種類",
+          "recordsTableHeaderNameHost": "{'名前/ホスト'}",
+          "recordsTableHeaderValueData": "{'値/データ'}",
+          "recordsTableHeaderPriority": "優先度",
+          "recordConflictWarning": "レコードが競合しています。{currentValue} をすぐ上の行の値に置き換えてください。",
+          "mxRecordConflictWarning": "このレコードは競合しています。競合する MX レコードを削除するか、優先度を変更してください。",
+          "srvRecordConflictWarning": "このレコードは競合しています。Thundermail の優先度に最も小さい数値を指定してください。",
+          "spfRecordConflictWarning": "このレコードは競合しています。現在の SPF レコードに {includeValue} が含まれていません。",
+          "recordMissingWarning": "レコードが見つかりません。",
+          "staleDnsRecordsTitle": "古いレコードを削除してください",
+          "staleDnsRecords": "{name} の {type} レコードは {existing_values} を指しているため、削除してください。",
+          "verifyStepInfoTitle": "ドメインの自動確認",
+          "verifyStepInfoDescription": "確認を開始すると、数日間は自動で再試行します。その間に確認できなかった場合は再試行が停止します。もう一度確認するには、手動で開始してください。",
+          "retry": "再試行",
+          "delete": "削除",
+          "deleteModal": {
+            "title": "エイリアスとドメインを削除",
+            "description": "{domain} には有効なエイリアスが {count} 個あります。ドメインと一緒に削除することを確認するため、下のエイリアスを選択してください。 | {domain} には有効なエイリアスが {count} 個あります。ドメインと一緒に削除することを確認するため、下のエイリアスをすべて選択してください。",
+            "descriptionNoAliases": "{domain} には有効なエイリアスがありません。このドメインを削除してもよろしいですか？",
+            "existingAliases": "既存のエイリアス",
+            "cancel": "キャンセル",
+            "confirm": "ドメインとエイリアスを削除"
+          },
+          "verify": "確認",
+          "reVerify": "再確認",
+          "domainAlreadyExists": "このドメインはすでに存在します。",
+          "domainAlreadyConfigured": "このドメインはすでに設定されています。お心当たりがない場合は、{link}にお問い合わせください。",
+          "reachOutToSupport": "サポート",
+          "mailBackendUnavailable": "メールサーバーを利用できません。数分後にもう一度お試しください。",
+          "verificationQueued": "ドメインを確認しています。確認が完了したら、結果をメールでお知らせします。",
+          "verificationValidationErrors": {
+            "mxLookupError": "Thundermail を指す MX レコードが見つかりませんでした。",
+            "ipLookupError": "DNS から IP アドレスを取得できませんでした。",
+            "connectionError": "MX サーバーに接続できませんでした。",
+            "readGreetingError": "ドメインの DNS レコードが指す接続先が Thundermail であることを確認できませんでした。",
+            "autodiscoverRecordFound": "このレコードを削除してください。",
+            "autodiscoverSrvRecordFound": "DNS の _autodiscover._tcp レコードを削除してください。",
+            "spfRecordNotFound": "SPF レコードが見つかりませんでした。",
+            "dkimRecordNotFound": "DKIM レコードが見つかりませんでした。"
+          },
+          "verificationCriticalErrors": {
+            "mxLookupError": "このドメインのメールサーバーが見つかりませんでした。",
+            "ipLookupError": "DNS から IP アドレスを取得できませんでした。",
+            "connectionError": "メールサーバーに接続できませんでした。",
+            "readGreetingError": "ドメインの DNS レコードが指す接続先が Thundermail であることを確認できませんでした。",
+            "autodiscoverRecordFound": "DNS の autodiscover レコードを削除してください。",
+            "autodiscoverSrvRecordFound": "DNS の _autodiscover._tcp レコードを削除してください。"
+          },
+          "dismissNotice": "閉じる",
+          "domainActions": "ドメインの操作"
+        },
+        "securitySettings": {
+          "securitySettings": "セキュリティ設定",
+          "accountActivity": "現在のログイン状況",
+          "accountActivityDescriptionOne": "多くのメールアプリでは、メールアドレスとパスワードを入力するだけでアカウントを自動設定できます。",
+          "accountActivityDescriptionTwo": "自動設定がうまくいかない場合は、サーバー設定を使って手動で接続してみてください。",
+          "viewActivity": "ログイン状況を表示",
+          "allowList": "許可リスト",
+          "allowListDescription": "受け取りたい差出人を許可リストに追加すると、その差出人からのメールは迷惑メールフィルターの対象外になります。ただし、問題が検出されたメールや形式が正しくないメールは拒否される場合があります。",
+          "manageAllowList": "許可リストを管理"
+        }
+      },
+      "views": {
+        "securitySettings": {
+          "securitySettings": "セキュリティ設定",
+          "accountActivity": "現在のログイン状況",
+          "accountActivityDescription": "現在ログインしているアプリと端末を確認できます。",
+          "loadingActiveSessions": "ログイン中のセッションを読み込み中…",
+          "errorLoadingActiveSessions": "ログイン中のセッションを読み込めませんでした。もう一度お試しください。",
+          "unknownDevice": "不明な端末",
+          "unknownLocation": "場所不明",
+          "signOutConfirmation": "{device} からログアウトしますか？",
+          "signOutConfirmationDescription": "この端末のセッションが終了し、ログアウトされます。",
+          "errorSigningOutSession": "このセッションを終了できませんでした。もう一度お試しください。",
+          "recordsTableHeaderDevice": "ブラウザーまたは端末",
+          "recordsTableHeaderLocation": "場所",
+          "recordsTableHeaderAccessGiven": "アクセス許可日時",
+          "recordsTableHeaderSignedIn": "ログイン日時",
+          "recordsTableHeaderLastActive": "最終利用日時",
+          "recordsTableHeaderActions": "操作",
+          "ipGeolocationAttribution": "表示される場所はおおよその位置です。IP アドレスの位置情報は {provider} が提供しています。",
+          "noRecentDevices": "最近このアカウントにログインした端末はありません。",
+          "currentSession": "現在のセッション",
+          "signOut": "ログアウト",
+          "connectedApps": "連携アプリ",
+          "connectedAppsDescription": "このアカウントへのアクセスを許可したアプリを確認できます。アクセス権を取り消すと、すべての端末でそのアプリの連携が解除されます。",
+          "loadingConnectedApps": "連携アプリを読み込み中…",
+          "errorLoadingConnectedApps": "連携アプリを読み込めませんでした。もう一度お試しください。",
+          "removeAccessConfirmation": "{app} のアクセス権を取り消しますか？",
+          "removeAccessConfirmationDescription": "どの端末からも、このアプリでアカウントにアクセスできなくなります。",
+          "errorRemovingAccess": "このアプリのアクセス権を取り消せませんでした。もう一度お試しください。",
+          "recordsTableHeaderApp": "アプリまたは端末",
+          "recordsTableHeaderLastAccess": "最終アクセス日時",
+          "noConnectedApps": "現在、連携しているアプリはありません。",
+          "removeAccess": "アクセス権を取り消す",
+          "cancel": "キャンセル",
+          "unknownApp": "不明なアプリ",
+          "unknownIpAddress": "不明",
+          "unknownAccessGiven": "不明",
+          "unknownLastAccess": "不明",
+          "todayAt": "今日 {time}",
+          "yesterdayAt": "昨日 {time}",
+          "allowList": "許可リスト",
+          "allowListDescription": "受け取りたい差出人を許可リストに追加すると、その差出人からのメールは迷惑メールフィルターの対象外になります。ただし、問題が検出されたメールや形式が正しくないメールは拒否される場合があります。",
+          "manageAllowList": "許可リストを管理",
+          "showMore": "さらに表示",
+          "manageAllowListLabel": "メールアドレスまたはドメインを入力",
+          "manageAllowListPlaceholder": "{'placeholder@example.com'}",
+          "manageAllowListHelperText": "{'完全なメールアドレスを入力してください（例: name@example.com）。'}",
+          "addToAllowList": "許可リストに追加",
+          "save": "保存",
+          "removedSuccessfully": "{email} を許可リストから削除しました。",
+          "undo": "元に戻す",
+          "removeFromAllowList": "許可リストから削除"
+        },
+        "signUp": {
+          "continue": "続ける",
+          "back": "戻る",
+          "fields": {
+            "username": "ユーザー名",
+            "password": "パスワード",
+            "confirmPassword": "パスワードの確認",
+            "yourName": "表示名",
+            "verificationEmail": "確認用メールアドレス"
+          },
+          "step1": {
+            "title": "アカウントを作成",
+            "subtitle": "Thundermail のユーザー名を決めてください。",
+            "emailSuggestions": "次の候補をお試しください。",
+            "usernamePlaceholder": "yourname",
+            "usernameHelp": "このユーザー名がメールアドレスの一部になります（例: yourname{domain}）。",
+            "unknownError": "このユーザー名は使用できません。別のユーザー名をお試しください。",
+            "usernameTooShort": "ユーザー名は {minLength} 文字以上で入力してください。",
+            "usernameTooLong": "ユーザー名は {maxLength} 文字以内で入力してください。",
+            "action": "次へ"
+          },
+          "stepConfirmPlan": {
+            "title": "プランの確認",
+            "subtitle": "先行アクセス期間は 1 年間です。アカウントの設定が完了すると、安全にお支払いいただけます。",
+            "action": "アカウントを設定",
+            "notInterested": "申し込まない",
+            "planInfoError": "プラン情報または Paddle のトークンがありません。",
+            "paddleError": "料金情報を取得できませんでした。{error}"
+          },
+          "step2": {
+            "title": "パスワードを設定",
+            "subtitle": "",
+            "passwordHelp": "他のサービスで使ったことのない、推測されにくいパスワードを設定してください。",
+            "confirmPasswordHelp": "確認のため、パスワードをもう一度入力してください。",
+            "yourNameHelp": "メールを送信したときに、受信者に表示される名前を入力してください。",
+            "confirmPasswordDoesNotMatchError": "パスワードと確認用のパスワードが一致しません。",
+            "action": "次へ"
+          },
+          "step3": {
+            "title": "確認用メールアドレスを追加",
+            "subtitle": "現在メールを受け取れるアドレスを入力してください。新しい Thundermail アドレスとは別のアドレスが必要です。",
+            "action": "メールアドレスを確認",
+            "verificationEmailPlaceholder": "yourname{'@'}example.com",
+            "verificationEmailHelp": "このアドレスがご本人のものか確認するため、Thundermail から確認用リンクをお送りします。"
+          },
+          "step4": {
+            "title": "メールをご確認ください",
+            "subtitle": "アカウントを有効化する手順をメールでお送りしました。しばらく待っても届かない場合は、迷惑メールフォルダーもご確認ください。"
+          }
+        }
+      }
+    },
+    "manageMfa": {
+      "multiFactorAuthentication": "多要素認証",
+      "multiFactorAuthenticationDescription": "多要素認証（MFA）では、ログイン時にパスワードに加えて別の方法でも本人確認を行い、アカウントの安全性を高めます。ログインできなくなる事態に備えて、少なくとも 2 つの方法を設定することをおすすめします。認証方法はこの画面でいつでも変更、削除できます。",
+      "multiFactorAuthenticationLearnMore": "多要素認証について詳しく見る",
+      "authenticationMethods": "認証方法",
+      "confirmRemoveAuthenticatorApp": "認証アプリの登録を解除しますか？",
+      "confirmRemoveAuthenticatorAppDescription": "リカバリーコードも削除されます。再び多要素認証を有効にするには、新しい認証アプリを設定する必要があります。",
+      "confirmRemoveRecoveryCodes": "リカバリーコードを削除しますか？",
+      "confirmRemoveRecoveryCodesDescription": "リカバリーコードがない状態で認証アプリが使えなくなると、アカウントにログインできなくなります。",
+      "setupDate": "設定日",
+      "lastUsedDate": "最終使用日",
+      "remainingCodes": "全 {total} 個のコードのうち残り {remaining} 個",
+      "errors": {
+        "load": "多要素認証の方法を読み込めませんでした。",
+        "remove": "認証アプリの登録を解除できませんでした。",
+        "removeRecoveryCodes": "リカバリーコードを削除できませんでした。"
+      },
+      "states": {
+        "set": "設定済み",
+        "notSet": "未設定"
+      },
+      "actions": {
+        "edit": "編集",
+        "regenerate": "再生成",
+        "remove": "削除",
+        "setUp": "設定",
+        "cancel": "キャンセル"
+      },
+      "authenticatorApp": {
+        "title": "認証アプリ",
+        "description": {
+          "set": "ワンタイムコードは認証アプリで生成されます。",
+          "notSet": "認証アプリを設定すると、アカウントの安全性が高まります。"
+        }
+      },
+      "recoveryCodes": {
+        "title": "リカバリーコード",
+        "description": {
+          "set": "認証アプリが使えなくなったときは、保存しておいたリカバリーコードのうち 1 つを使ってログインできます。",
+          "notSet": "認証アプリが使えなくなってもログインできるように、1 回限りのリカバリーコードを生成します。"
+        },
+        "requiresAuthenticator": "先に認証アプリを設定してください。リカバリーコードは、認証アプリが使えないときの予備のログイン手段です。"
+      },
+      "recoveryPhoneNumber": {
+        "title": "復旧用電話番号",
+        "description": {
+          "set": "ワンタイムコードは {phoneNumber} に送信されます。SMS によるアカウント復旧が有効です。",
+          "notSet": "アカウントにログインできなくなった場合に備えて、復旧用電話番号を設定してください。"
+        }
+      },
+      "recoveryEmailAddress": {
+        "title": "復旧用メールアドレス",
+        "description": {
+          "set": "ワンタイムコードは {emailAddress} に送信されます。メールによるアカウント復旧が有効です。",
+          "notSet": "アカウントにログインできなくなった場合に備えて、復旧用メールアドレスを設定してください。"
+        }
+      },
+      "modals": {
+        "verifyYourIdentity": {
+          "title": "本人確認",
+          "description": "アカウントを保護するため、重要な情報を変更する前に本人確認を行ってください。",
+          "secondFactor": "認証アプリまたはリカバリーコード",
+          "secondFactorDescription": "次の画面で認証アプリまたはリカバリーコードを使って、本人確認を行います。",
+          "verify": "本人確認に進む",
+          "oneTimeCode": "ワンタイムコード",
+          "authenticatorAppCodeDescription": "認証アプリに表示されるコードを入力してください。",
+          "recoveryEmailAddressCodeDescription": "メールで届いたコードを入力してください。",
+          "error": "本人確認ができませんでした。"
+        },
+        "manageAuthenticatorApp": {
+          "title": "認証アプリの管理",
+          "description": "認証アプリを開いて QR コードをスキャンし、アカウントと連携してください。",
+          "descriptionTwo": "この端末が登録されるため、次回のログイン時にもう一度スキャンする必要はありません。認証アプリに表示されるワンタイムコードを入力してください。",
+          "qrNote": "新しい認証アプリを設定すると、現在の認証アプリの登録は解除されます。",
+          "qrAlt": "認証アプリの設定用 QR コード",
+          "enterCodeManually": "手入力用の設定キーを表示",
+          "manualSecret": "手動設定用のキー",
+          "continue": "続ける",
+          "oneTimeCode": "ワンタイムコード",
+          "authenticatorAppCodeDescription": "認証アプリに表示されるコードを入力してください。",
+          "error": "認証アプリの設定を完了できませんでした。"
+        },
+        "manageEmailRecovery": {
+          "title": "メールによるアカウント復旧の管理",
+          "description": "認証コードを受け取るメールアドレスを入力してください。コードが記載されたメールが届いたら、「続ける」を選んでください。",
+          "email": "メールアドレス",
+          "sendCode": "コードを送信",
+          "sentTo": "{email} にコードを送信しました。",
+          "didntGetCode": "コードが届きませんか？",
+          "continue": "続ける"
+        },
+        "manageRecoveryCodes": {
+          "title": "リカバリーコード",
+          "description": "リカバリーコードを安全な場所に保管してください。認証アプリが使えなくなった場合に、各コードを 1 回ずつ使えます。",
+          "confirmDescription": "「続ける」を選ぶと、新しいリカバリーコードが生成され、それまでのコードはすべて使えなくなります。",
+          "continue": "続ける",
+          "regenerateWarning": "新しいリカバリーコードを保存すると、以前に保存したコードはすべて無効になります。",
+          "regenerate": "新しいコードを生成",
+          "generating": "リカバリーコードを生成中…",
+          "savedConfirmation": "リカバリーコードを安全な場所に保存しました",
+          "copy": "コピー",
+          "copied": "コピーしました",
+          "download": "ダウンロード",
+          "downloadFilename": "thunderbird-recovery-codes.txt",
+          "done": "完了",
+          "error": "リカバリーコードを生成できませんでした。"
+        }
+      }
+    },
+    "privacyAndData": {
+      "deleteAccountData": "アカウントデータの削除",
+      "deleteAccountDataText": "Thundermail アカウントとすべてのデータを完全に削除します。アカウントを再び有効にすることはできません。",
+      "deleteAccountWill": "Thundermail アカウントを削除すると、次のようになります。",
+      "deleteAccountWillOne": "アカウントとすべてのデータ（メール、連絡先、添付ファイル、予定、パスワード、ファイル）が完全に削除されます。",
+      "deleteAccountWillTwo": "すべての端末からログアウトされ、Thundermail のサービスを利用できなくなります。",
+      "deleteAccountImportant": "重要:",
+      "deleteAccountImportantOne": "データを削除してもサブスクリプションは解約されません。請求とサービスの利用を停止するには、先にサブスクリプションを解約してください。",
+      "deleteAccountImportantTwo": "X 日後にすべてのデータが消去され、Thundermail アドレスは別の利用者に割り当てられる場合があります。この期間中にこのアドレスに送られたメールは拒否されます。",
+      "deleteAccountExport": "残しておきたいデータは、先にエクスポートしてください。",
+      "deleteAccountCheckbox": "データが完全に削除されることを理解しました",
+      "enterPassword": "確認のためパスワードを入力してください",
+      "deleteAccountButtonLabel": "データの削除をリクエスト",
+      "cancelButtonLabel": "キャンセル"
+    },
+    "tosPrivacy": {
+      "title": "ご利用を続ける前にご確認ください",
+      "description": "Thundermail のご利用を続けるには、利用規約とプライバシーポリシーをご確認のうえ、同意してください。",
+      "tosTab": "利用規約",
+      "privacyTab": "プライバシーポリシー",
+      "acknowledgment": "同意をもって、利用規約とプライバシーポリシーを読み、内容を理解したことの確認とします。",
+      "declineButton": "同意せず、登録を取り消す",
+      "declineAfterPayment": "同意せず、アカウントを解約",
+      "acceptButton": "同意して続ける",
+      "questionsToSupport": "ご不明な点がありますか？ {supportLink}",
+      "contactSupport": "サポートに問い合わせる",
+      "loading": "読み込み中...",
+      "errorAccepting": "同意を記録できませんでした。もう一度お試しください。",
+      "errorLoading": "利用規約とプライバシーポリシーを読み込めませんでした。しばらくしてからもう一度お試しください。",
+      "errorDeclining": "同意しない旨を記録できませんでした。もう一度お試しください。"
+    },
+    "subscribe": {
+      "lineItems": {
+        "annualLong": "年間サブスクリプション",
+        "dueOn": "{0}のお支払い額",
+        "quantity": "数量: {0}",
+        "subtotal": "小計",
+        "taxes": "税額",
+        "today": "本日",
+        "renewal": "更新時"
+      },
+      "paddleUnknownError": "決済サービスとの接続に問題が発生しています。しばらくしてからもう一度お試しください。",
+      "planSystemError": "プランが存在しないか、プランの設定が正しくありません。管理画面で修正してください。",
+      "paymentComplete": "お支払いを確認しています。まもなく自動でページが切り替わりますので、そのままお待ちください。",
+      "title": "ご注文内容",
+      "checkoutHeading": "お支払い",
+      "verification": {
+        "title": "お支払いを処理しています。",
+        "text": "処理が完了するまでに最大 48 時間かかることがあります。",
+        "refreshNote": "このページは 15 秒後に自動で更新されます。",
+        "help": "お困りの場合は、{0}にお問い合わせください。",
+        "support": "サポート"
+      }
+    },
+    "contact": {
+      "title": "お問い合わせ",
+      "requiredFieldsText": "アスタリスク（*）が付いている項目は入力必須です。",
+      "errorFetchingFields": "お問い合わせフォームの項目を取得できませんでした。ページを再読み込みして、もう一度お試しください。",
+      "errorSubmittingForm": "お問い合わせを送信できませんでした。もう一度お試しください。",
+      "emailHasNoAccount": "このメールアドレスで登録された Thundermail アカウントはありません。アカウントの作成をご希望の場合は、{joinWaitlist}してください。",
+      "emailHasNoAccountSupport": "デスクトップ版 Thunderbird でお困りの場合は、{communitySupportLink}をご利用ください。",
+      "joinWaitlist": "順番待ちリストに登録",
+      "communitySupportLink": "サポートコミュニティ",
+      "success": "お問い合わせを送信しました。",
+      "emailAddressLabel": "メールアドレス",
+      "nameLabel": "ご希望の呼び名",
+      "fileUploadLabel": "ファイル",
+      "dragAndDropFilesText": "ここにファイルをドラッグ＆ドロップするか、クリックしてアップロードしてください。",
+      "filesSelectedText": "{count} 個のファイルを選択しました。追加するには、ここにファイルをドラッグ＆ドロップするか、クリックしてアップロードしてください。",
+      "remove": "削除",
+      "submit": "送信",
+      "submitting": "送信中…"
+    }
+  },
+  "footer": {
+    "copywrite": "Thunderbird Technologies Corporation は、Mozilla ファミリーの一員であることを誇りに思います。このコンテンツの一部の著作権は各寄稿者に帰属します（©1998–{currentYear}）。",
+    "privacyPolicy": "プライバシーポリシー",
+    "legal": "法的情報",
+    "status": "稼働状況",
+    "needHelp": "お困りですか？ サポートはこちら",
+    "ideas": "アイデアを提案"
+  }
+}
