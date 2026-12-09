@@ -1,0 +1,86 @@
+{
+  "appDrawer": {
+    "openLabel": "Ouvrir le menu des applications",
+    "menuLabel": "Applications"
+  },
+  "bubbleSelect": {
+    "error": "Veuillez sélectionner au moins une option."
+  },
+  "copyIcon": {
+    "copyLink": "Copier le lien"
+  },
+  "copyToClipboard": {
+    "default": "Copier dans le presse-papiers",
+    "copied": "Copié",
+    "error": "Impossible de copier dans le presse-papiers."
+  },
+  "refreshIcon": {
+    "refreshLink": "Actualiser le lien"
+  },
+  "noticeBar": {
+    "close": "Fermer"
+  },
+  "expiryIndicator": {
+    "expired": "Expiré",
+    "second": "Expire dans {n} seconde | Expire dans {n} seconde | Expire dans {n} secondes",
+    "minute": "Expire dans {n} minute | Expire dans {n} minute | Expire dans {n} minutes",
+    "hour": "Expire dans {n} heure | Expire dans {n} heure | Expire dans {n} heures",
+    "day": "Expire dans {n} jour | Expire dans {n} jour | Expire dans {n} jours",
+    "week": "Expire dans {n} semaine | Expire dans {n} semaine | Expire dans {n} semaines",
+    "month": "Expire dans {n} mois | Expire dans {n} mois | Expire dans {n} mois",
+    "year": "Expire dans {n} an | Expire dans {n} an | Expire dans {n} ans",
+    "and": {
+      "second": "et {n} seconde | et {n} seconde | et {n} secondes",
+      "minute": "et {n} minute | et {n} minute | et {n} minutes",
+      "hour": "et {n} heure | et {n} heure | et {n} heures",
+      "day": "et {n} jour | et {n} jour | et {n} jours",
+      "week": "et {n} semaine | et {n} semaine | et {n} semaines",
+      "month": "et {n} mois | et {n} mois | et {n} mois"
+    }
+  },
+  "footer": {
+    "privacyPolicy": "Politique de confidentialité",
+    "cookies": "Cookies",
+    "legal": "Mentions légales",
+    "sendDMCANotice": "Envoyer une notification DMCA",
+    "reportFraud": "Signaler une fraude",
+    "participationGuidelines": "Directives relatives à la participation",
+    "contributeToThisSite": "Contribuer à ce site",
+    "copywrite": "Thunderbird Technologies Corporation est fière de faire partie de la famille Mozilla. Les droits d’auteur sur certaines parties de ce contenu appartiennent à leurs contributeurs respectifs (©1998–{currentYear})."
+  },
+  "icons": {
+    "calendar": "Agenda",
+    "critical": "Critique",
+    "info": "Information",
+    "success": "Succès",
+    "warning": "Avertissement",
+    "expires": "Ce fichier a une date d’expiration",
+    "check": "Coche"
+  },
+  "syncCard": {
+    "itemsSelected": "Éléments sélectionnés : {count}",
+    "selectAll": "Tout sélectionner",
+    "selectAllCalendars": "Sélectionner tous les agendas"
+  },
+  "switchToggle": {
+    "off": "Désactivé",
+    "on": "Activé"
+  },
+  "textInput": {
+    "passwordIndicator": {
+      "show": "Afficher le mot de passe",
+      "hide": "Masquer le mot de passe"
+    },
+    "maxLengthAlt": "Caractères saisis : {currentCount} sur {maxCount}."
+  },
+  "userAvatar": {
+    "altText": "Avatar de {username}"
+  },
+  "userMenu": {
+    "openLabel": "Ouvrir le menu utilisateur",
+    "menuLabel": "Menu utilisateur"
+  },
+  "loadingSkeleton": {
+    "loadingMessage": "Chargement…"
+  }
+}

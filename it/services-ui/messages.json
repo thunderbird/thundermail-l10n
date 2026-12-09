@@ -1,0 +1,86 @@
+{
+  "appDrawer": {
+    "openLabel": "Apri il menu delle applicazioni",
+    "menuLabel": "Applicazioni"
+  },
+  "bubbleSelect": {
+    "error": "Seleziona almeno un’opzione."
+  },
+  "copyIcon": {
+    "copyLink": "Copia link"
+  },
+  "copyToClipboard": {
+    "default": "Copia negli appunti",
+    "copied": "Copiato",
+    "error": "Impossibile copiare negli appunti."
+  },
+  "refreshIcon": {
+    "refreshLink": "Aggiorna link"
+  },
+  "noticeBar": {
+    "close": "Chiudi"
+  },
+  "expiryIndicator": {
+    "expired": "Scaduto",
+    "second": "Scade tra {n} secondi | Scade tra {n} secondo | Scade tra {n} secondi",
+    "minute": "Scade tra {n} minuti | Scade tra {n} minuto | Scade tra {n} minuti",
+    "hour": "Scade tra {n} ore | Scade tra {n} ora | Scade tra {n} ore",
+    "day": "Scade tra {n} giorni | Scade tra {n} giorno | Scade tra {n} giorni",
+    "week": "Scade tra {n} settimane | Scade tra {n} settimana | Scade tra {n} settimane",
+    "month": "Scade tra {n} mesi | Scade tra {n} mese | Scade tra {n} mesi",
+    "year": "Scade tra {n} anni | Scade tra {n} anno | Scade tra {n} anni",
+    "and": {
+      "second": "e {n} secondi | e {n} secondo | e {n} secondi",
+      "minute": "e {n} minuti | e {n} minuto | e {n} minuti",
+      "hour": "e {n} ore | e {n} ora | e {n} ore",
+      "day": "e {n} giorni | e {n} giorno | e {n} giorni",
+      "week": "e {n} settimane | e {n} settimana | e {n} settimane",
+      "month": "e {n} mesi | e {n} mese | e {n} mesi"
+    }
+  },
+  "footer": {
+    "privacyPolicy": "Informativa sulla privacy",
+    "cookies": "Cookie",
+    "legal": "Note legali",
+    "sendDMCANotice": "Invia richiesta DMCA",
+    "reportFraud": "Segnala una frode",
+    "participationGuidelines": "Linee guida per la partecipazione",
+    "contributeToThisSite": "Collabora allo sviluppo del sito",
+    "copywrite": "Thunderbird Technologies Corporation è orgogliosa di far parte della famiglia Mozilla. I diritti d’autore su parte di questi contenuti appartengono ai singoli collaboratori (©1998–{currentYear})."
+  },
+  "icons": {
+    "calendar": "Calendario",
+    "critical": "Critico",
+    "info": "Informazioni",
+    "success": "Operazione riuscita",
+    "warning": "Attenzione",
+    "expires": "Questo file ha una scadenza",
+    "check": "Segno di spunta"
+  },
+  "syncCard": {
+    "itemsSelected": "Elementi selezionati: {count}",
+    "selectAll": "Seleziona tutto",
+    "selectAllCalendars": "Seleziona tutti i calendari"
+  },
+  "switchToggle": {
+    "off": "Non attivo",
+    "on": "Attivo"
+  },
+  "textInput": {
+    "passwordIndicator": {
+      "show": "Mostra password",
+      "hide": "Nascondi password"
+    },
+    "maxLengthAlt": "Caratteri inseriti: {currentCount} su {maxCount}."
+  },
+  "userAvatar": {
+    "altText": "Avatar di {username}"
+  },
+  "userMenu": {
+    "openLabel": "Apri il menu utente",
+    "menuLabel": "Menu utente"
+  },
+  "loadingSkeleton": {
+    "loadingMessage": "Caricamento…"
+  }
+}

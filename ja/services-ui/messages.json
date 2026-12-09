@@ -1,0 +1,86 @@
+{
+  "appDrawer": {
+    "openLabel": "アプリ一覧を開く",
+    "menuLabel": "アプリ"
+  },
+  "bubbleSelect": {
+    "error": "項目を 1 つ以上選択してください。"
+  },
+  "copyIcon": {
+    "copyLink": "リンクをコピー"
+  },
+  "copyToClipboard": {
+    "default": "クリップボードにコピー",
+    "copied": "コピーしました",
+    "error": "クリップボードにコピーできませんでした。"
+  },
+  "refreshIcon": {
+    "refreshLink": "リンクを更新"
+  },
+  "noticeBar": {
+    "close": "閉じる"
+  },
+  "expiryIndicator": {
+    "expired": "有効期限切れ",
+    "second": "有効期限まであと {n} 秒 | 有効期限まであと {n} 秒 | 有効期限まであと {n} 秒",
+    "minute": "有効期限まであと {n} 分 | 有効期限まであと {n} 分 | 有効期限まであと {n} 分",
+    "hour": "有効期限まであと {n} 時間 | 有効期限まであと {n} 時間 | 有効期限まであと {n} 時間",
+    "day": "有効期限まであと {n} 日 | 有効期限まであと {n} 日 | 有効期限まであと {n} 日",
+    "week": "有効期限まであと {n} 週間 | 有効期限まであと {n} 週間 | 有効期限まであと {n} 週間",
+    "month": "有効期限まであと {n} か月 | 有効期限まであと {n} か月 | 有効期限まであと {n} か月",
+    "year": "有効期限まであと {n} 年 | 有効期限まであと {n} 年 | 有効期限まであと {n} 年",
+    "and": {
+      "second": "{n} 秒 | {n} 秒 | {n} 秒",
+      "minute": "{n} 分 | {n} 分 | {n} 分",
+      "hour": "{n} 時間 | {n} 時間 | {n} 時間",
+      "day": "{n} 日 | {n} 日 | {n} 日",
+      "week": "{n} 週間 | {n} 週間 | {n} 週間",
+      "month": "{n} か月 | {n} か月 | {n} か月"
+    }
+  },
+  "footer": {
+    "privacyPolicy": "プライバシーポリシー",
+    "cookies": "Cookie",
+    "legal": "法的情報",
+    "sendDMCANotice": "DMCA通知を送信",
+    "reportFraud": "不正行為を報告する",
+    "participationGuidelines": "参加ガイドライン",
+    "contributeToThisSite": "このサイトに貢献",
+    "copywrite": "Thunderbird Technologies Corporation は、Mozilla ファミリーの一員であることを誇りに思います。このコンテンツの一部の著作権は各寄稿者に帰属します（©1998–{currentYear}）。"
+  },
+  "icons": {
+    "calendar": "カレンダー",
+    "critical": "重大な問題",
+    "info": "情報",
+    "success": "成功",
+    "warning": "警告",
+    "expires": "このファイルには有効期限があります",
+    "check": "チェックマーク"
+  },
+  "syncCard": {
+    "itemsSelected": "{count} 件選択",
+    "selectAll": "すべて選択",
+    "selectAllCalendars": "すべてのカレンダーを選択"
+  },
+  "switchToggle": {
+    "off": "オフ",
+    "on": "オン"
+  },
+  "textInput": {
+    "passwordIndicator": {
+      "show": "パスワードを表示",
+      "hide": "パスワードを隠す"
+    },
+    "maxLengthAlt": "全 {maxCount} 文字中 {currentCount} 文字を入力済み。"
+  },
+  "userAvatar": {
+    "altText": "{username} のアバター"
+  },
+  "userMenu": {
+    "openLabel": "ユーザーメニューを開く",
+    "menuLabel": "ユーザーメニュー"
+  },
+  "loadingSkeleton": {
+    "loadingMessage": "読み込み中..."
+  }
+}
