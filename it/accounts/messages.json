@@ -69,6 +69,8 @@
         "notSet": "Non configurata",
         "displayName": "Nome visualizzato",
         "newDisplayName": "Nuovo nome visualizzato",
+        "language": "Lingua di visualizzazione",
+        "useBrowserLanguage": "Usa le impostazioni del browser",
         "save": "Salva",
         "saving": "Salvataggio…",
         "cancel": "Annulla",
