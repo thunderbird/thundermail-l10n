@@ -1,0 +1,1557 @@
+# German translations for Thunderbird Accounts.
+msgid ""
+msgstr ""
+"Project-Id-Version: Thunderbird Accounts\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-09 22:52+0000\n"
+"PO-Revision-Date: 2026-12-09 22:59+0000\n"
+"Last-Translator: OpenAI Codex\n"
+"Language-Team: German\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/thunderbird_accounts/admin.py:15 src/thunderbird_accounts/admin.py:16
+msgid "Thunderbird Accounts Admin Panel"
+msgstr "Verwaltungsbereich von Thunderbird Accounts"
+
+#: src/thunderbird_accounts/admin.py:17
+msgid "Accounts Administration"
+msgstr "Kontenverwaltung"
+
+#: src/thunderbird_accounts/authentication/admin/actions.py:21
+msgid "Fix Broken Stalwart Account"
+msgstr "Fehlerhaftes Stalwart-Konto reparieren"
+
+#: src/thunderbird_accounts/authentication/admin/actions.py:80
+#, python-format
+msgid "Created %d Stalwart account."
+msgid_plural "Created %d Stalwart accounts."
+msgstr[0] "%d Stalwart-Konto wurde erstellt."
+msgstr[1] "%d Stalwart-Konten wurden erstellt."
+
+#: src/thunderbird_accounts/authentication/admin/actions.py:91
+#, python-format
+msgid "Fixed %d Stalwart email address."
+msgid_plural "Fixed %d Stalwart email addresses."
+msgstr[0] "%d Stalwart-E-Mail-Adresse wurde korrigiert."
+msgstr[1] "%d Stalwart-E-Mail-Adressen wurden korrigiert."
+
+#: src/thunderbird_accounts/authentication/admin/actions.py:102
+#, python-format
+msgid "Failed to fix %d Stalwart account."
+msgid_plural "Failed to fix %d Stalwart accounts."
+msgstr[0] "%d Stalwart-Konto konnte nicht repariert werden."
+msgstr[1] "%d Stalwart-Konten konnten nicht repariert werden."
+
+#: src/thunderbird_accounts/authentication/admin/actions.py:112
+#: src/thunderbird_accounts/mail/admin/actions.py:89
+#: src/thunderbird_accounts/mail/admin/actions.py:135
+msgid "Nothing to fix!"
+msgstr "Keine Reparatur erforderlich."
+
+#: src/thunderbird_accounts/authentication/admin/actions.py:117
+msgid "Manually activate subscription features"
+msgstr "Abonnementfunktionen manuell aktivieren"
+
+#: src/thunderbird_accounts/authentication/admin/actions.py:134
+#, python-format
+msgid "Activated %d plan."
+msgid_plural "Activated %d plans."
+msgstr[0] "%d Tarif wurde aktiviert."
+msgstr[1] "%d Tarife wurden aktiviert."
+
+#: src/thunderbird_accounts/authentication/admin/actions.py:145
+#: src/thunderbird_accounts/authentication/admin/actions.py:205
+#, python-format
+msgid "Failed to update %d plan."
+msgid_plural "Failed to update %d plans."
+msgstr[0] "%d Tarif konnte nicht aktualisiert werden."
+msgstr[1] "%d Tarife konnten nicht aktualisiert werden."
+
+#: src/thunderbird_accounts/authentication/admin/actions.py:155
+#: src/thunderbird_accounts/authentication/admin/actions.py:215
+#: src/thunderbird_accounts/authentication/admin/actions.py:288
+msgid "Nothing to update!"
+msgstr "Keine Aktualisierung erforderlich."
+
+#: src/thunderbird_accounts/authentication/admin/actions.py:160
+msgid "Sync plan information to Keycloak"
+msgstr "Tarifinformationen mit Keycloak synchronisieren"
+
+#: src/thunderbird_accounts/authentication/admin/actions.py:183
+#, python-format
+msgid "Synced %d plan with an active subscription."
+msgid_plural "Synced %d plans with active subscriptions."
+msgstr[0] "%d Tarif mit aktivem Abonnement wurde synchronisiert."
+msgstr[1] "%d Tarife mit aktiven Abonnements wurden synchronisiert."
+
+#: src/thunderbird_accounts/authentication/admin/actions.py:194
+#, python-format
+msgid "Synced %d plan with an inactive subscription."
+msgid_plural "Synced %d plans with inactive subscriptions."
+msgstr[0] "%d Tarif mit inaktivem Abonnement wurde synchronisiert."
+msgstr[1] "%d Tarife mit inaktiven Abonnements wurden synchronisiert."
+
+#: src/thunderbird_accounts/authentication/admin/actions.py:220
+msgid "Backfill recovery email from Keycloak"
+msgstr "Fehlende E-Mail-Adressen zur Wiederherstellung aus Keycloak übernehmen"
+
+#: src/thunderbird_accounts/authentication/admin/actions.py:256
+#, python-format
+msgid "Backfilled recovery email for %d user."
+msgid_plural "Backfilled recovery email for %d users."
+msgstr[0] ""
+"Für %d Benutzerkonto wurde die E-Mail-Adresse zur Wiederherstellung ergänzt."
+msgstr[1] ""
+"Für %d Benutzerkonten wurde die E-Mail-Adresse zur Wiederherstellung ergänzt."
+
+#: src/thunderbird_accounts/authentication/admin/actions.py:267
+#, python-format
+msgid "Skipped %d user without a Keycloak email or oidc_id."
+msgid_plural "Skipped %d users without a Keycloak email or oidc_id."
+msgstr[0] ""
+"%d Benutzerkonto ohne E-Mail-Adresse in Keycloak oder ohne oidc_id wurde "
+"übersprungen."
+msgstr[1] ""
+"%d Benutzerkonten ohne E-Mail-Adresse in Keycloak oder ohne oidc_id wurden "
+"übersprungen."
+
+#: src/thunderbird_accounts/authentication/admin/actions.py:278
+#, python-format
+msgid "Failed to backfill recovery email for %d user."
+msgid_plural "Failed to backfill recovery email for %d users."
+msgstr[0] ""
+"Für %d Benutzerkonto konnte die E-Mail-Adresse zur Wiederherstellung nicht "
+"ergänzt werden."
+msgstr[1] ""
+"Für %d Benutzerkonten konnte die E-Mail-Adresse zur Wiederherstellung nicht "
+"ergänzt werden."
+
+#: src/thunderbird_accounts/authentication/admin/actions.py:293
+msgid "Force reset TOTP credentials in Keycloak"
+msgstr "Zurücksetzen der TOTP-Zugangsdaten in Keycloak erzwingen"
+
+#: src/thunderbird_accounts/authentication/admin/actions.py:308
+msgid "Force reset TOTP credentials"
+msgstr "Zurücksetzen der TOTP-Zugangsdaten erzwingen"
+
+#: src/thunderbird_accounts/authentication/admin/actions.py:384
+msgid "Nothing to reset!"
+msgstr "Es gibt keine Zugangsdaten zum Zurücksetzen."
+
+#: src/thunderbird_accounts/authentication/admin/actions.py:387
+msgid "Add to Mailchimp list"
+msgstr "Zur Mailchimp-Liste hinzufügen"
+
+#: src/thunderbird_accounts/authentication/admin/actions.py:392
+msgid "Mailchimp support is disabled."
+msgstr "Die Mailchimp-Anbindung ist deaktiviert."
+
+#: src/thunderbird_accounts/authentication/admin/actions.py:414
+#, python-format
+msgid "Added %d user to the Mailchimp list."
+msgid_plural "Added %d users to the Mailchimp list."
+msgstr[0] "%d Benutzer wurde zur Mailchimp-Liste hinzugefügt."
+msgstr[1] "%d Benutzer wurden zur Mailchimp-Liste hinzugefügt."
+
+#: src/thunderbird_accounts/authentication/admin/actions.py:425
+#, python-format
+msgid "Failed to add %d user to the Mailchimp list."
+msgid_plural "Failed to add %d users to the Mailchimp list."
+msgstr[0] "%d Benutzer konnte nicht zur Mailchimp-Liste hinzugefügt werden."
+msgstr[1] "%d Benutzer konnten nicht zur Mailchimp-Liste hinzugefügt werden."
+
+#: src/thunderbird_accounts/authentication/admin/actions.py:435
+msgid "Encountered the following errors: {\", \".join(error_titles.keys())}"
+msgstr "Folgende Fehler sind aufgetreten: {\", \".join(error_titles.keys())}"
+
+#: src/thunderbird_accounts/authentication/admin/actions.py:441
+#: src/thunderbird_accounts/subscription/admin.py:50
+msgid "Nothing to do!"
+msgstr "Keine Aktion erforderlich."
+
+#: src/thunderbird_accounts/authentication/admin/forms.py:28
+msgid "Thundermail Address"
+msgstr "Thundermail-Adresse"
+
+#: src/thunderbird_accounts/authentication/admin/forms.py:33
+msgid "This is the primary thundermail address. Please end with "
+msgstr "Dies ist die primäre Thundermail-Adresse. Erforderliche Endung: "
+
+#: src/thunderbird_accounts/authentication/admin/forms.py:39
+msgid "Recovery Email Address"
+msgstr "E-Mail-Adresse zur Wiederherstellung"
+
+#: src/thunderbird_accounts/authentication/admin/forms.py:44
+msgid ""
+"This is the recovery email address. This should not be a thundermail address,"
+" but I can't stop you."
+msgstr ""
+"Dies ist die E-Mail-Adresse zur Wiederherstellung. Verwenden Sie möglichst "
+"keine Thundermail-Adresse. Diese Vorgabe wird nicht erzwungen."
+
+#: src/thunderbird_accounts/authentication/admin/forms.py:48
+msgid "Timezone"
+msgstr "Zeitzone"
+
+#: src/thunderbird_accounts/authentication/admin/forms.py:53
+#, python-brace-format
+msgid "The user's timezone. Should be in <a href=\"{url}\">tz format</a>."
+msgstr "Zeitzone des Benutzers. Verwenden Sie das <a href=\"{url}\">tz-Format</a>."
+
+#: src/thunderbird_accounts/authentication/admin/forms.py:59
+msgid "Keycloak User ID"
+msgstr "Keycloak-Benutzer-ID"
+
+#: src/thunderbird_accounts/authentication/admin/forms.py:63
+msgid ""
+"The user's Keycloak ID field. <b>Don't change this unless you know what "
+"you're doing!</b>"
+msgstr ""
+"Das Feld für die Keycloak-ID des Benutzers. <b>Ändern Sie es nur, wenn Sie "
+"wissen, was Sie tun!</b>"
+
+#: src/thunderbird_accounts/authentication/admin/forms.py:68
+#, python-brace-format
+msgid "Thundermail address must end with {settings.PRIMARY_EMAIL_DOMAIN}"
+msgstr ""
+"Die Thundermail-Adresse muss auf {settings.PRIMARY_EMAIL_DOMAIN} enden."
+
+#: src/thunderbird_accounts/authentication/admin/forms.py:71
+msgid "The * symbol is not allowed in a Thundermail address."
+msgstr "Das Sternchen (*) ist in einer Thundermail-Adresse nicht erlaubt."
+
+#: src/thunderbird_accounts/authentication/admin/forms.py:74
+msgid "A recovery email is required."
+msgstr "Eine E-Mail-Adresse zur Wiederherstellung ist erforderlich."
+
+#: src/thunderbird_accounts/authentication/admin/forms.py:77
+msgid "A timezone (e.g. America/Vancouver or UTC) is required."
+msgstr "Eine Zeitzone ist erforderlich (z. B. America/Vancouver oder UTC)."
+
+#: src/thunderbird_accounts/authentication/admin/forms.py:92
+msgid "Send \"Reset Password\" email"
+msgstr "E-Mail zum Zurücksetzen des Passworts senden"
+
+#: src/thunderbird_accounts/authentication/admin/forms.py:95
+msgid ""
+"Send a \"Reset Password\" email to the user's recovery email after they're "
+"created."
+msgstr ""
+"Nach dem Anlegen des Benutzerkontos eine Nachricht zum Zurücksetzen des "
+"Passworts an die E-Mail-Adresse zur Wiederherstellung senden."
+
+#: src/thunderbird_accounts/authentication/admin/forms.py:128
+#, python-brace-format
+msgid "Could not create user in Keycloak. Tell a developer: {ex}"
+msgstr ""
+"Das Benutzerkonto konnte in Keycloak nicht erstellt werden. Melden Sie dem "
+"Entwicklungsteam diesen Fehler: {ex}"
+
+#: src/thunderbird_accounts/authentication/admin/forms.py:190
+#, python-brace-format
+msgid "There was an error updating in keycloak. Tell a developer: {ex}"
+msgstr ""
+"Die Aktualisierung in Keycloak ist fehlgeschlagen. Melden Sie dem "
+"Entwicklungsteam diesen Fehler: {ex}"
+
+#: src/thunderbird_accounts/authentication/admin/forms.py:217
+#, python-brace-format
+msgid "There was an error updating in stalwart. Tell a developer: {ex}"
+msgstr ""
+"Die Aktualisierung in Stalwart ist fehlgeschlagen. Melden Sie dem "
+"Entwicklungsteam diesen Fehler: {ex}"
+
+#: src/thunderbird_accounts/authentication/admin/models.py:44
+msgid "Keycloak Account info"
+msgstr "Keycloak-Kontodaten"
+
+#: src/thunderbird_accounts/authentication/admin/models.py:48
+msgid "Paddle Account info"
+msgstr "Paddle-Kontodaten"
+
+#: src/thunderbird_accounts/authentication/admin/models.py:51
+msgid ""
+"<b>Note</b>: Paddle Account information is automatically set / unset via "
+"webhooks from Paddle.<br/>If you adjust it here it may change in the future!"
+msgstr ""
+"<b>Hinweis</b>: Webhooks von Paddle tragen die Paddle-Kontodaten automatisch "
+"ein oder entfernen sie.<br/>Änderungen, die Sie hier vornehmen, können später"
+" überschrieben werden."
+
+#: src/thunderbird_accounts/authentication/admin/models.py:61
+msgid "Profile Info"
+msgstr "Profilinformationen"
+
+#: src/thunderbird_accounts/authentication/admin/models.py:63
+msgid "Personal info"
+msgstr "Persönliche Informationen"
+
+#: src/thunderbird_accounts/authentication/admin/models.py:75
+msgid "Important dates"
+msgstr "Wichtige Daten"
+
+#: src/thunderbird_accounts/authentication/admin/models.py:76
+msgid "Timestamps"
+msgstr "Zeitstempel"
+
+#: src/thunderbird_accounts/authentication/admin/models.py:78
+msgid "Permissions"
+msgstr "Berechtigungen"
+
+#: src/thunderbird_accounts/authentication/admin/models.py:127
+msgid "Required Fields"
+msgstr "Pflichtfelder"
+
+#: src/thunderbird_accounts/authentication/admin/models.py:134
+msgid "Optional Fields"
+msgstr "Optionale Felder"
+
+#: src/thunderbird_accounts/authentication/admin/models.py:141
+msgid "Side Effects"
+msgstr "Weitere Auswirkungen"
+
+#: src/thunderbird_accounts/authentication/admin/models.py:159
+msgid ""
+"The user was marked {\"active\" if obj.is_active else \"inactive\"} here, but"
+" not everywhere. "
+msgstr ""
+"Das Benutzerkonto wurde hier als „{\"active\" if obj.is_active else "
+"\"inactive\"}“ gekennzeichnet. Die Änderung wurde nicht in allen Systemen "
+"übernommen. "
+
+#: src/thunderbird_accounts/authentication/admin/models.py:177
+#, python-brace-format
+msgid "You'll need to clean this up yourself. Error: {error}"
+msgstr "Bitte führen Sie die Bereinigung selbst durch. Fehler: {error}"
+
+#: src/thunderbird_accounts/authentication/admin/models.py:182
+msgid ""
+"One or more delete requests failed. Please review the error messages and "
+"clean up accordingly."
+msgstr ""
+"Mindestens eine Löschanfrage ist fehlgeschlagen. Prüfen Sie die "
+"Fehlermeldungen und bereinigen Sie die betroffenen Einträge."
+
+#: src/thunderbird_accounts/authentication/admin/models.py:188
+msgid "Search the allow list by email address."
+msgstr "Freigabeliste nach E-Mail-Adresse durchsuchen."
+
+#: src/thunderbird_accounts/authentication/api.py:153
+#: src/thunderbird_accounts/authentication/mfa_management.py:149
+msgid "Authenticator app"
+msgstr "Authenticator-Anwendung"
+
+#: src/thunderbird_accounts/authentication/api.py:181
+#: src/thunderbird_accounts/authentication/mfa_management.py:162
+msgid "Recovery codes"
+msgstr "Wiederherstellungscodes"
+
+#: src/thunderbird_accounts/authentication/api.py:209
+msgid "This email is not available."
+msgstr "Diese E-Mail-Adresse ist nicht verfügbar."
+
+#: src/thunderbird_accounts/authentication/api.py:227
+msgid "Could not create allow list entry."
+msgstr "Der Eintrag in der Freigabeliste konnte nicht erstellt werden."
+
+#: src/thunderbird_accounts/authentication/api.py:279
+msgid "You cannot sign-up with that email address."
+msgstr "Mit dieser E-Mail-Adresse können Sie sich nicht registrieren."
+
+#: src/thunderbird_accounts/authentication/api.py:288
+msgid "You are not on the allow list."
+msgstr "Ihre E-Mail-Adresse ist nicht für die Registrierung freigegeben."
+
+#: src/thunderbird_accounts/authentication/api.py:306
+msgid "You need to enter a password to sign-up."
+msgstr "Geben Sie zur Registrierung ein Passwort ein."
+
+#: src/thunderbird_accounts/authentication/api.py:364
+msgid "There was an unknown error, please try again later."
+msgstr ""
+"Ein unbekannter Fehler ist aufgetreten. Bitte versuchen Sie es später erneut."
+
+#: src/thunderbird_accounts/authentication/mfa_management.py:33
+msgid "Could not update multi-factor authentication."
+msgstr "Die Multi-Faktor-Authentifizierung konnte nicht aktualisiert werden."
+
+#: src/thunderbird_accounts/authentication/mfa_management.py:38
+msgid "This account is not connected to Keycloak."
+msgstr "Dieses Konto ist nicht mit Keycloak verknüpft."
+
+#: src/thunderbird_accounts/authentication/mfa_management.py:43
+msgid "Could not load multi-factor authentication methods."
+msgstr ""
+"Die Methoden für die Multi-Faktor-Authentifizierung konnten nicht geladen "
+"werden."
+
+#: src/thunderbird_accounts/authentication/mfa_management.py:48
+msgid "Could not start authenticator app setup."
+msgstr ""
+"Die Einrichtung der Authenticator-Anwendung konnte nicht gestartet werden."
+
+#: src/thunderbird_accounts/authentication/mfa_management.py:53
+msgid "Could not save the authenticator app."
+msgstr "Die Authenticator-Anwendung konnte nicht gespeichert werden."
+
+#: src/thunderbird_accounts/authentication/mfa_management.py:58
+msgid "Could not remove the authenticator app."
+msgstr "Die Authenticator-Anwendung konnte nicht entfernt werden."
+
+#: src/thunderbird_accounts/authentication/mfa_management.py:63
+#: src/thunderbird_accounts/authentication/mfa_management.py:93
+msgid "Could not save your recovery codes."
+msgstr "Ihre Wiederherstellungscodes konnten nicht gespeichert werden."
+
+#: src/thunderbird_accounts/authentication/mfa_management.py:68
+msgid "Could not remove your recovery codes."
+msgstr "Ihre Wiederherstellungscodes konnten nicht entfernt werden."
+
+#: src/thunderbird_accounts/authentication/mfa_management.py:73
+msgid "The authenticator setup expired. Please try again."
+msgstr ""
+"Die Zeit zum Einrichten der Authenticator-Anwendung ist abgelaufen. Bitte "
+"versuchen Sie es erneut."
+
+#: src/thunderbird_accounts/authentication/mfa_management.py:78
+msgid "The one-time code is invalid."
+msgstr "Der Einmalcode ist ungültig."
+
+#: src/thunderbird_accounts/authentication/mfa_management.py:83
+msgid ""
+"An authenticator app is already set up. Remove it before setting up a new "
+"one."
+msgstr ""
+"Es ist bereits eine Authenticator-Anwendung eingerichtet. Entfernen Sie "
+"diese, bevor Sie eine neue einrichten."
+
+#: src/thunderbird_accounts/authentication/mfa_management.py:88
+msgid "Set up an authenticator app before generating recovery codes."
+msgstr ""
+"Richten Sie eine Authenticator-Anwendung ein, bevor Sie "
+"Wiederherstellungscodes erzeugen."
+
+#: src/thunderbird_accounts/authentication/mfa_management.py:98
+msgid "Authenticator app not found."
+msgstr "Die Authenticator-Anwendung wurde nicht gefunden."
+
+#: src/thunderbird_accounts/authentication/mfa_management.py:103
+msgid "Recovery codes not found."
+msgstr "Es wurden keine Wiederherstellungscodes gefunden."
+
+#: src/thunderbird_accounts/authentication/mfa_management.py:134
+#: src/thunderbird_accounts/mail/app_passwords.py:93
+#: src/thunderbird_accounts/mail/app_passwords.py:129
+#: src/thunderbird_accounts/mail/views.py:120
+msgid "Your session has expired. Please sign in again."
+msgstr "Ihre Sitzung ist abgelaufen. Bitte melden Sie sich erneut an."
+
+#: src/thunderbird_accounts/authentication/mfa_management.py:194
+msgid "Please sign in again before changing multi-factor authentication."
+msgstr ""
+"Melden Sie sich erneut an, bevor Sie die Multi-Faktor-Authentifizierung "
+"ändern."
+
+#: src/thunderbird_accounts/authentication/middleware.py:183
+msgid ""
+"You are not on the allow list. If you think this is a mistake, please contact"
+" support."
+msgstr ""
+"Ihre E-Mail-Adresse ist nicht für die Registrierung freigegeben. Wenn Sie "
+"einen Fehler vermuten, wenden Sie sich bitte an den Support."
+
+#: src/thunderbird_accounts/authentication/models.py:15
+msgid ""
+"Enter a full Paddle discount id in the format dsc_ followed by 26 lowercase "
+"letters or numbers."
+msgstr ""
+"Geben Sie die vollständige Paddle-Rabatt-ID ein. Sie beginnt mit dsc_, "
+"gefolgt von 26 Kleinbuchstaben oder Ziffern."
+
+#: src/thunderbird_accounts/authentication/models.py:35
+msgid "English"
+msgstr "Englisch"
+
+#: src/thunderbird_accounts/authentication/models.py:36
+msgid "German"
+msgstr "Deutsch"
+
+#: src/thunderbird_accounts/authentication/models.py:39
+msgid "username"
+msgstr "Benutzername"
+
+#: src/thunderbird_accounts/authentication/models.py:42
+#, python-brace-format
+msgid "Required. {USERNAME_MIN_LENGTH}–{USERNAME_MAX_LENGTH} characters."
+msgstr "Pflichtfeld. {USERNAME_MIN_LENGTH}–{USERNAME_MAX_LENGTH} Zeichen."
+
+#: src/thunderbird_accounts/authentication/models.py:45
+msgid "A user with that username already exists."
+msgstr "Dieser Benutzername ist bereits vergeben."
+
+#: src/thunderbird_accounts/authentication/models.py:49
+msgid "OIDC's UID field"
+msgstr "UID-Feld von OIDC"
+
+#: src/thunderbird_accounts/authentication/models.py:51
+msgid "The recovery email associated with this account"
+msgstr "Die E-Mail-Adresse zur Wiederherstellung für dieses Konto"
+
+#: src/thunderbird_accounts/authentication/models.py:56
+msgid "When an external email service permanently rejected the recovery email."
+msgstr ""
+"Zeitpunkt, zu dem ein externer E-Mail-Dienst die Zustellung an die E-Mail-"
+"Adresse zur Wiederherstellung dauerhaft abgelehnt hat."
+
+#: src/thunderbird_accounts/authentication/models.py:62
+msgid ""
+"The reason an external email service permanently rejected the recovery email."
+msgstr ""
+"Grund, aus dem ein externer E-Mail-Dienst die Zustellung an die E-Mail-"
+"Adresse zur Wiederherstellung dauerhaft abgelehnt hat."
+
+#: src/thunderbird_accounts/authentication/models.py:64
+msgid "The email previously used to login"
+msgstr "Die zuletzt für die Anmeldung verwendete E-Mail-Adresse"
+
+#: src/thunderbird_accounts/authentication/models.py:69
+msgid "The language the UI and system emails will display in"
+msgstr ""
+"Sprache für die Benutzeroberfläche und die vom System versendeten E-Mails"
+
+#: src/thunderbird_accounts/authentication/models.py:73
+msgid "The display name"
+msgstr "Anzeigename"
+
+#: src/thunderbird_accounts/authentication/models.py:74
+msgid "The avatar url"
+msgstr "URL des Avatars"
+
+#: src/thunderbird_accounts/authentication/models.py:75
+msgid "The user's timezone"
+msgstr "Zeitzone des Benutzers"
+
+#: src/thunderbird_accounts/authentication/models.py:78
+msgid "Test Account"
+msgstr "Testkonto"
+
+#: src/thunderbird_accounts/authentication/models.py:78
+msgid "Whether this account is used for testing."
+msgstr "Gibt an, ob dieses Konto für Tests verwendet wird."
+
+#: src/thunderbird_accounts/authentication/models.py:82
+msgid "deactivated at"
+msgstr "Deaktiviert am"
+
+#: src/thunderbird_accounts/authentication/models.py:86
+msgid "When is_active was last set to False. Cleared on reactivation."
+msgstr ""
+"Zeitpunkt, zu dem is_active zuletzt auf False gesetzt wurde. Wird bei der "
+"Reaktivierung gelöscht."
+
+#: src/thunderbird_accounts/authentication/models.py:92
+msgid ""
+"The user has paid and we're waiting on Paddle to verify the payment was "
+"successful.<br><b>Note:</b> Please do not override this unless authorized."
+msgstr ""
+"Die Zahlung wurde ausgeführt. Die Bestätigung durch Paddle steht noch "
+"aus.<br><b>Hinweis:</b> Ändern Sie diesen Wert nur, wenn Sie dazu berechtigt "
+"sind."
+
+#: src/thunderbird_accounts/authentication/models.py:182
+msgid "email address"
+msgstr "E-Mail-Adresse"
+
+#: src/thunderbird_accounts/authentication/models.py:187
+msgid "Optional Paddle discount id to apply during checkout."
+msgstr "Optionale Paddle-Rabatt-ID, die beim Bezahlen angewendet wird."
+
+#: src/thunderbird_accounts/authentication/models.py:191
+msgid "test entry"
+msgstr "Testeintrag"
+
+#: src/thunderbird_accounts/authentication/models.py:194
+msgid ""
+"Will this entry automatically create a test account.<br/><b>Note:</b> These "
+"entries are remove shortly after creation."
+msgstr ""
+"Gibt an, ob dieser Eintrag automatisch ein Testkonto "
+"erstellt.<br/><b>Hinweis:</b> Testeinträge werden kurz nach dem Erstellen "
+"wieder entfernt."
+
+#: src/thunderbird_accounts/authentication/models.py:203
+msgid "The user associated with this allow list entry, if any."
+msgstr ""
+"Das Benutzerkonto, das gegebenenfalls mit diesem Eintrag in der Freigabeliste"
+" verknüpft ist."
+
+#: src/thunderbird_accounts/authentication/models.py:229
+msgid "pattern"
+msgstr "Muster"
+
+#: src/thunderbird_accounts/authentication/models.py:232
+msgid ""
+"A full or partial string using wildcard `*`.<br><b>Example:</b> "
+"<code>thunderbird</code> to block <code>thunderbird@example.com</code>, or "
+"<code>thunderbird*</code> to block usernames like <code>thunderbird-"
+"admin@example.com</code>"
+msgstr ""
+"Eine vollständige Zeichenfolge oder ein Muster mit dem Platzhalter "
+"`*`.<br><b>Beispiel:</b> <code>thunderbird</code> sperrt "
+"<code>thunderbird@example.com</code>. Mit <code>thunderbird*</code> sperren "
+"Sie Benutzernamen wie <code>thunderbird-admin@example.com</code>."
+
+#: src/thunderbird_accounts/authentication/templates/admin/auth/user/add_form.html:6
+msgid ""
+"\n"
+"      <p>This will create a Keycloak login.</p>\n"
+"      <p>If you don't send them a reset password email, you'll have to send one via the Keycloak admin panel.</p>\n"
+"    "
+msgstr ""
+"\n"
+"      <p>Damit wird ein Keycloak-Zugang erstellt.</p>\n"
+"      <p>Wenn Sie jetzt keine E-Mail zum Zurücksetzen des Passworts senden, müssen Sie sie später über den Verwaltungsbereich von Keycloak senden.</p>\n"
+"    "
+
+#: src/thunderbird_accounts/authentication/templates/admin/authentication/allowlistentry/change_list.html:8
+msgid "Import"
+msgstr "Importieren"
+
+#: src/thunderbird_accounts/authentication/templates/admin/authentication/user/reset_totp_confirmation.html:9
+msgid ""
+"\n"
+"      You are about to delete all Keycloak TOTP credentials for the selected user.\n"
+"    "
+msgid_plural ""
+"\n"
+"      You are about to delete all Keycloak TOTP credentials for the selected users.\n"
+"    "
+msgstr[0] ""
+"\n"
+"      Sie sind dabei, alle TOTP-Zugangsdaten des ausgewählten Benutzers in Keycloak zu löschen.\n"
+"    "
+msgstr[1] ""
+"\n"
+"      Sie sind dabei, alle TOTP-Zugangsdaten der ausgewählten Benutzer in Keycloak zu löschen.\n"
+"    "
+
+#: src/thunderbird_accounts/authentication/templates/admin/authentication/user/reset_totp_confirmation.html:16
+msgid ""
+"Users will be able to sign in without an authenticator app until they "
+"configure MFA again."
+msgstr ""
+"Die betroffenen Benutzer können sich ohne Authenticator-Anwendung anmelden, "
+"bis sie die Multi-Faktor-Authentifizierung erneut einrichten."
+
+#: src/thunderbird_accounts/authentication/templates/admin/authentication/user/reset_totp_confirmation.html:19
+msgid "Selected users"
+msgstr "Ausgewählte Benutzer"
+
+#: src/thunderbird_accounts/authentication/templates/admin/authentication/user/reset_totp_confirmation.html:35
+msgid "Yes, reset TOTP credentials"
+msgstr "Ja, TOTP-Zugangsdaten zurücksetzen"
+
+#: src/thunderbird_accounts/authentication/templates/admin/authentication/user/reset_totp_confirmation.html:36
+msgid "No, take me back"
+msgstr "Nein, bitte abbrechen"
+
+#: src/thunderbird_accounts/authentication/views.py:203
+#, python-brace-format
+msgid "Imported {add_amount} email to the allow list."
+msgid_plural "Imported {add_amount} emails to the allow list."
+msgstr[0] "{add_amount} E-Mail-Adresse wurde in die Freigabeliste importiert."
+msgstr[1] ""
+"{add_amount} E-Mail-Adressen wurden in die Freigabeliste importiert."
+
+#: src/thunderbird_accounts/core/templates/errors/tbpro_500.html:20
+msgid "status page"
+msgstr "Statusseite"
+
+#: src/thunderbird_accounts/core/templates/errors/tbpro_500.html:23
+msgid "Please visit our {{ website }} for more information."
+msgstr "Weitere Informationen finden Sie auf unserer {{ website }}."
+
+#: src/thunderbird_accounts/core/templates/index.html:12
+msgid "Thunderbird Accounts Hub"
+msgstr "Thunderbird Accounts – Kontenverwaltung"
+
+#: src/thunderbird_accounts/core/templates/index.html:45
+msgid "website"
+msgstr "Website"
+
+#: src/thunderbird_accounts/core/templates/index.html:46
+msgid "This site requires Javascript."
+msgstr "Diese Website benötigt JavaScript."
+
+#: src/thunderbird_accounts/core/templates/index.html:47
+#, python-format
+msgid ""
+"Please visit our <a href=\"https://tb.pro/\">%(link_text)s</a> for more "
+"information."
+msgstr ""
+"Weitere Informationen finden Sie auf unserer <a "
+"href=\"https://tb.pro/\">%(link_text)s</a>."
+
+#: src/thunderbird_accounts/core/views.py:41
+msgid "Unknown Error"
+msgstr "Unbekannter Fehler"
+
+#: src/thunderbird_accounts/core/views.py:43
+msgid "Thunderbird Accounts is currently unavailable"
+msgstr "Thunderbird Accounts ist derzeit nicht verfügbar"
+
+#: src/thunderbird_accounts/core/views.py:117
+#: src/thunderbird_accounts/mail/app_passwords.py:136
+#: src/thunderbird_accounts/mail/views.py:150
+msgid "Could not connect to Thundermail, please try again later."
+msgstr ""
+"Die Verbindung zu Thundermail ist fehlgeschlagen. Bitte versuchen Sie es "
+"später erneut."
+
+#: src/thunderbird_accounts/core/views.py:122
+msgid ""
+"Thundermail is experiencing some connection issues, some aspects of the site "
+"may be unavailable."
+msgstr ""
+"Bei Thundermail gibt es derzeit Verbindungsprobleme. Teile der Website sind "
+"möglicherweise nicht verfügbar."
+
+#: src/thunderbird_accounts/legal/models.py:10
+msgid "Terms of Service"
+msgstr "Nutzungsbedingungen"
+
+#: src/thunderbird_accounts/legal/models.py:11
+msgid "Privacy Policy"
+msgstr "Datenschutzerklärung"
+
+#: src/thunderbird_accounts/legal/models.py:16
+msgid "Version number of the document, e.g. \"1.0\""
+msgstr "Versionsnummer des Dokuments, z. B. „1.0“"
+
+#: src/thunderbird_accounts/legal/models.py:21
+msgid "Relative path to content directory under assets/legal/, e.g. \"tos/v1.0\""
+msgstr ""
+"Relativer Pfad zum Verzeichnis mit den Dokumentinhalten unter assets/legal/, "
+"z. B. „tos/v1.0“"
+
+#: src/thunderbird_accounts/legal/models.py:50
+msgid "Accepted"
+msgstr "Akzeptiert"
+
+#: src/thunderbird_accounts/legal/models.py:51
+msgid "Declined"
+msgstr "Abgelehnt"
+
+#: src/thunderbird_accounts/legal/models.py:68
+msgid "Where the user responded from, e.g. \"sign-up\", \"dashboard\", \"thundermail\""
+msgstr ""
+"Bereich, in dem der Benutzer geantwortet hat, z. B. „sign-up“, „dashboard“ "
+"oder „thundermail“"
+
+#: src/thunderbird_accounts/legal/views.py:150
+msgid ""
+"We're sorry to see you go! Please contact support to cancel your account."
+msgstr ""
+"Schade, dass Sie gehen! Wenden Sie sich bitte an den Support, um Ihr Konto zu"
+" kündigen."
+
+#: src/thunderbird_accounts/mail/admin/actions.py:48
+msgid "Fix Empty Stalwart IDs (#323)"
+msgstr "Fehlende Stalwart-IDs ergänzen (#323)"
+
+#: src/thunderbird_accounts/mail/admin/actions.py:57
+#: src/thunderbird_accounts/mail/admin/actions.py:103
+#, python-format
+msgid "Matched %d principal object with their id."
+msgid_plural "Matched %d principal objects with their ids."
+msgstr[0] "%d Principal-Objekt wurde seiner ID zugeordnet."
+msgstr[1] "%d Principal-Objekte wurden ihren jeweiligen IDs zugeordnet."
+
+#: src/thunderbird_accounts/mail/admin/actions.py:68
+#: src/thunderbird_accounts/mail/admin/actions.py:114
+#, python-format
+msgid "Ignored %d principal object as they were not an Account or Domain."
+msgid_plural ""
+"Ignored %d principal objects as they were not an Account or Domain."
+msgstr[0] ""
+"%d Principal-Objekt wurde übersprungen, da es weder vom Typ Account noch vom "
+"Typ Domain ist."
+msgstr[1] ""
+"%d Principal-Objekte wurden übersprungen, da sie weder vom Typ Account noch "
+"vom Typ Domain sind."
+
+#: src/thunderbird_accounts/mail/admin/actions.py:79
+#: src/thunderbird_accounts/mail/admin/actions.py:125
+#, python-format
+msgid "Could not find %d principal object within Stalwart."
+msgid_plural "Could not find %d principal objects within Stalwart."
+msgstr[0] "%d Principal-Objekt wurde in Stalwart nicht gefunden."
+msgstr[1] "%d Principal-Objekte wurden in Stalwart nicht gefunden."
+
+#: src/thunderbird_accounts/mail/admin/actions.py:94
+msgid "Replace Stalwart IDs for Stalwart Upgrade (#1188)"
+msgstr "Stalwart-IDs für das Stalwart-Upgrade ersetzen (#1188)"
+
+#: src/thunderbird_accounts/mail/admin/models.py:27
+msgid "Search accounts by primary email or alias."
+msgstr "Konten nach primärer E-Mail-Adresse oder Alias-Adresse suchen."
+
+#: src/thunderbird_accounts/mail/admin/models.py:40
+msgid "Email Count"
+msgstr "Anzahl der E-Mail-Adressen"
+
+#: src/thunderbird_accounts/mail/admin/models.py:52
+msgid "Search domains by name or user email."
+msgstr "Domains nach Namen oder E-Mail-Adresse des Inhabers suchen."
+
+#: src/thunderbird_accounts/mail/api.py:33
+msgid "You need to enter a username."
+msgstr "Geben Sie einen Benutzernamen ein."
+
+#: src/thunderbird_accounts/mail/api.py:36
+msgid "This username is not valid. Try another one."
+msgstr "Dieser Benutzername ist ungültig. Versuchen Sie es mit einem anderen."
+
+#: src/thunderbird_accounts/mail/api.py:49
+msgid "This username is already taken. Try another one."
+msgstr ""
+"Dieser Benutzername ist bereits vergeben. Versuchen Sie es mit einem anderen."
+
+#: src/thunderbird_accounts/mail/api.py:69
+msgid "You need to enter an email address."
+msgstr "Geben Sie eine E-Mail-Adresse ein."
+
+#: src/thunderbird_accounts/mail/app_passwords.py:64
+#: src/thunderbird_accounts/mail/views.py:153
+#: src/thunderbird_accounts/mail/views.py:195
+#: src/thunderbird_accounts/mail/views.py:299
+#: src/thunderbird_accounts/subscription/views.py:94
+msgid "Invalid request data"
+msgstr "Ungültige Anfragedaten"
+
+#: src/thunderbird_accounts/mail/app_passwords.py:68
+#: src/thunderbird_accounts/mail/app_passwords.py:72
+msgid "Enter a name for this app password."
+msgstr "Geben Sie einen Namen für dieses App-Passwort ein."
+
+#: src/thunderbird_accounts/mail/app_passwords.py:76
+#, python-format
+msgid "Use no more than %(max_length)d characters for the app password name."
+msgstr ""
+"Der Name des App-Passworts darf höchstens %(max_length)d Zeichen lang sein."
+
+#: src/thunderbird_accounts/mail/app_passwords.py:81
+msgid "The app password name contains unsupported characters."
+msgstr "Der Name des App-Passworts enthält nicht unterstützte Zeichen."
+
+#: src/thunderbird_accounts/mail/app_passwords.py:84
+msgid "That app password name is reserved."
+msgstr "Der gewählte Name für das App-Passwort ist reserviert."
+
+#: src/thunderbird_accounts/mail/app_passwords.py:113
+msgid "Not found"
+msgstr "Nicht gefunden"
+
+#: src/thunderbird_accounts/mail/app_passwords.py:120
+#: src/thunderbird_accounts/mail/views.py:110
+#: src/thunderbird_accounts/mail/views.py:861
+msgid ""
+"Thundermail account setup is still in progress. Please try again shortly."
+msgstr ""
+"Ihr Thundermail-Konto wird noch eingerichtet. Versuchen Sie es in Kürze "
+"erneut."
+
+#: src/thunderbird_accounts/mail/domain_verification.py:66
+msgid "Custom domain DNS verification disabled. Automatically verified domain."
+msgstr ""
+"Die DNS-Überprüfung für eigene Domains ist deaktiviert. Die Domain wurde "
+"automatisch bestätigt."
+
+#: src/thunderbird_accounts/mail/models.py:30
+msgid ""
+"The unique ID in Stalwart. (Note: That this isn't useful for anything besides"
+" verifying that it exists in Stalwart."
+msgstr ""
+"Die eindeutige ID in Stalwart. Sie dient nur dazu, zu prüfen, ob das Objekt "
+"in Stalwart vorhanden ist."
+
+#: src/thunderbird_accounts/mail/models.py:37
+msgid "Date that this object was created by this system in Stalwart."
+msgstr "Datum, an dem dieses System das Objekt in Stalwart erstellt hat."
+
+#: src/thunderbird_accounts/mail/models.py:42
+msgid "Date that this object was last updated by this system in Stalwart."
+msgstr ""
+"Datum, an dem dieses System das Objekt in Stalwart zuletzt aktualisiert hat."
+
+#: src/thunderbird_accounts/mail/models.py:58
+msgid "The account name (this must be unique.)"
+msgstr "Der Kontoname muss eindeutig sein."
+
+#: src/thunderbird_accounts/mail/models.py:62
+msgid "Amount of mail storage this account has access to (in bytes)."
+msgstr "Speicherplatz, der diesem Konto für E-Mails zugewiesen ist (in Byte)."
+
+#: src/thunderbird_accounts/mail/models.py:66
+msgid ""
+"On login we check if they have an archive folder. If this is true that check "
+"will be skipped."
+msgstr ""
+"Bei der Anmeldung wird geprüft, ob das Konto einen Archivordner hat. Ist "
+"diese Option aktiviert, entfällt die Prüfung."
+
+#: src/thunderbird_accounts/mail/models.py:105
+msgid "Primary Email"
+msgstr "Primäre E-Mail-Adresse"
+
+#: src/thunderbird_accounts/mail/models.py:106
+msgid "Alias Email"
+msgstr "Alias-Adresse"
+
+#: src/thunderbird_accounts/mail/models.py:107
+msgid "Mailing List"
+msgstr "Verteilerliste"
+
+#: src/thunderbird_accounts/mail/models.py:109
+msgid "Full email address."
+msgstr "Vollständige E-Mail-Adresse."
+
+#: src/thunderbird_accounts/mail/models.py:134
+msgid "Pending Verification"
+msgstr "Überprüfung ausstehend"
+
+#: src/thunderbird_accounts/mail/models.py:135
+msgid "Verified"
+msgstr "Bestätigt"
+
+#: src/thunderbird_accounts/mail/models.py:136
+msgid "Verification Failed"
+msgstr "Überprüfung fehlgeschlagen"
+
+#: src/thunderbird_accounts/mail/models.py:138
+msgid "The domain name (e.g., example.com)"
+msgstr "Der Domainname (z. B. example.com)"
+
+#: src/thunderbird_accounts/mail/models.py:143
+msgid "Current verification status of the domain"
+msgstr "Aktueller Überprüfungsstatus der Domain"
+
+#: src/thunderbird_accounts/mail/models.py:146
+msgid "The user who owns this domain"
+msgstr "Benutzerkonto, dem diese Domain gehört"
+
+#: src/thunderbird_accounts/mail/models.py:148
+msgid "Date and time when the domain was verified"
+msgstr "Datum und Uhrzeit der erfolgreichen Überprüfung der Domain"
+
+#: src/thunderbird_accounts/mail/models.py:150
+msgid "Date and time of the last verification attempt"
+msgstr "Datum und Uhrzeit des letzten Überprüfungsversuchs"
+
+#: src/thunderbird_accounts/mail/notifications.py:24
+#, python-format
+msgid "Your domain %(domain)s has been verified"
+msgstr "Ihre Domain %(domain)s wurde bestätigt"
+
+#: src/thunderbird_accounts/mail/notifications.py:26
+#, python-format
+msgid ""
+"Your custom domain %(domain)s has been verified.\n"
+"\n"
+"View your domain in your settings: %(url)s\n"
+msgstr ""
+"Ihre eigene Domain %(domain)s wurde bestätigt.\n"
+"\n"
+"Sie finden Ihre Domain in den Einstellungen: %(url)s\n"
+
+#: src/thunderbird_accounts/mail/notifications.py:32
+#, python-format
+msgid "Verification of your domain %(domain)s failed"
+msgstr "Die Überprüfung Ihrer Domain %(domain)s ist fehlgeschlagen"
+
+#: src/thunderbird_accounts/mail/notifications.py:34
+#, python-format
+msgid ""
+"We could not verify your custom domain %(domain)s.\n"
+"\n"
+"Review your DNS records and try again from your settings: %(url)s\n"
+msgstr ""
+"Wir konnten Ihre eigene Domain %(domain)s nicht bestätigen.\n"
+"\n"
+"Prüfen Sie Ihre DNS-Einträge und starten Sie die Überprüfung in den Einstellungen erneut: %(url)s\n"
+
+#: src/thunderbird_accounts/mail/utils.py:30
+msgid "This email is not valid. Try another one."
+msgstr "Diese E-Mail-Adresse ist ungültig. Versuchen Sie es mit einer anderen."
+
+#: src/thunderbird_accounts/mail/views.py:92
+msgid "An active subscription is required to set an app password."
+msgstr "Um ein App-Passwort festzulegen, benötigen Sie ein aktives Abonnement."
+
+#: src/thunderbird_accounts/mail/views.py:104
+msgid "Label and password are required"
+msgstr "Name und Passwort sind erforderlich."
+
+#: src/thunderbird_accounts/mail/views.py:129
+#: src/thunderbird_accounts/mail/views.py:147
+msgid "Password set successfully"
+msgstr "Passwort erfolgreich festgelegt"
+
+#: src/thunderbird_accounts/mail/views.py:157
+msgid "An error occurred while setting the password. Please try again."
+msgstr ""
+"Beim Festlegen des Passworts ist ein Fehler aufgetreten. Bitte versuchen Sie "
+"es erneut."
+
+#: src/thunderbird_accounts/mail/views.py:166
+#: src/thunderbird_accounts/mail/views.py:188
+#: src/thunderbird_accounts/mail/views.py:245
+msgid "An active subscription is required to manage app passwords."
+msgstr "Um App-Passwörter zu verwalten, benötigen Sie ein aktives Abonnement."
+
+#: src/thunderbird_accounts/mail/views.py:173
+msgid "Could not load your app passwords, please try again later."
+msgstr ""
+"Ihre App-Passwörter konnten nicht geladen werden. Bitte versuchen Sie es "
+"später erneut."
+
+#: src/thunderbird_accounts/mail/views.py:208
+msgid ""
+"You have reached the maximum number of app passwords. Remove one you no "
+"longer use before creating another."
+msgstr ""
+"Sie haben die Höchstzahl an App-Passwörtern erreicht. Entfernen Sie ein App-"
+"Passwort, das Sie nicht mehr verwenden, bevor Sie ein neues erstellen."
+
+#: src/thunderbird_accounts/mail/views.py:216
+#: src/thunderbird_accounts/mail/views.py:218
+msgid "Could not create the app password, please try again later."
+msgstr ""
+"Das App-Passwort konnte nicht erstellt werden. Bitte versuchen Sie es später "
+"erneut."
+
+#: src/thunderbird_accounts/mail/views.py:251
+#: src/thunderbird_accounts/mail/views.py:271
+msgid "App password not found."
+msgstr "Das App-Passwort wurde nicht gefunden."
+
+#: src/thunderbird_accounts/mail/views.py:253
+msgid "Could not remove the app password, please try again later."
+msgstr ""
+"Das App-Passwort konnte nicht entfernt werden. Bitte versuchen Sie es später "
+"erneut."
+
+#: src/thunderbird_accounts/mail/views.py:303
+msgid "Display name is required"
+msgstr "Geben Sie einen Anzeigenamen ein."
+
+#: src/thunderbird_accounts/mail/views.py:306
+msgid "Display name is too long."
+msgstr "Der Anzeigename ist zu lang."
+
+#: src/thunderbird_accounts/mail/views.py:313
+#, python-format
+msgid "Display name cannot contain any of these characters: %(characters)s"
+msgstr ""
+"Der Anzeigename darf keines der folgenden Zeichen enthalten: %(characters)s"
+
+#: src/thunderbird_accounts/mail/views.py:325
+msgid "Could not update your display name, please try again later."
+msgstr ""
+"Ihr Anzeigename konnte nicht aktualisiert werden. Bitte versuchen Sie es "
+"später erneut."
+
+#: src/thunderbird_accounts/mail/views.py:329
+msgid "Display name set successfully"
+msgstr "Anzeigename erfolgreich festgelegt"
+
+#: src/thunderbird_accounts/mail/views.py:341
+#: src/thunderbird_accounts/mail/views.py:480
+#: src/thunderbird_accounts/mail/views.py:530
+msgid "Domain name is required"
+msgstr "Geben Sie einen Domainnamen ein."
+
+#: src/thunderbird_accounts/mail/views.py:345
+msgid "Enter a valid domain name."
+msgstr "Geben Sie einen gültigen Domainnamen ein."
+
+#: src/thunderbird_accounts/mail/views.py:351
+msgid "You have reached the maximum number of custom domains"
+msgstr "Sie haben die Höchstzahl an eigenen Domains erreicht."
+
+#: src/thunderbird_accounts/mail/views.py:393
+msgid "This domain is already configured."
+msgstr "Diese Domain ist bereits eingerichtet."
+
+#: src/thunderbird_accounts/mail/views.py:417
+#: src/thunderbird_accounts/mail/views.py:486
+msgid "Domain not found"
+msgstr "Domain nicht gefunden"
+
+#: src/thunderbird_accounts/mail/views.py:544
+#: src/thunderbird_accounts/mail/views.py:674
+msgid "There was an error retrieving your mail account."
+msgstr "Die Daten Ihres E-Mail-Kontos konnten nicht abgerufen werden."
+
+#: src/thunderbird_accounts/mail/views.py:630
+msgid "The + symbol is not allowed."
+msgstr "Das Pluszeichen (+) ist nicht zulässig."
+
+#: src/thunderbird_accounts/mail/views.py:636
+msgid "Email alias must be at least 3 characters long."
+msgstr "Der Name der Alias-Adresse muss mindestens 3 Zeichen lang sein."
+
+#: src/thunderbird_accounts/mail/views.py:643
+msgid "The * symbol is not allowed as part of an alias name."
+msgstr "Das Sternchen (*) darf nicht Teil eines Alias-Namens sein."
+
+#: src/thunderbird_accounts/mail/views.py:655
+msgid "Email alias and domain are required."
+msgstr "Geben Sie einen Alias-Namen und eine Domain an."
+
+#: src/thunderbird_accounts/mail/views.py:659
+msgid "Domain not found."
+msgstr "Die Domain wurde nicht gefunden."
+
+#: src/thunderbird_accounts/mail/views.py:662
+#: src/thunderbird_accounts/mail/views.py:666
+msgid "You cannot use this email address."
+msgstr "Sie können diese E-Mail-Adresse nicht verwenden."
+
+#: src/thunderbird_accounts/mail/views.py:686
+msgid "You cannot create anymore aliases."
+msgstr "Sie können keine weiteren Alias-Adressen erstellen."
+
+#: src/thunderbird_accounts/mail/views.py:703
+#: src/thunderbird_accounts/mail/views.py:709
+msgid "This email address is not available."
+msgstr "Diese E-Mail-Adresse ist nicht verfügbar."
+
+#: src/thunderbird_accounts/mail/views.py:715
+msgid ""
+"An error occurred while creating the email alias. Please try again later."
+msgstr ""
+"Beim Erstellen der Alias-Adresse ist ein Fehler aufgetreten. Bitte versuchen "
+"Sie es später erneut."
+
+#: src/thunderbird_accounts/mail/views.py:729
+msgid "An error occurred while adding the email alias. Please try again later."
+msgstr ""
+"Beim Hinzufügen der Alias-Adresse ist ein Fehler aufgetreten. Bitte versuchen"
+" Sie es später erneut."
+
+#: src/thunderbird_accounts/mail/views.py:745
+msgid "Email alias is required."
+msgstr "Geben Sie eine Alias-Adresse an."
+
+#: src/thunderbird_accounts/mail/views.py:755
+msgid "There was an error retrieving your mail account to update."
+msgstr ""
+"Die Daten Ihres E-Mail-Kontos konnten für die Aktualisierung nicht abgerufen "
+"werden."
+
+#: src/thunderbird_accounts/mail/views.py:766
+msgid "Email alias not found."
+msgstr "Die Alias-Adresse wurde nicht gefunden."
+
+#: src/thunderbird_accounts/mail/views.py:777
+msgid ""
+"An error occurred while removing the email alias. Please try again later."
+msgstr ""
+"Beim Entfernen der Alias-Adresse ist ein Fehler aufgetreten. Bitte versuchen "
+"Sie es später erneut."
+
+#: src/thunderbird_accounts/mail/views.py:801
+msgid "An error has occurred while setting up the Appointment CalDAV."
+msgstr "Beim Einrichten von CalDAV für Appointment ist ein Fehler aufgetreten."
+
+#: src/thunderbird_accounts/subscription/admin.py:12
+msgid "Retrieve localized pricing / discount information (#430)"
+msgstr "Rabatte und länderspezifische Preise abrufen (#430)"
+
+#: src/thunderbird_accounts/subscription/admin.py:29
+#, python-format
+msgid "Retrieve %d discounts / localized price."
+msgid_plural "Retrieve %d discounts / localized prices."
+msgstr[0] ""
+"Für %d Abonnement wurden Rabatte und länderspezifische Preise abgerufen."
+msgstr[1] ""
+"Für %d Abonnements wurden Rabatte und länderspezifische Preise abgerufen."
+
+#: src/thunderbird_accounts/subscription/admin.py:40
+#, python-format
+msgid "Failed to retrieve %d discounts / localized price."
+msgid_plural "Failed to retrieve %d discounts / localized prices."
+msgstr[0] ""
+"Für %d Abonnement konnten Rabatte und länderspezifische Preise nicht "
+"abgerufen werden."
+msgstr[1] ""
+"Für %d Abonnements konnten Rabatte und länderspezifische Preise nicht "
+"abgerufen werden."
+
+#: src/thunderbird_accounts/subscription/admin.py:97
+#: src/thunderbird_accounts/subscription/admin.py:179
+msgid "Product Name"
+msgstr "Produktname"
+
+#: src/thunderbird_accounts/subscription/admin.py:112
+msgid "Amount (in USD)"
+msgstr "Betrag (in USD)"
+
+#: src/thunderbird_accounts/subscription/admin.py:120
+msgid "Billing Cycle"
+msgstr "Abrechnungszyklus"
+
+#: src/thunderbird_accounts/subscription/admin.py:134
+msgid ""
+"Search subscriptions by Paddle subscription ID, Paddle customer ID, or email."
+msgstr ""
+"Abonnements nach Paddle-Abonnement-ID, Paddle-Kunden-ID oder E-Mail-Adresse "
+"durchsuchen."
+
+#: src/thunderbird_accounts/subscription/admin.py:138
+#: src/thunderbird_accounts/subscription/admin.py:157
+#: src/thunderbird_accounts/subscription/admin.py:192
+msgid "Username"
+msgstr "Benutzername"
+
+#: src/thunderbird_accounts/subscription/admin.py:147
+msgid "Search subscription items by email."
+msgstr "Abonnementpositionen nach E-Mail-Adresse durchsuchen."
+
+#: src/thunderbird_accounts/subscription/admin.py:163
+msgid "Price Name"
+msgstr "Preisbezeichnung"
+
+#: src/thunderbird_accounts/subscription/admin.py:169
+msgid "Price Amount (in USD)"
+msgstr "Preis (in USD)"
+
+#: src/thunderbird_accounts/subscription/admin.py:188
+msgid ""
+"Search transactions by Paddle transaction ID, Paddle subscription ID, or "
+"email."
+msgstr ""
+"Transaktionen nach Paddle-Transaktions-ID, Paddle-Abonnement-ID oder E-Mail-"
+"Adresse durchsuchen."
+
+#: src/thunderbird_accounts/subscription/decorators.py:50
+msgid "An active subscription is required."
+msgstr "Ein aktives Abonnement ist erforderlich."
+
+#: src/thunderbird_accounts/subscription/models.py:19
+#: src/thunderbird_accounts/subscription/models.py:56
+msgid "Standard"
+msgstr "Standard"
+
+#: src/thunderbird_accounts/subscription/models.py:20
+#: src/thunderbird_accounts/subscription/models.py:57
+msgid "Custom"
+msgstr "Benutzerdefiniert"
+
+#: src/thunderbird_accounts/subscription/models.py:24
+#: src/thunderbird_accounts/subscription/models.py:68
+#: src/thunderbird_accounts/subscription/models.py:223
+msgid "Active"
+msgstr "Aktiv"
+
+#: src/thunderbird_accounts/subscription/models.py:25
+#: src/thunderbird_accounts/subscription/models.py:69
+msgid "Archived"
+msgstr "Archiviert"
+
+#: src/thunderbird_accounts/subscription/models.py:31
+msgid "Is this a catalog product (standard) or a custom product?"
+msgstr ""
+"Handelt es sich um ein Katalogprodukt (Standard) oder um ein "
+"benutzerdefiniertes Produkt?"
+
+#: src/thunderbird_accounts/subscription/models.py:33
+msgid "Is this product active or archived (cannot be used.)"
+msgstr ""
+"Ist dieses Produkt aktiv oder archiviert? Archivierte Produkte können nicht "
+"verwendet werden."
+
+#: src/thunderbird_accounts/subscription/models.py:35
+#: src/thunderbird_accounts/subscription/models.py:90
+#: src/thunderbird_accounts/subscription/models.py:264
+#: src/thunderbird_accounts/subscription/models.py:411
+msgid "date when this model was last updated by a paddle webhook."
+msgstr ""
+"Datum der letzten Aktualisierung dieses Datensatzes durch einen Paddle-"
+"Webhook."
+
+#: src/thunderbird_accounts/subscription/models.py:61
+msgid "Day"
+msgstr "Tag"
+
+#: src/thunderbird_accounts/subscription/models.py:62
+msgid "Week"
+msgstr "Woche"
+
+#: src/thunderbird_accounts/subscription/models.py:63
+msgid "Month"
+msgstr "Monat"
+
+#: src/thunderbird_accounts/subscription/models.py:64
+msgid "Year"
+msgstr "Jahr"
+
+#: src/thunderbird_accounts/subscription/models.py:74
+msgid "Amount in lowest denomination for currency. e.g. 10 USD = 1000 (cents)."
+msgstr ""
+"Betrag in der kleinsten Einheit der Währung. Beispiel: 10 USD entsprechen "
+"1000 Cent."
+
+#: src/thunderbird_accounts/subscription/models.py:75
+#: src/thunderbird_accounts/subscription/models.py:387
+msgid "Three letter ISO 4217 currency code."
+msgstr "Währungscode aus drei Buchstaben nach ISO 4217."
+
+#: src/thunderbird_accounts/subscription/models.py:76
+msgid "Is this a one-off price?"
+msgstr "Ist dies ein Preis für eine einmalige Zahlung?"
+
+#: src/thunderbird_accounts/subscription/models.py:80
+msgid "Is this price active or archived (cannot be used.)"
+msgstr ""
+"Ist dieser Preis aktiv oder archiviert? Archivierte Preise können nicht "
+"verwendet werden."
+
+#: src/thunderbird_accounts/subscription/models.py:82
+msgid "Amount of time in a billing cycle."
+msgstr "Anzahl der Zeiteinheiten pro Abrechnungszyklus."
+
+#: src/thunderbird_accounts/subscription/models.py:85
+msgid "The unit of time in a billing cycle."
+msgstr "Zeiteinheit des Abrechnungszyklus."
+
+#: src/thunderbird_accounts/subscription/models.py:117
+msgid "Is this plan visible on the subscription page?"
+msgstr "Wird dieser Tarif auf der Abonnementseite angezeigt?"
+
+#: src/thunderbird_accounts/subscription/models.py:121
+msgid "Amount of mail addresses a user can create."
+msgstr "Anzahl der E-Mail-Adressen, die ein Benutzer erstellen kann."
+
+#: src/thunderbird_accounts/subscription/models.py:122
+msgid "Amount of custom domains a user can have."
+msgstr "Anzahl der eigenen Domains, die ein Benutzer verwenden kann."
+
+#: src/thunderbird_accounts/subscription/models.py:124
+msgid "Amount of mail storage a user has access to (in bytes)."
+msgstr "Verfügbarer Speicherplatz für E-Mails pro Benutzer (in Bytes)."
+
+#: src/thunderbird_accounts/subscription/models.py:127
+msgid "Amount of send storage a user has access to (in bytes)."
+msgstr "Verfügbarer Speicherplatz für Send pro Benutzer (in Bytes)."
+
+#: src/thunderbird_accounts/subscription/models.py:176
+msgid "Usually this is the localized amount the user pays."
+msgstr "In der Regel der in der jeweiligen Landeswährung zu zahlende Betrag."
+
+#: src/thunderbird_accounts/subscription/models.py:179
+msgid "The currency code for the `price_override_amount`."
+msgstr "Währungscode für `price_override_amount`."
+
+#: src/thunderbird_accounts/subscription/models.py:220
+#: src/thunderbird_accounts/subscription/models.py:235
+#: src/thunderbird_accounts/subscription/models.py:350
+#: src/thunderbird_accounts/subscription/models.py:364
+msgid "None"
+msgstr "Keine Angabe"
+
+#: src/thunderbird_accounts/subscription/models.py:224
+#: src/thunderbird_accounts/subscription/models.py:358
+msgid "Canceled"
+msgstr "Storniert"
+
+#: src/thunderbird_accounts/subscription/models.py:225
+#: src/thunderbird_accounts/subscription/models.py:359
+msgid "Past Due"
+msgstr "Überfällig"
+
+#: src/thunderbird_accounts/subscription/models.py:226
+msgid "Paused"
+msgstr "Pausiert"
+
+#: src/thunderbird_accounts/subscription/models.py:227
+msgid "Trialing"
+msgstr "In der Testphase"
+
+#: src/thunderbird_accounts/subscription/models.py:238
+msgid "Percentage"
+msgstr "Prozentsatz"
+
+#: src/thunderbird_accounts/subscription/models.py:239
+msgid "Flat"
+msgstr "Festbetrag"
+
+#: src/thunderbird_accounts/subscription/models.py:240
+msgid "Flat per seat"
+msgstr "Festbetrag pro Lizenzplatz"
+
+#: src/thunderbird_accounts/subscription/models.py:242
+#: src/thunderbird_accounts/subscription/models.py:381
+msgid "The subscription paddle id."
+msgstr "Paddle-ID des Abonnements."
+
+#: src/thunderbird_accounts/subscription/models.py:243
+msgid "The customer paddle id."
+msgstr "Paddle-ID des Kunden."
+
+#: src/thunderbird_accounts/subscription/models.py:249
+#: src/thunderbird_accounts/subscription/models.py:394
+msgid "The current subscription status."
+msgstr "Aktueller Status des Abonnements."
+
+#: src/thunderbird_accounts/subscription/models.py:253
+#: src/thunderbird_accounts/subscription/models.py:405
+#: src/thunderbird_accounts/subscription/models.py:408
+msgid "date when the subscription is next schedule to be billed."
+msgstr "Datum der nächsten Abrechnung des Abonnements."
+
+#: src/thunderbird_accounts/subscription/models.py:257
+msgid "date when the billing period starts."
+msgstr "Beginn des Abrechnungszeitraums."
+
+#: src/thunderbird_accounts/subscription/models.py:259
+msgid "date when the billing period ends."
+msgstr "Ende des Abrechnungszeitraums."
+
+#: src/thunderbird_accounts/subscription/models.py:272
+msgid ""
+"Discount (if any) that is applied to the Subscription (after all items are "
+"totaled.)<br/>This field can be a flat amount or percentage. See "
+"`discount_type` for what this value represents."
+msgstr ""
+"Rabatt, der gegebenenfalls auf die Summe aller Abonnementpositionen "
+"angewendet wird.<br/>Dieser Wert kann ein Festbetrag oder ein Prozentsatz "
+"sein. Der Rabatttyp ist im Feld `discount_type` angegeben."
+
+#: src/thunderbird_accounts/subscription/models.py:282
+msgid "What the `discount_amount` field represents."
+msgstr "Bedeutung des Werts im Feld `discount_amount`."
+
+#: src/thunderbird_accounts/subscription/models.py:353
+msgid "Draft"
+msgstr "Entwurf"
+
+#: src/thunderbird_accounts/subscription/models.py:354
+msgid "Ready"
+msgstr "Bereit"
+
+#: src/thunderbird_accounts/subscription/models.py:355
+msgid "Billed"
+msgstr "In Rechnung gestellt"
+
+#: src/thunderbird_accounts/subscription/models.py:356
+msgid "Paid"
+msgstr "Bezahlt"
+
+#: src/thunderbird_accounts/subscription/models.py:357
+msgid "Completed"
+msgstr "Abgeschlossen"
+
+#: src/thunderbird_accounts/subscription/models.py:366
+msgid "Api"
+msgstr "API"
+
+#: src/thunderbird_accounts/subscription/models.py:369
+msgid "Subscription: Charge"
+msgstr "Abonnement: Einmalige Belastung"
+
+#: src/thunderbird_accounts/subscription/models.py:373
+msgid "Subscription: Payment method change"
+msgstr "Abonnement: Änderung der Zahlungsmethode"
+
+#: src/thunderbird_accounts/subscription/models.py:375
+msgid "Subscription: Recurring"
+msgstr "Abonnement: Wiederkehrende Zahlung"
+
+#: src/thunderbird_accounts/subscription/models.py:376
+msgid "Subscription: Update"
+msgstr "Abonnement: Aktualisierung"
+
+#: src/thunderbird_accounts/subscription/models.py:377
+msgid "Web"
+msgstr "Web"
+
+#: src/thunderbird_accounts/subscription/models.py:379
+msgid "The transaction paddle id."
+msgstr "Paddle-ID der Transaktion."
+
+#: src/thunderbird_accounts/subscription/models.py:380
+msgid "The invoice paddle id,"
+msgstr "Paddle-ID der Rechnung."
+
+#: src/thunderbird_accounts/subscription/models.py:383
+msgid "Invoice number for this transaction."
+msgstr "Rechnungsnummer für diese Transaktion."
+
+#: src/thunderbird_accounts/subscription/models.py:385
+msgid "Total after discount and tax."
+msgstr "Gesamtbetrag nach Abzug des Rabatts und einschließlich Steuern."
+
+#: src/thunderbird_accounts/subscription/models.py:386
+msgid "Total tax on the subtotal."
+msgstr "Gesamtsteuer auf die Zwischensumme."
+
+#: src/thunderbird_accounts/subscription/models.py:401
+msgid "where the transaction first start from."
+msgstr "Ursprung der Transaktion."
+
+#: src/thunderbird_accounts/subscription/templates/admin/change_form_object_tools.html:6
+msgid "History"
+msgstr "Geschichte"
+
+#: src/thunderbird_accounts/subscription/templates/admin/change_form_object_tools.html:8
+msgid "View on Paddle"
+msgstr "In Paddle anzeigen"
+
+#: src/thunderbird_accounts/subscription/views.py:221
+msgid ""
+"There was a problem retrieving a secure login link for our customer portal. "
+"Please try again later."
+msgstr ""
+"Der sichere Anmeldelink für unser Kundenportal konnte nicht abgerufen werden."
+" Bitte versuchen Sie es später erneut."
+
+#: src/thunderbird_accounts/subscription/views.py:231
+msgid "Thank you!"
+msgstr "Vielen Dank!"
+
+#: src/thunderbird_accounts/support/views.py:40
+msgid "Failed to fetch ticket fields"
+msgstr "Die Felder für die Supportanfrage konnten nicht geladen werden."
+
+#: src/thunderbird_accounts/support/views.py:86
+msgid "Invalid form data"
+msgstr "Ungültige Formulardaten"
+
+#: src/thunderbird_accounts/support/views.py:154
+#, python-brace-format
+msgid ""
+"Failed to upload file {uploaded_file_name}: {zendesk_api_response_error}"
+msgstr ""
+"Die Datei „{uploaded_file_name}“ konnte nicht hochgeladen werden: "
+"{zendesk_api_response_error}"
+
+#: src/thunderbird_accounts/support/views.py:156
+msgid "Unknown error"
+msgstr "Unbekannter Fehler"
+
+#: src/thunderbird_accounts/support/views.py:171
+#, python-brace-format
+msgid "Failed to upload file {uploaded_file_name}. Please try again later."
+msgstr ""
+"Die Datei „{uploaded_file_name}“ konnte nicht hochgeladen werden. Bitte "
+"versuchen Sie es später erneut."
+
+#: src/thunderbird_accounts/telemetry/api.py:30
+msgid "The event passed is not valid."
+msgstr "Das übergebene Ereignis ist ungültig."

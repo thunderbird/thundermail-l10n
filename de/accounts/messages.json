@@ -1,0 +1,657 @@
+{
+  "navigationLinks": {
+    "mail": "E-Mail",
+    "account": "Konto",
+    "settings": "Einstellungen",
+    "dashboard": "Kontoübersicht",
+    "privacyAndData": "Datenschutz und Daten",
+    "manageEmails": "E-Mail-Adressen verwalten",
+    "customDomains": "Eigene Domains",
+    "security": "Sicherheit",
+    "securitySettings": "Sicherheitseinstellungen",
+    "login": "Anmelden"
+  },
+  "components": {
+    "cardContainer": {
+      "unpin": "Anheftung lösen",
+      "pin": "Anheften"
+    },
+    "serverSettingsCardItem": {
+      "copyError": "Fehler beim Kopieren in die Zwischenablage"
+    },
+    "needSupportCard": {
+      "needSupport": "Benötigen Sie Hilfe?"
+    },
+    "thunderbirdApps": {
+      "heading": "Thunderbird-Apps",
+      "paragraph": "Versenden Sie E-Mails, teilen Sie große Dateien und verwalten Sie Ihre Termine."
+    },
+    "userMenu": {
+      "myAccount": "Konto",
+      "manageSubscription": "Abonnement verwalten",
+      "support": "Hilfe",
+      "logout": "Abmelden"
+    },
+    "planCard": {
+      "features": {
+        "mailStorage": "{size} Speicherplatz für E-Mails",
+        "inboxesAndAddresses": "{inboxes} Postfach, {addresses} E-Mail-Adressen",
+        "customDomains": "{count} eigene Domains",
+        "sendStorage": "{size} Speicherplatz für Send"
+      }
+    },
+    "trafficBanner": {
+      "message": "Derzeit greifen besonders viele Menschen auf den Dienst zu. Seiten laden möglicherweise langsamer und einige Funktionen stehen nur eingeschränkt zur Verfügung. Vielen Dank für Ihre Geduld."
+    },
+    "genericModal": {
+      "close": "Schließen"
+    }
+  },
+  "views": {
+    "settings": {
+      "accountAccess": "Kontozugriff",
+      "accountAccessDescription": "Sehen Sie nach, wo Sie mit diesem Konto angemeldet sind und welche Apps weiterhin darauf zugreifen können.",
+      "manageAccountAccess": "Kontozugriff verwalten"
+    },
+    "dashboard": {
+      "accountCard": {
+        "accountSettings": "Konten-Einstellungen",
+        "accountSettingsDescription": "Verwalten Sie die Standardeinstellungen Ihres Kontos.",
+        "email": "E-Mail-Adresse",
+        "password": "Passwort",
+        "mfa": "Multi-Faktor-Authentifizierung",
+        "manage": "Verwalten",
+        "recoveryEmailAddress": "E-Mail-Adresse zur Wiederherstellung",
+        "recoveryPhoneNumber": "Telefonnummer zur Wiederherstellung",
+        "change": "Ändern",
+        "set": "Eingerichtet",
+        "enabled": "Aktiviert",
+        "notSet": "Nicht eingerichtet",
+        "displayName": "Anzeigename",
+        "newDisplayName": "Neuer Anzeigename",
+        "save": "Speichern",
+        "saving": "Wird gespeichert…",
+        "cancel": "Abbrechen",
+        "anErrorOccurred": "Ein Fehler ist aufgetreten",
+        "anErrorOccurredWhileChangingDisplayName": "Der Anzeigename konnte nicht geändert werden."
+      },
+      "accountDeletionCard": {
+        "heading": "Konto löschen",
+        "subheading": "Löschen Sie Ihr Konto und die zugehörigen Daten dauerhaft.",
+        "description": "Um Ihr Thundermail-Konto zu löschen und das Abonnement zu kündigen, wenden Sie sich an unser Support-Team. Nach dem Löschen lässt sich Ihr Konto nicht wiederherstellen und Sie verlieren den Zugriff auf Ihre Daten.",
+        "buttonLabel": "Support kontaktieren"
+      },
+      "yourCurrentSubscription": {
+        "yourCurrentSubscription": "Aktuelles Abonnement",
+        "loading": "Laden…",
+        "loadingError": "Ihre Abonnementdaten konnten nicht abgerufen werden. Bitte versuchen Sie es später erneut.",
+        "mailStorage": "Speicherplatz für E-Mails",
+        "sendStorage": "Speicherplatz für Send",
+        "domains": "Eigene Domains",
+        "emailAddresses": "E-Mail-Adressen",
+        "monthly": "pro Monat,{newLine}jährliche Abrechnung",
+        "autoRenewsOn": "Automatische Verlängerung am",
+        "manageSubscriptionButtonLabel": "Abonnement verwalten",
+        "footerText": "Sie werden zur sicheren Zahlungsabwicklung an unseren Zahlungsdienstleister Paddle weitergeleitet."
+      }
+    },
+    "error": {
+      "dismiss": "Meldung schließen",
+      "fallbackError": "Unbekannter Fehler.",
+      "notFoundError": "Diese Seite wurde nicht gefunden.",
+      "rateLimitError": "Ihre Anfrage wurde vorübergehend zurückgestellt.",
+      "notFoundMessage": {
+        "textAuth": "Klicken Sie {link}, um zur Kontoübersicht zurückzukehren.",
+        "textNoAuth": "Klicken Sie {link}, um sich anzumelden.",
+        "link": "hier"
+      },
+      "serverErrorMessage": {
+        "text": "Weitere Informationen finden Sie auf unserer {link}.",
+        "link": "Statusseite"
+      },
+      "rateLimitMessage": {
+        "text": "Warten Sie bitte eine Minute und klicken Sie dann {link}, um es erneut zu versuchen.",
+        "link": "hier"
+      }
+    },
+    "mail": {
+      "sections": {
+        "dashboard": {
+          "welcomeHeader": {
+            "welcome": "Willkommen",
+            "storageOf": "{used} von {total}",
+            "errorMessage": "Die Abonnementdaten konnten nicht geladen werden.",
+            "mailStorage": "Speicherplatz für E-Mails",
+            "sendStorage": "Speicherplatz für Send",
+            "sendErrorMessage": "Die Angaben zum Speicherplatz für Send konnten nicht geladen werden."
+          },
+          "getStartedWithThundermail": {
+            "title": "Erste Schritte mit Thundermail",
+            "description": "Richten Sie Ihre neue E-Mail-Adresse ein, um Nachrichten zu senden und zu empfangen.",
+            "tabs": {
+              "desktop": "Desktop",
+              "mobile": "Mobil",
+              "other": "Sonstiges"
+            },
+            "desktopPanel": {
+              "connectTitle": "Thunderbird für Desktop-Computer verbinden",
+              "connectDescription": "Fügen Sie Thundermail automatisch zu Thunderbird für Desktop-Computer hinzu.",
+              "connectButton": "Jetzt verbinden",
+              "connectButtonTooltip": "Falls sich Thunderbird für Desktop-Computer nicht geöffnet hat, {downloadLink}. Klicken Sie anschließend erneut auf „Jetzt verbinden“.",
+              "connectButtonTooltipDownloadLink": "laden Sie die App herunter und installieren Sie sie",
+              "downloadTitle": "Thunderbird für Desktop herunterladen",
+              "downloadDescription": "Wir empfehlen die Desktop-Anwendung, damit Sie Thunderbird optimal nutzen können.",
+              "downloadButton": "Herunterladen",
+              "autoConfigTitle": "Automatische Einrichtung",
+              "autoConfigDescription": "Mit Ihrer Thundermail-Adresse und Ihrem Passwort können Sie in Thunderbird für Desktop-Computer ganz einfach ein neues Konto hinzufügen.",
+              "desktopConnectionFailed": "Die Verbindung zur Desktop-Anwendung ist fehlgeschlagen."
+            },
+            "mobilePanel": {
+              "qrCodeTitle": "QR-Code scannen",
+              "qrCodeDescription": "Öffnen Sie in {thunderbirdForAndroid} die Einstellungen, fügen Sie ein Konto hinzu und scannen Sie den folgenden QR-Code.",
+              "thunderbirdForAndroid": "Thunderbird für Android",
+              "qrCodeAlt": "QR-Code zum Importieren Ihres Kontos in Thunderbird für Android",
+              "downloadTitle": "Thunderbird für Android herunterladen",
+              "downloadDescription": "Installieren Sie die App auf Ihrem Smartphone oder Tablet.",
+              "downloadButton": "Herunterladen",
+              "iosTitle": "Benötigen Sie Hilfe zu iOS?",
+              "iosDescription": "Unsere Schritt-für-Schritt-Anleitung zeigt, wie Sie Ihr Konto in gängigen E-Mail-Apps einrichten.",
+              "iosSupportButtonLabel": "Hilfeartikel lesen"
+            },
+            "otherAppsPanel": {
+              "title": "Automatische Einrichtung",
+              "description": "Die meisten E-Mail-Apps richten Ihr Konto anhand Ihrer E-Mail-Adresse und Ihres Passworts automatisch ein. Manche Apps benötigen dafür Ihr {appPassword}.",
+              "appPassword": "App-Passwort",
+              "manualConfigurationTitle": "Manuelle Einrichtung",
+              "needHelpTitle": "Benötigen Sie Hilfe?",
+              "needHelpDescription": "Unsere Schritt-für-Schritt-Anleitung zeigt, wie Sie Ihr Konto in gängigen E-Mail-Apps einrichten.",
+              "needHelpButtonLabel": "Hilfeartikel lesen"
+            }
+          },
+          "viewServerSettings": "Server-Einstellungen",
+          "incomingServer": "Posteingangs-Server",
+          "outgoingServer": "Postausgangs-Server",
+          "imap": "IMAP",
+          "jmap": "JMAP",
+          "smtp": "SMTP",
+          "server": "SERVER:",
+          "port": "PORT:",
+          "whatIsSmtp": "Was ist SMTP?",
+          "whatIsSmtpArticleTitle": "Was ist SMTP?",
+          "whatIsSmtpContent": "SMTP steht für „Simple Mail Transfer Protocol“. Damit kann ein E-Mail-Programm wie Thunderbird Nachrichten über einen Mailserver an andere E-Mail-Adressen zustellen. Weitere Informationen finden Sie im Artikel „{supportUrl}“.",
+          "whatIsImap": "Was ist IMAP?",
+          "whatIsImapArticleTitle": "Was ist IMAP?",
+          "whatIsImapContent": "IMAP steht für „Internet Message Access Protocol“. Damit kann ein E-Mail-Programm wie Thunderbird auf Nachrichten zugreifen, die auf einem Mailserver gespeichert sind. Weitere Informationen finden Sie im Artikel „{supportUrl}“.",
+          "whatIsJmap": "Was ist JMAP?",
+          "whatIsJmapArticleTitle": "Was ist JMAP?",
+          "whatIsJmapContent": "JMAP steht für „JSON Meta Application Protocol“. Damit können Web- und Mobilanwendungen Nachrichten zuverlässig über einen Mailserver empfangen und weiterleiten. Weitere Informationen finden Sie im Artikel „{supportUrl}“.",
+          "copyServer": "Hostnamen des Servers in die Zwischenablage kopieren",
+          "copyPort": "Server-Port in die Zwischenablage kopieren"
+        },
+        "emailSettings": {
+          "emailSettings": "E-Mail-Einstellungen",
+          "appPassword": "App-Passwort",
+          "appPasswords": "App-Passwörter",
+          "close": "Schließen",
+          "set": "Eingerichtet",
+          "notSet": "Nicht eingerichtet",
+          "changePasswordDescription": "Erstellen Sie ein App-Passwort, um sich mit einem gängigen E-Mail-Programm anzumelden.",
+          "changePasswordDescriptionTwo": "Sie finden das App-Passwort nicht mehr? Erstellen Sie ein neues.",
+          "createPasswordDescriptionTwo": "Nach der Einrichtung können Sie es weder anzeigen noch wiederherstellen.",
+          "appPasswordArticleTitle": "Ein App-Passwort erstellen",
+          "createPasswordTooltip": "Aus Sicherheitsgründen wird dieses Passwort weder gespeichert noch erneut angezeigt. Weitere Informationen finden Sie im Artikel „{supportUrl}“.",
+          "changePasswordTooltip": "Wenn Sie Ihr App-Passwort ändern, werden Sie in allen derzeit verbundenen E-Mail-Programmen abgemeldet.",
+          "changePasswordButtonLabel": "App-Passwort ändern",
+          "createPasswordButtonLabel": "App-Passwort erstellen",
+          "emailAliases": "Alias-Adressen",
+          "emailAliasesDescription": "Nachrichten an diese Adressen landen alle in Ihrem Hauptpostfach.",
+          "emailAliasesDescriptionTwo": "{aliasUsed} von {aliasLimit} Alias-Adressen in Verwendung",
+          "emailAliasesPrimaryChangeWarning": "Eine Änderung Ihrer primären E-Mail-Adresse kann sich auf die Anmeldung bei Apps auswirken.",
+          "catchAllTooltip": "Für alle verfügbaren Domains ist bereits eine Catch-all-Adresse eingerichtet. Sie können keine weiteren Catch-all-Adressen erstellen. {supportUrl}",
+          "catchAllUsed": "{catchAllUsed} von {catchAllLimit} Catch-all-Adressen in Verwendung",
+          "catchAll": "Catch-all",
+          "primary": "Primär",
+          "subscription": "Abonnement",
+          "makePrimary": "Als primäre Adresse festlegen",
+          "delete": "Löschen",
+          "name": "Name",
+          "submit": "Absenden",
+          "requiredFieldsNotSet": "Geben Sie einen Namen und eine Domain an.",
+          "nameHelp": "Verwenden Sie 3 bis 40 Zeichen. Das Pluszeichen (+) ist nicht erlaubt.",
+          "nameCatchAllHelp": "Lassen Sie das Feld leer oder geben Sie * ein, um eine Catch-all-Adresse einzurichten.",
+          "nameValidationErrorMinLength": "Verwenden Sie mindestens 3 Zeichen.",
+          "nameValidationErrorMaxLength": "Verwenden Sie höchstens 40 Zeichen.",
+          "nameValidationErrorPlusSymbol": "Das Pluszeichen (+) ist nicht erlaubt.",
+          "nameValidationErrorAsteriskSymbol": "Das Sternchen (*) ist als Teil eines Aliasnamens nicht erlaubt.",
+          "domain": "Domain",
+          "addEmailAlias": "Alias-Adresse erstellen",
+          "newPassword": "Neues Passwort",
+          "confirmPassword": "Passwort bestätigen",
+          "save": "Speichern",
+          "saving": "Wird gespeichert…",
+          "cancel": "Abbrechen",
+          "passwordsDoNotMatch": "Die Passwörter stimmen nicht überein.",
+          "passwordSetSuccessfully": "App-Passwort gespeichert",
+          "generatedPasswordDescription": "Kopieren Sie das soeben erzeugte App-Passwort. Es wird nur einmal angezeigt.",
+          "copyGeneratedPassword": "App-Passwort kopieren",
+          "anErrorOccurred": "Ein Fehler ist aufgetreten",
+          "anErrorOccurredWhileChangingPassword": "Das Passwort konnte nicht geändert werden.",
+          "displayNamePlaceholder": "Geben Sie Ihren Anzeigenamen ein",
+          "displayNameRequired": "Geben Sie einen Anzeigenamen ein.",
+          "emailAliasesArticleTitle": "Alias-Adressen einrichten",
+          "emailAliasesCatchAllArticleTitle": "Eine Catch-all-Adresse einrichten",
+          "emailAliasSupportText": "Hilfe zu Alias-Adressen finden Sie unter „{emailAliasesSupportLink}“. Weitere Informationen zu Catch-all-Adressen finden Sie unter „{emailAliasesCatchAllSupportLink}“.",
+          "aliasActions": "Aktionen für diese Alias-Adresse",
+          "appPasswordManager": {
+            "description": "Erstellen Sie App-Passwörter, um sich mit einem gängigen E-Mail-Programm bei Thundermail anzumelden.",
+            "tooltip": "Aus Sicherheitsgründen werden App-Passwörter weder gespeichert noch erneut angezeigt. Weitere Informationen finden Sie im Artikel „{supportUrl}“.",
+            "moreInformation": "Weitere Informationen zu App-Passwörtern",
+            "listLabel": "Ihre App-Passwörter",
+            "loading": "Ihre App-Passwörter werden geladen…",
+            "unnamed": "Unbenanntes App-Passwort",
+            "created": "Erstellt am",
+            "revokeNamed": "App-Passwort „{name}“ entfernen",
+            "nameLabel": "Name der App oder des Geräts",
+            "namePlaceholder": "Thunderbird auf meinem Laptop",
+            "nameHelp": "Wählen Sie einen Namen, an dem Sie erkennen, wo Sie dieses Passwort verwenden.",
+            "generateButton": "App-Passwort erzeugen",
+            "generating": "Wird erzeugt…",
+            "handoffTitle": "App-Passwort für {name}",
+            "handoffInstruction": "Kopieren Sie dieses Passwort jetzt in Ihre App. Zu Ihrer Sicherheit wird es nur einmal angezeigt.",
+            "copyFailed": "Das automatische Kopieren ist fehlgeschlagen. Markieren Sie das Passwort und kopieren Sie es selbst.",
+            "done": "Fertig, ich habe es gespeichert",
+            "revokeTitle": "App-Passwort entfernen?",
+            "revokeDescription": "Apps, die mit dem App-Passwort „{name}“ angemeldet sind, verlieren den Zugriff auf Ihr Postfach. Ihre anderen App-Passwörter funktionieren weiterhin.",
+            "revoking": "Wird entfernt…",
+            "confirmRevoke": "App-Passwort entfernen",
+            "revoked": "„{name}“ wurde entfernt.",
+            "loadError": "Ihre App-Passwörter konnten nicht geladen werden.",
+            "retry": "Erneut versuchen",
+            "genericError": "Ein Fehler ist aufgetreten. Bitte versuchen Sie es erneut.",
+            "sessionExpired": "Ihre Sitzung ist abgelaufen. Bitte melden Sie sich erneut an."
+          }
+        },
+        "customDomains": {
+          "customDomains": "Eigene Domains",
+          "customDomainsDescriptionInitial": "Erstellen Sie persönliche E-Mail-Adressen mit Ihrer eigenen Domain.",
+          "customDomainsDescriptionAdd": "Fügen Sie Ihrem Konto eine eigene Domain hinzu, um Alias-Adressen unter dieser Domain zu erstellen.",
+          "domainsAdded": "{domainCount} von {domainLimit} eigenen Domains in Verwendung",
+          "verified": "Bestätigt",
+          "pending": "Ausstehend",
+          "failed": "Fehlgeschlagen",
+          "emailsCount": "0 Alias-Adressen | 1 Alias-Adresse | {count} Alias-Adressen",
+          "addDomain": "Domain hinzufügen",
+          "enterCustomDomain": "Eigene Domain eingeben",
+          "domainPlaceholder": "example.com",
+          "domainHelp": "Geben Sie eine Domain ein, die Sie bereits bei GoDaddy, Namecheap, Squarespace Domains oder einem anderen Registrar registriert haben.",
+          "continue": "Weiter",
+          "verifyStepTitle": "Nächster Schritt: DNS-Einträge für Thundermail hinzufügen",
+          "verifyStepOneTitle": "1. DNS-Einstellungen Ihrer Domain öffnen",
+          "verifyStepOne": "Melden Sie sich bei dem Anbieter an, bei dem Sie Ihre Domain registriert haben, beispielsweise GoDaddy, Squarespace Domains oder Namecheap. Öffnen Sie dort die DNS-Einstellungen.",
+          "verifyStepTwoTitle": "2. Alte E-Mail-Einträge entfernen",
+          "verifyStepTwo": "Löschen Sie alle vorhandenen MX-, TXT- oder SRV-Einträge, die für E-Mail verwendet werden. So können E-Mails für Ihre Domain künftig über Thundermail zugestellt werden.",
+          "verifyStepThreeTitle": "3. DNS-Einträge für Thundermail hinzufügen",
+          "verifyStepThree": "Fügen Sie die folgenden Einträge in den DNS-Einstellungen Ihrer Domain hinzu. Übernehmen Sie jeden Eintrag genau wie unten angegeben.",
+          "verifyStepNoteTip": "Tipp:",
+          "verifyStepNote": "{'Wenn Ihr Registrar für die Stammdomain kein „@“ zulässt, lassen Sie das Feld „Name/Host“ leer. Weisen Sie Thundermail bei den SRV-Einträgen den niedrigsten Zahlenwert für die Priorität zu.'}",
+          "verifyStepButton": "Domain überprüfen",
+          "viewDnsRecords": "DNS-Einträge anzeigen",
+          "recordsTableHeaderType": "Typ",
+          "recordsTableHeaderNameHost": "{'Name/Host'}",
+          "recordsTableHeaderValueData": "{'Wert/Daten'}",
+          "recordsTableHeaderPriority": "Priorität",
+          "recordConflictWarning": "Konflikt erkannt. Ersetzen Sie {currentValue} durch den Wert aus der Zeile darüber.",
+          "mxRecordConflictWarning": "Dieser Eintrag verursacht einen Konflikt. Entfernen Sie die widersprüchlichen MX-Einträge oder ändern Sie die Priorität.",
+          "srvRecordConflictWarning": "Dieser Eintrag verursacht einen Konflikt. Weisen Sie Thundermail den niedrigsten Zahlenwert für die Priorität zu.",
+          "spfRecordConflictWarning": "Dieser Eintrag verursacht einen Konflikt. Der aktuelle SPF-Eintrag enthält {includeValue} nicht.",
+          "recordMissingWarning": "Der Eintrag fehlt.",
+          "staleDnsRecordsTitle": "Diese veralteten Einträge entfernen",
+          "staleDnsRecords": "Entfernen Sie den {type}-Eintrag für {name}, da er auf {existing_values} verweist.",
+          "verifyStepInfoTitle": "Automatische Überprüfung",
+          "verifyStepInfoDescription": "Sobald Sie die Überprüfung starten, versuchen wir einige Tage lang automatisch, Ihre Domain zu bestätigen. Gelingt dies in dieser Zeit nicht, enden die Versuche. Sie müssen die Überprüfung dann selbst erneut starten.",
+          "retry": "Erneut versuchen",
+          "delete": "Löschen",
+          "deleteModal": {
+            "title": "Alias-Adressen und Domain löschen",
+            "description": "{domain} hat {count} aktive Alias-Adresse. Wählen Sie die Adresse unten aus, um zu bestätigen, dass sie zusammen mit der Domain gelöscht wird. | {domain} hat {count} aktive Alias-Adressen. Wählen Sie die Adressen unten aus, um zu bestätigen, dass sie zusammen mit der Domain gelöscht werden.",
+            "descriptionNoAliases": "{domain} hat keine aktiven Alias-Adressen. Möchten Sie diese Domain wirklich löschen?",
+            "existingAliases": "Vorhandene Alias-Adressen",
+            "cancel": "Abbrechen",
+            "confirm": "Domain und Alias-Adressen löschen"
+          },
+          "verify": "Überprüfen",
+          "reVerify": "Erneut überprüfen",
+          "domainAlreadyExists": "Diese Domain ist bereits vorhanden.",
+          "domainAlreadyConfigured": "Diese Domain ist bereits eingerichtet. Wenn Sie einen Fehler vermuten, {link}.",
+          "reachOutToSupport": "wenden Sie sich an den Support",
+          "mailBackendUnavailable": "Der Mailserver ist nicht erreichbar. Bitte versuchen Sie es in einigen Minuten erneut.",
+          "verificationQueued": "Wir überprüfen Ihre Domain. Sobald die Überprüfung abgeschlossen ist, erhalten Sie das Ergebnis per E-Mail.",
+          "verificationValidationErrors": {
+            "mxLookupError": "Es wurde kein MX-Eintrag gefunden, der auf Thundermail verweist.",
+            "ipLookupError": "Die IP-Adressen konnten nicht ermittelt werden.",
+            "connectionError": "Die Verbindung zum MX-Server ist fehlgeschlagen.",
+            "readGreetingError": "Es konnte nicht bestätigt werden, dass die DNS-Einträge der Domain zu Thundermail führen.",
+            "autodiscoverRecordFound": "Dieser Eintrag muss entfernt werden.",
+            "autodiscoverSrvRecordFound": "Der DNS-Eintrag für _autodiscover._tcp muss entfernt werden.",
+            "spfRecordNotFound": "Der SPF-Eintrag fehlt.",
+            "dkimRecordNotFound": "Der DKIM-Eintrag fehlt."
+          },
+          "verificationCriticalErrors": {
+            "mxLookupError": "Für die Domain wurden keine Mailserver gefunden.",
+            "ipLookupError": "Die IP-Adressen konnten nicht ermittelt werden.",
+            "connectionError": "Die Verbindung zum Mailserver ist fehlgeschlagen.",
+            "readGreetingError": "Es konnte nicht bestätigt werden, dass die DNS-Einträge der Domain zu Thundermail führen.",
+            "autodiscoverRecordFound": "Der DNS-Eintrag für autodiscover muss entfernt werden.",
+            "autodiscoverSrvRecordFound": "Der DNS-Eintrag für _autodiscover._tcp muss entfernt werden."
+          },
+          "dismissNotice": "Schließen",
+          "domainActions": "Aktionen für diese Domain"
+        },
+        "securitySettings": {
+          "securitySettings": "Sicherheitseinstellungen",
+          "accountActivity": "Aktive Anmeldungen",
+          "accountActivityDescriptionOne": "Viele E-Mail-Apps können Ihr Konto automatisch einrichten. Geben Sie dazu Ihre E-Mail-Adresse und Ihr Passwort ein.",
+          "accountActivityDescriptionTwo": "Falls die Einrichtung fehlschlägt, versuchen Sie, die Verbindung mit den Server-Einstellungen manuell einzurichten.",
+          "viewActivity": "Aktivität anzeigen",
+          "allowList": "Positivliste",
+          "allowListDescription": "Nehmen Sie wichtige Absender in die Positivliste auf, damit ihre Nachrichten den Spamfilter umgehen. Auffällige oder fehlerhaft formatierte Nachrichten können dennoch abgewiesen werden.",
+          "manageAllowList": "Positivliste verwalten"
+        }
+      },
+      "views": {
+        "securitySettings": {
+          "securitySettings": "Sicherheitseinstellungen",
+          "accountActivity": "Aktive Anmeldungen",
+          "accountActivityDescription": "Apps und Geräte, auf denen Sie derzeit angemeldet sind",
+          "loadingActiveSessions": "Aktive Sitzungen werden geladen…",
+          "errorLoadingActiveSessions": "Ihre aktiven Sitzungen konnten nicht geladen werden. Bitte versuchen Sie es erneut.",
+          "unknownDevice": "Unbekanntes Gerät",
+          "unknownLocation": "Unbekannter Standort",
+          "signOutConfirmation": "Von {device} abmelden?",
+          "signOutConfirmationDescription": "Damit beenden Sie die Sitzung und melden sich auf diesem Gerät ab.",
+          "errorSigningOutSession": "Die Sitzung konnte nicht beendet werden. Bitte versuchen Sie es erneut.",
+          "recordsTableHeaderDevice": "Browser oder Gerät",
+          "recordsTableHeaderLocation": "Standort",
+          "recordsTableHeaderAccessGiven": "Zugriff gewährt am",
+          "recordsTableHeaderSignedIn": "Angemeldet seit",
+          "recordsTableHeaderLastActive": "Zuletzt aktiv",
+          "recordsTableHeaderActions": "Aktionen",
+          "ipGeolocationAttribution": "Die Standorte sind ungefähre Angaben. Die Standortdaten zu den IP-Adressen stammen von {provider}.",
+          "noRecentDevices": "In letzter Zeit wurden keine Geräte bei Ihrem Konto angemeldet.",
+          "currentSession": "Aktuelle Sitzung",
+          "signOut": "Abmelden",
+          "connectedApps": "Verbundene Apps",
+          "connectedAppsDescription": "Hier sehen Sie, welche Apps weiterhin auf Ihr Konto zugreifen können. Wenn Sie einer App den Zugriff entziehen, wird sie auf allen Geräten vom Konto getrennt.",
+          "loadingConnectedApps": "Verbundene Apps werden geladen…",
+          "errorLoadingConnectedApps": "Ihre verbundenen Apps konnten nicht geladen werden. Bitte versuchen Sie es erneut.",
+          "removeAccessConfirmation": "{app} den Zugriff entziehen?",
+          "removeAccessConfirmationDescription": "Die Verbindung dieser App zu Ihrem Konto wird an allen Standorten getrennt.",
+          "errorRemovingAccess": "Der App konnte der Zugriff nicht entzogen werden. Bitte versuchen Sie es erneut.",
+          "recordsTableHeaderApp": "App oder Gerät",
+          "recordsTableHeaderLastAccess": "Letzter Zugriff",
+          "noConnectedApps": "Derzeit sind keine Apps verbunden.",
+          "removeAccess": "Zugriff entziehen",
+          "cancel": "Abbrechen",
+          "unknownApp": "Unbekannte App",
+          "unknownIpAddress": "Unbekannt",
+          "unknownAccessGiven": "Unbekannt",
+          "unknownLastAccess": "Unbekannt",
+          "todayAt": "Heute um {time}",
+          "yesterdayAt": "Gestern um {time}",
+          "allowList": "Positivliste",
+          "allowListDescription": "Nehmen Sie wichtige Absender in die Positivliste auf, damit ihre Nachrichten den Spamfilter umgehen. Auffällige oder fehlerhaft formatierte Nachrichten können dennoch abgewiesen werden.",
+          "manageAllowList": "Positivliste verwalten",
+          "showMore": "Mehr anzeigen",
+          "manageAllowListLabel": "E-Mail-Adresse oder Domain eingeben",
+          "manageAllowListPlaceholder": "{'name@example.com'}",
+          "manageAllowListHelperText": "{'Geben Sie eine vollständige E-Mail-Adresse ein (z. B. name@example.com).'}",
+          "addToAllowList": "Zur Positivliste hinzufügen",
+          "save": "Speichern",
+          "removedSuccessfully": "{email} wurde aus der Positivliste entfernt.",
+          "undo": "Rückgängig",
+          "removeFromAllowList": "Aus der Positivliste entfernen"
+        },
+        "signUp": {
+          "continue": "Weiter",
+          "back": "Zurück",
+          "fields": {
+            "username": "Benutzername",
+            "password": "Passwort",
+            "confirmPassword": "Passwort bestätigen",
+            "yourName": "Ihr Name",
+            "verificationEmail": "E-Mail-Adresse zur Bestätigung"
+          },
+          "step1": {
+            "title": "Konto erstellen",
+            "subtitle": "Wählen Sie Ihren Thundermail-Benutzernamen.",
+            "emailSuggestions": "Versuchen Sie es mit einem dieser Namen:",
+            "usernamePlaceholder": "ihrname",
+            "usernameHelp": "Aus diesem Namen wird Ihre E-Mail-Adresse (z. B. ihrname{domain}).",
+            "unknownError": "Dieser Benutzername konnte nicht verwendet werden. Bitte versuchen Sie es mit einem anderen.",
+            "usernameTooShort": "Der Benutzername muss mindestens {minLength} Zeichen lang sein.",
+            "usernameTooLong": "Der Benutzername darf höchstens {maxLength} Zeichen lang sein.",
+            "action": "Weiter"
+          },
+          "stepConfirmPlan": {
+            "title": "Tarif bestätigen",
+            "subtitle": "Sie erhalten ein Jahr lang vorzeitigen Zugang. Nach der Kontoeinrichtung können Sie sicher bezahlen.",
+            "action": "Konto einrichten",
+            "notInterested": "Kein Interesse",
+            "planInfoError": "Die Tarifinformationen oder das Paddle-Token fehlen.",
+            "paddleError": "Die Preisinformationen konnten nicht abgerufen werden. Fehler: {error}"
+          },
+          "step2": {
+            "title": "Passwort festlegen",
+            "subtitle": "",
+            "passwordHelp": "Wählen Sie ein starkes Passwort, das Sie noch für keinen anderen Dienst verwendet haben.",
+            "confirmPasswordHelp": "Geben Sie Ihr Passwort zur Bestätigung erneut ein.",
+            "yourNameHelp": "Geben Sie den Namen ein, der beim Versand Ihrer E-Mails als Absendername angezeigt werden soll.",
+            "confirmPasswordDoesNotMatchError": "Die beiden Passwörter müssen übereinstimmen.",
+            "action": "Weiter"
+          },
+          "step3": {
+            "title": "E-Mail-Adresse zur Bestätigung hinzufügen",
+            "subtitle": "Verwenden Sie eine E-Mail-Adresse, auf die Sie bereits zugreifen können. Sie muss sich von Ihrer neuen Thundermail-Adresse unterscheiden.",
+            "action": "E-Mail-Adresse bestätigen",
+            "verificationEmailPlaceholder": "ihrname{'@'}example.com",
+            "verificationEmailHelp": "Thundermail sendet einen Link an diese Adresse. Damit können Sie bestätigen, dass sie Ihnen gehört."
+          },
+          "step4": {
+            "title": "Prüfen Sie Ihren Posteingang",
+            "subtitle": "Sie erhalten per E-Mail eine Anleitung, wie Sie Ihr Konto aktivieren. Falls Sie die Nachricht nicht in Kürze finden, sehen Sie auch im Spam- oder Junk-Ordner nach."
+          }
+        }
+      }
+    },
+    "manageMfa": {
+      "multiFactorAuthentication": "Multi-Faktor-Authentifizierung",
+      "multiFactorAuthenticationDescription": "Die Multi-Faktor-Authentifizierung (MFA) schützt Ihr Konto, indem sie bei der Anmeldung zusätzlich zum Passwort einen weiteren Nachweis verlangt. Wir empfehlen, mindestens zwei Methoden einzurichten, damit Sie den Zugriff auf Ihr Konto behalten. Hier können Sie Ihre MFA-Methoden jederzeit ändern oder entfernen.",
+      "multiFactorAuthenticationLearnMore": "Mehr über MFA erfahren",
+      "authenticationMethods": "Authentifizierungsmethoden",
+      "confirmRemoveAuthenticatorApp": "Authenticator-Anwendung entfernen?",
+      "confirmRemoveAuthenticatorAppDescription": "Damit werden auch Ihre Wiederherstellungscodes entfernt. Die Multi-Faktor-Authentifizierung ist erst wieder aktiv, wenn Sie eine neue Authenticator-Anwendung eingerichtet haben.",
+      "confirmRemoveRecoveryCodes": "Wiederherstellungscodes entfernen?",
+      "confirmRemoveRecoveryCodesDescription": "Wenn Sie den Zugriff auf Ihre Authenticator-Anwendung verlieren, können Sie sich ohne Wiederherstellungscodes nicht mehr bei Ihrem Konto anmelden.",
+      "setupDate": "Eingerichtet am",
+      "lastUsedDate": "Zuletzt verwendet",
+      "remainingCodes": "Noch {remaining} von {total} Codes verfügbar",
+      "errors": {
+        "load": "Die Methoden für die Multi-Faktor-Authentifizierung konnten nicht geladen werden.",
+        "remove": "Die Authenticator-Anwendung konnte nicht entfernt werden.",
+        "removeRecoveryCodes": "Ihre Wiederherstellungscodes konnten nicht entfernt werden."
+      },
+      "states": {
+        "set": "Eingerichtet",
+        "notSet": "Nicht eingerichtet"
+      },
+      "actions": {
+        "edit": "Bearbeiten",
+        "regenerate": "Neu erzeugen",
+        "remove": "Entfernen",
+        "setUp": "Einrichten",
+        "cancel": "Abbrechen"
+      },
+      "authenticatorApp": {
+        "title": "Authenticator-Anwendung",
+        "description": {
+          "set": "Ihre Authenticator-Anwendung erzeugt die Einmalcodes.",
+          "notSet": "Richten Sie eine Authenticator-Anwendung ein, um Ihr Konto zusätzlich zu schützen."
+        }
+      },
+      "recoveryCodes": {
+        "title": "Wiederherstellungscodes",
+        "description": {
+          "set": "Wenn Sie den Zugriff auf Ihre Authenticator-Anwendung verlieren, können Sie einen Ihrer gespeicherten Wiederherstellungscodes verwenden.",
+          "notSet": "Erzeugen Sie einmalig verwendbare Wiederherstellungscodes, damit Sie sich auch dann anmelden können, wenn Sie den Zugriff auf Ihre Authenticator-Anwendung verlieren."
+        },
+        "requiresAuthenticator": "Richten Sie zuerst eine Authenticator-Anwendung ein. Die Wiederherstellungscodes helfen Ihnen, wenn Sie den Zugriff auf die App verlieren."
+      },
+      "recoveryPhoneNumber": {
+        "title": "Telefonnummer zur Wiederherstellung",
+        "description": {
+          "set": "Einmalcodes werden an {phoneNumber} gesendet. Die Wiederherstellung per SMS ist aktiviert.",
+          "notSet": "Hinterlegen Sie eine Telefonnummer zur Wiederherstellung, damit Sie den Zugriff auf Ihr Konto behalten."
+        }
+      },
+      "recoveryEmailAddress": {
+        "title": "E-Mail-Adresse zur Wiederherstellung",
+        "description": {
+          "set": "Einmalcodes werden an {emailAddress} gesendet. Die Wiederherstellung per E-Mail ist aktiviert.",
+          "notSet": "Hinterlegen Sie eine E-Mail-Adresse zur Wiederherstellung, damit Sie den Zugriff auf Ihr Konto behalten."
+        }
+      },
+      "modals": {
+        "verifyYourIdentity": {
+          "title": "Identität bestätigen",
+          "description": "Bestätigen Sie zum Schutz Ihres Kontos Ihre Identität, bevor Sie sensible Daten ändern.",
+          "secondFactor": "Authenticator-Anwendung oder Wiederherstellungscode",
+          "secondFactorDescription": "Bestätigen Sie im nächsten Schritt Ihre Identität mit Ihrer Authenticator-Anwendung oder einem Wiederherstellungscode.",
+          "verify": "Bestätigen",
+          "oneTimeCode": "Einmalcode",
+          "authenticatorAppCodeDescription": "Geben Sie den Code aus Ihrer Authenticator-Anwendung ein:",
+          "recoveryEmailAddressCodeDescription": "Geben Sie den Code aus der E-Mail ein:",
+          "error": "Ihre Identität konnte nicht bestätigt werden."
+        },
+        "manageAuthenticatorApp": {
+          "title": "Authenticator-Anwendung verwalten",
+          "description": "Öffnen Sie Ihre Authenticator-Anwendung und scannen Sie den QR-Code, um die App mit Ihrem Konto zu verknüpfen.",
+          "descriptionTwo": "Ihr Konto merkt sich dieses Gerät. Bei der nächsten Anmeldung genügt der Einmalcode aus Ihrer App. Sie müssen den QR-Code dann nicht erneut scannen.",
+          "qrNote": "Wenn Sie eine neue Authenticator-Anwendung einrichten, wird die bisherige aus Ihrem Konto entfernt.",
+          "qrAlt": "QR-Code zum Einrichten der Authenticator-Anwendung",
+          "enterCodeManually": "Schlüssel für die manuelle Eingabe anzeigen",
+          "manualSecret": "Schlüssel für die manuelle Einrichtung",
+          "continue": "Weiter",
+          "oneTimeCode": "Einmalcode",
+          "authenticatorAppCodeDescription": "Geben Sie den Code aus Ihrer Authenticator-Anwendung ein:",
+          "error": "Die Einrichtung der Authenticator-Anwendung konnte nicht abgeschlossen werden."
+        },
+        "manageEmailRecovery": {
+          "title": "Wiederherstellung per E-Mail verwalten",
+          "description": "Geben Sie Ihre E-Mail-Adresse ein, um einen Bestätigungscode zu erhalten. Wählen Sie „Weiter“, sobald die Nachricht mit dem Code eingetroffen ist.",
+          "email": "E-Mail-Adresse",
+          "sendCode": "Code senden",
+          "sentTo": "Der Code wurde an {email} gesendet.",
+          "didntGetCode": "Keinen Code erhalten?",
+          "continue": "Weiter"
+        },
+        "manageRecoveryCodes": {
+          "title": "Wiederherstellungscodes",
+          "description": "Bewahren Sie diese Wiederherstellungscodes an einem sicheren Ort auf. Wenn Sie den Zugriff auf Ihre Authenticator-Anwendung verlieren, können Sie jeden Code einmal verwenden.",
+          "confirmDescription": "Neu erzeugte Wiederherstellungscodes ersetzen Ihre bisherigen Codes. Sobald Sie fortfahren, werden die bisherigen Codes ungültig.",
+          "continue": "Weiter",
+          "regenerateWarning": "Wenn Sie diese neuen Wiederherstellungscodes speichern, werden alle zuvor gespeicherten Codes ungültig.",
+          "regenerate": "Neue Codes erzeugen",
+          "generating": "Wiederherstellungscodes werden erzeugt…",
+          "savedConfirmation": "Ich habe meine Wiederherstellungscodes an einem sicheren Ort gespeichert.",
+          "copy": "Kopieren",
+          "copied": "Kopiert!",
+          "download": "Herunterladen",
+          "downloadFilename": "thunderbird-wiederherstellungscodes.txt",
+          "done": "Fertig",
+          "error": "Die Wiederherstellungscodes konnten nicht erzeugt werden."
+        }
+      }
+    },
+    "privacyAndData": {
+      "deleteAccountData": "Kontodaten löschen",
+      "deleteAccountDataText": "Ihr Thundermail-Konto und alle zugehörigen Daten werden dauerhaft gelöscht. Sie können Ihr Konto danach nicht wieder aktivieren.",
+      "deleteAccountWill": "Wenn Sie Ihr Thundermail-Konto löschen, hat das folgende Auswirkungen:",
+      "deleteAccountWillOne": "Ihr Konto und alle Daten werden dauerhaft gelöscht, einschließlich Ihrer E-Mails, Kontakte, Anhänge, Termine, Passwörter und Dateien.",
+      "deleteAccountWillTwo": "Sie werden auf allen Geräten abgemeldet und verlieren den Zugriff auf die Thundermail-Dienste.",
+      "deleteAccountImportant": "Wichtig:",
+      "deleteAccountImportantOne": "Ihr Abonnement läuft nach dem Löschen der Daten weiter. Kündigen Sie es zuerst, um die Abrechnung und den Zugriff auf den Dienst zu beenden.",
+      "deleteAccountImportantTwo": "Nach X Tagen werden alle Daten gelöscht und Ihre Thundermail-Adresse kann neu vergeben werden. Während dieser Frist werden E-Mails an diese Adresse abgewiesen.",
+      "deleteAccountExport": "Exportieren Sie vor dem Fortfahren alle Daten, die Sie behalten möchten.",
+      "deleteAccountCheckbox": "Mir ist bewusst, dass meine Daten dauerhaft gelöscht werden.",
+      "enterPassword": "Geben Sie zur Bestätigung Ihr Passwort ein",
+      "deleteAccountButtonLabel": "Löschung der Daten beantragen",
+      "cancelButtonLabel": "Abbrechen"
+    },
+    "tosPrivacy": {
+      "title": "Ein letzter Schritt, bevor Sie fortfahren",
+      "description": "Lesen Sie bitte die Nutzungsbedingungen und die Datenschutzerklärung. Stimmen Sie ihnen anschließend zu, um Thundermail weiter zu nutzen.",
+      "tosTab": "Nutzungsbedingungen",
+      "privacyTab": "Datenschutzerklärung",
+      "acknowledgment": "Mit Ihrer Zustimmung bestätigen Sie, dass Sie unsere Richtlinien gelesen und verstanden haben.",
+      "declineButton": "Ablehnen und Registrierung abbrechen",
+      "declineAfterPayment": "Ablehnen und Konto kündigen",
+      "acceptButton": "Richtlinien akzeptieren und fortfahren",
+      "questionsToSupport": "Haben Sie Fragen? {supportLink}",
+      "contactSupport": "Support kontaktieren",
+      "loading": "Laden…",
+      "errorAccepting": "Ihre Zustimmung konnte nicht gespeichert werden. Bitte versuchen Sie es erneut.",
+      "errorLoading": "Die rechtlichen Dokumente konnten nicht geladen werden. Bitte versuchen Sie es später erneut.",
+      "errorDeclining": "Ihre Ablehnung konnte nicht gespeichert werden. Bitte versuchen Sie es erneut."
+    },
+    "subscribe": {
+      "lineItems": {
+        "annualLong": "Jahresabonnement",
+        "dueOn": "Fällig: {0}",
+        "quantity": "Anzahl: {0}",
+        "subtotal": "Zwischensumme",
+        "taxes": "Steuern",
+        "today": "Heute",
+        "renewal": "Sobald verlängert wird"
+      },
+      "paddleUnknownError": "Die Verbindung zu unserem Zahlungsdienstleister ist derzeit gestört. Bitte versuchen Sie es später erneut.",
+      "planSystemError": "Es ist kein Tarif vorhanden oder der Tarif ist fehlerhaft eingerichtet. Bitte korrigieren Sie dies in der Verwaltung.",
+      "paymentComplete": "Bitte warten Sie, während wir Ihre Zahlung prüfen. Sie werden in Kürze weitergeleitet.",
+      "title": "Bestellübersicht",
+      "checkoutHeading": "Zahlung",
+      "verification": {
+        "title": "Ihre Zahlung wird bearbeitet.",
+        "text": "Dies kann bis zu 48 Stunden dauern.",
+        "refreshNote": "Diese Seite wird in 15 Sekunden automatisch aktualisiert.",
+        "help": "Benötigen Sie Hilfe? Wenden Sie sich an den {0}.",
+        "support": "Support"
+      }
+    },
+    "contact": {
+      "title": "Anfrage senden",
+      "requiredFieldsText": "Mit einem Sternchen (*) gekennzeichnete Felder sind Pflichtfelder.",
+      "errorFetchingFields": "Die Felder für Ihre Supportanfrage konnten nicht geladen werden. Laden Sie die Seite neu und versuchen Sie es erneut.",
+      "errorSubmittingForm": "Das Kontaktformular konnte nicht gesendet werden. Bitte versuchen Sie es erneut.",
+      "emailHasNoAccount": "Sie haben noch kein Thundermail-Konto und möchten eines erstellen? {joinWaitlist}.",
+      "emailHasNoAccountSupport": "Benötigen Sie Hilfe zu Thunderbird für Desktop-Computer? Besuchen Sie unsere {communitySupportLink}.",
+      "joinWaitlist": "Tragen Sie sich in die Warteliste ein",
+      "communitySupportLink": "Hilfe-Community",
+      "success": "Ihre Supportanfrage wurde gesendet.",
+      "emailAddressLabel": "Ihre E-Mail-Adresse",
+      "nameLabel": "Mit welchem Namen möchten Sie angesprochen werden?",
+      "fileUploadLabel": "Dateien",
+      "dragAndDropFilesText": "Ziehen Sie Dateien hierher oder klicken Sie hier, um Dateien hochzuladen.",
+      "filesSelectedText": "Ausgewählte Dateien: {count}. Ziehen Sie weitere Dateien hierher oder klicken Sie hier, um sie hochzuladen.",
+      "remove": "Entfernen",
+      "submit": "Absenden",
+      "submitting": "Wird gesendet…"
+    }
+  },
+  "footer": {
+    "copywrite": "Thunderbird Technologies Corporation. Wir sind stolz darauf, Teil der Mozilla-Familie zu sein. Teile dieses Inhalts unterliegen dem Copyright ©1998–{currentYear} von einzelnen Mitwirkenden.",
+    "privacyPolicy": "Datenschutzerklärung",
+    "legal": "Rechtliches",
+    "status": "Status",
+    "needHelp": "Benötigen Sie Hilfe? Zum Support",
+    "ideas": "Haben Sie Ideen?"
+  }
+}
