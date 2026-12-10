@@ -1398,3 +1398,39 @@ msgstr "ファイル「{uploaded_file_name}」をアップロードできませ�
 #: src/thunderbird_accounts/telemetry/api.py:30
 msgid "The event passed is not valid."
 msgstr "指定されたイベントは無効です。"
+
+#: src/thunderbird_accounts/subscription/views.py:275
+#: src/thunderbird_accounts/subscription/views.py:284
+msgid "No active subscription found"
+msgstr "有効なサブスクリプションが見つかりませんでした。"
+
+#: src/thunderbird_accounts/subscription/views.py:290
+msgid "Subscription information incomplete"
+msgstr "サブスクリプションの情報が不足しています。"
+
+#: src/thunderbird_accounts/subscription/views.py:296
+msgid "Plan not found for user"
+msgstr "このアカウントのサブスクリプションプランが見つかりませんでした。"
+
+#: src/thunderbird_accounts/subscription/views.py:317
+msgid "Subscription plan information not available."
+msgstr "サブスクリプションプランの情報を表示できません。"
+
+#: src/thunderbird_accounts/subscription/views.py:320
+msgid "Error getting mail storage used quota"
+msgstr "メールの保存に使用している容量を確認できませんでした。"
+
+#: src/thunderbird_accounts/authentication/api.py
+#: src/thunderbird_accounts/authentication/api.py:93
+msgid "This field is required."
+msgstr "このフィールドは必須です。"
+
+#: src/thunderbird_accounts/authentication/api.py
+#: src/thunderbird_accounts/authentication/api.py:96
+msgid "Select an available language."
+msgstr "利用可能な言語を選択してください。"
+
+#: src/thunderbird_accounts/authentication/api.py
+#: src/thunderbird_accounts/authentication/api.py:102
+msgid "Could not save your language preference."
+msgstr "表示言語の設定を保存できませんでした。"

@@ -69,6 +69,8 @@
         "notSet": "未設定",
         "displayName": "表示名",
         "newDisplayName": "新しい表示名",
+        "language": "表示言語",
+        "useBrowserLanguage": "ブラウザーの言語設定を使用",
         "save": "保存",
         "saving": "保存中…",
         "cancel": "キャンセル",

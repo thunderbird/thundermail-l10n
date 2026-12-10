@@ -1555,3 +1555,41 @@ msgstr ""
 #: src/thunderbird_accounts/telemetry/api.py:30
 msgid "The event passed is not valid."
 msgstr "Das übergebene Ereignis ist ungültig."
+
+#: src/thunderbird_accounts/subscription/views.py:275
+#: src/thunderbird_accounts/subscription/views.py:284
+msgid "No active subscription found"
+msgstr "Kein aktives Abonnement gefunden"
+
+#: src/thunderbird_accounts/subscription/views.py:290
+msgid "Subscription information incomplete"
+msgstr "Ihre Abonnementdaten sind unvollständig"
+
+#: src/thunderbird_accounts/subscription/views.py:296
+msgid "Plan not found for user"
+msgstr "Für Ihr Konto wurde kein Tarif gefunden"
+
+#: src/thunderbird_accounts/subscription/views.py:317
+msgid "Subscription plan information not available."
+msgstr "Zu Ihrem Abonnementtarif sind keine Informationen verfügbar."
+
+#: src/thunderbird_accounts/subscription/views.py:320
+msgid "Error getting mail storage used quota"
+msgstr ""
+"Es konnte nicht ermittelt werden, wie viel Speicherplatz Ihre E-Mails "
+"belegen."
+
+#: src/thunderbird_accounts/authentication/api.py
+#: src/thunderbird_accounts/authentication/api.py:93
+msgid "This field is required."
+msgstr "Dieses Feld ist zwingend erforderlich."
+
+#: src/thunderbird_accounts/authentication/api.py
+#: src/thunderbird_accounts/authentication/api.py:96
+msgid "Select an available language."
+msgstr "Bitte wählen Sie eine der verfügbaren Sprachen aus."
+
+#: src/thunderbird_accounts/authentication/api.py
+#: src/thunderbird_accounts/authentication/api.py:102
+msgid "Could not save your language preference."
+msgstr "Ihre Spracheinstellung konnte nicht gespeichert werden."
