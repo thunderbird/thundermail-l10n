@@ -440,7 +440,7 @@
             "action": "Configurer le compte",
             "notInterested": "Cette offre ne m’intéresse pas",
             "planInfoError": "Les informations sur l’offre ou le jeton Paddle sont manquants.",
-            "paddleError": "Impossible de récupérer les tarifs. Erreur : {error}"
+            "paddleError": "Impossible de récupérer les tarifs."
           },
           "step2": {
             "title": "Définir un mot de passe",
@@ -470,6 +470,12 @@
       "multiFactorAuthentication": "Authentification multifacteur",
       "multiFactorAuthenticationDescription": "L’authentification multifacteur (MFA) renforce la sécurité de votre compte en exigeant une vérification en plus du mot de passe à la connexion. Nous vous recommandons de configurer au moins deux méthodes pour éviter de perdre l’accès à votre compte. Vous pouvez modifier ou supprimer ces méthodes à tout moment sur cette page.",
       "multiFactorAuthenticationLearnMore": "En savoir plus sur l’authentification multifacteur",
+      "supportLinks": {
+        "setUp": "Configurer l’authentification multifacteur (MFA)",
+        "recoverAccess": "Retrouver l’accès à votre compte si vous perdez votre appareil d’authentification",
+        "manageMethods": "Gérer vos méthodes d’authentification multifacteur (téléphone, e-mail, application)",
+        "backupCodes": "À quoi servent les codes de récupération et comment les utiliser"
+      },
       "authenticationMethods": "Méthodes d’authentification",
       "confirmRemoveAuthenticatorApp": "Supprimer l’application d’authentification ?",
       "confirmRemoveAuthenticatorAppDescription": "Vos codes de récupération seront également supprimés. Pour réactiver l’authentification multifacteur, vous devrez configurer une nouvelle application d’authentification.",
@@ -613,6 +619,7 @@
       "errorDeclining": "Impossible d’enregistrer votre refus. Veuillez réessayer."
     },
     "subscribe": {
+      "loadingPlan": "Chargement de l’offre…",
       "lineItems": {
         "annualLong": "Abonnement annuel",
         "dueOn": "À payer {0}",

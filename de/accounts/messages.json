@@ -440,7 +440,7 @@
             "action": "Konto einrichten",
             "notInterested": "Kein Interesse",
             "planInfoError": "Die Tarifinformationen oder das Paddle-Token fehlen.",
-            "paddleError": "Die Preisinformationen konnten nicht abgerufen werden. Fehler: {error}"
+            "paddleError": "Die Preisinformationen konnten nicht abgerufen werden."
           },
           "step2": {
             "title": "Passwort festlegen",
@@ -470,6 +470,12 @@
       "multiFactorAuthentication": "Multi-Faktor-Authentifizierung",
       "multiFactorAuthenticationDescription": "Die Multi-Faktor-Authentifizierung (MFA) schützt Ihr Konto, indem sie bei der Anmeldung zusätzlich zum Passwort einen weiteren Nachweis verlangt. Wir empfehlen, mindestens zwei Methoden einzurichten, damit Sie den Zugriff auf Ihr Konto behalten. Hier können Sie Ihre MFA-Methoden jederzeit ändern oder entfernen.",
       "multiFactorAuthenticationLearnMore": "Mehr über MFA erfahren",
+      "supportLinks": {
+        "setUp": "Multi-Faktor-Authentifizierung (MFA) einrichten",
+        "recoverAccess": "Kontozugriff nach Verlust des MFA-Geräts wiederherstellen",
+        "manageMethods": "MFA-Methoden verwalten (Telefon, E-Mail, App)",
+        "backupCodes": "Was Wiederherstellungscodes sind und wie Sie sie verwenden"
+      },
       "authenticationMethods": "Authentifizierungsmethoden",
       "confirmRemoveAuthenticatorApp": "Authenticator-Anwendung entfernen?",
       "confirmRemoveAuthenticatorAppDescription": "Damit werden auch Ihre Wiederherstellungscodes entfernt. Die Multi-Faktor-Authentifizierung ist erst wieder aktiv, wenn Sie eine neue Authenticator-Anwendung eingerichtet haben.",
@@ -613,6 +619,7 @@
       "errorDeclining": "Ihre Ablehnung konnte nicht gespeichert werden. Bitte versuchen Sie es erneut."
     },
     "subscribe": {
+      "loadingPlan": "Tarif wird geladen…",
       "lineItems": {
         "annualLong": "Jahresabonnement",
         "dueOn": "Fällig: {0}",

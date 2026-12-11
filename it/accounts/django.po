@@ -666,9 +666,14 @@ msgstr[1] ""
 msgid "status page"
 msgstr "pagina sullo stato dei servizi"
 
-#: src/thunderbird_accounts/core/templates/errors/tbpro_500.html:23
-msgid "Please visit our {{ website }} for more information."
-msgstr "Per ulteriori informazioni, visita la nostra {{ website }}."
+#: src/thunderbird_accounts/core/templates/errors/tbpro_500.html:22
+#, python-format
+msgid ""
+"Please visit our <a href=\"https://status.tb.pro/\">%(link_text)s</a> for "
+"more information."
+msgstr ""
+"Per ulteriori informazioni, visita la nostra <a href=\"https://status.tb.pro/"
+"\">%(link_text)s</a>."
 
 #: src/thunderbird_accounts/core/templates/index.html:12
 msgid "Thunderbird Accounts Hub"
@@ -1629,3 +1634,154 @@ msgid ""
 msgstr ""
 "… devi chiudere la finestra manualmente perché JavaScript è disattivato. Ci "
 "dispiace!"
+
+#: src/thunderbird_accounts/authentication/api.py:125
+#: src/thunderbird_accounts/authentication/api.py:139
+#: src/thunderbird_accounts/authentication/api.py:423
+#: src/thunderbird_accounts/authentication/api.py:441
+msgid "OIDC session has expired"
+msgstr "La sessione OIDC è scaduta."
+
+#: src/thunderbird_accounts/authentication/api.py:419
+msgid "session_id is required"
+msgstr "Il parametro session_id è obbligatorio."
+
+#: src/thunderbird_accounts/authentication/api.py:437
+msgid "client_id is required"
+msgstr "Il parametro client_id è obbligatorio."
+
+#: src/thunderbird_accounts/authentication/api.py:449
+msgid "Connected app not found"
+msgstr "Applicazione collegata non trovata"
+
+#: src/thunderbird_accounts/authentication/middleware.py:531
+msgid "the authentication session has expired"
+msgstr "La sessione di autenticazione è scaduta."
+
+#: src/thunderbird_accounts/authentication/rest_authentication.py:17
+msgid "User is inactive"
+msgstr "L’account utente non è attivo."
+
+#: src/thunderbird_accounts/authentication/sessions.py:55
+msgid "session_id is not a valid Keycloak session id"
+msgstr "Il valore di session_id non è un ID di sessione Keycloak valido."
+
+#: src/thunderbird_accounts/core/exceptions.py:22
+msgid "Internal server error"
+msgstr "Errore interno del server"
+
+#: src/thunderbird_accounts/subscription/views.py:354
+msgid "Send storage information is unavailable"
+msgstr "Le informazioni sullo spazio per Send non sono disponibili."
+
+#: src/thunderbird_accounts/subscription/views.py:364
+msgid "Error getting Send storage usage"
+msgstr "Impossibile recuperare i dati sullo spazio utilizzato in Send."
+
+#: src/thunderbird_accounts/support/customer.py:39
+msgid "Customer is not available."
+msgstr "I dati del cliente non sono disponibili."
+
+#: src/thunderbird_accounts/support/customer.py:43
+msgid "This email matches multiple users"
+msgstr "Questo indirizzo email corrisponde a più account."
+
+#: src/thunderbird_accounts/support/customer.py:350
+msgid "You do not have permission to view support customer data."
+msgstr ""
+"Non hai i permessi necessari per consultare i dati dei clienti nello "
+"strumento di assistenza."
+
+#: src/thunderbird_accounts/support/views.py:130
+#, python-brace-format
+msgid "{field_title} is required"
+msgstr "Il campo “{field_title}” è obbligatorio"
+
+#: src/thunderbird_accounts/support/views.py:140
+msgid "Email is required"
+msgstr "L’indirizzo email è obbligatorio"
+
+#: src/thunderbird_accounts/support/views.py:143
+msgid "Subject is required"
+msgstr "L’oggetto è obbligatorio"
+
+#: src/thunderbird_accounts/support/views.py:146
+msgid "Description is required"
+msgstr "La descrizione è obbligatoria"
+
+#: src/thunderbird_accounts/support/zendesk.py:9
+msgid "Subject"
+msgstr "Oggetto"
+
+#: src/thunderbird_accounts/support/zendesk.py:10
+msgid "How can we help?"
+msgstr "Come possiamo aiutarti?"
+
+#: src/thunderbird_accounts/support/zendesk.py:11
+msgid ""
+"Please provide details about your request or the issue you're experiencing."
+msgstr ""
+"Descrivi in dettaglio la tua richiesta o il problema che hai riscontrato."
+
+#: src/thunderbird_accounts/support/zendesk.py:12
+msgid "How urgent is this for you?"
+msgstr "Quanto è urgente la tua richiesta?"
+
+#: src/thunderbird_accounts/support/zendesk.py:13
+msgid ""
+"This helps us understand how quickly you need a response. We’ll always do "
+"our best to help."
+msgstr ""
+"In questo modo possiamo capire entro quando ti serve una risposta. Faremo "
+"sempre del nostro meglio per aiutarti."
+
+#: src/thunderbird_accounts/support/zendesk.py:14
+msgid "It’s not urgent – I just have a question or suggestion."
+msgstr "Non è urgente. Ho solo una domanda o un suggerimento."
+
+#: src/thunderbird_accounts/support/zendesk.py:15
+msgid ""
+"I’d like help soon – It’s inconvenient, but I can still use Thunderbird Pro."
+msgstr ""
+"Vorrei ricevere aiuto a breve. Il problema mi crea qualche disagio, ma posso "
+"ancora usare Thunderbird Pro."
+
+#: src/thunderbird_accounts/support/zendesk.py:16
+msgid "It’s pretty urgent – I’m blocked and really need help to keep working."
+msgstr ""
+"È piuttosto urgente. Ho bisogno di aiuto per poter riprendere il lavoro."
+
+#: src/thunderbird_accounts/support/zendesk.py:17
+msgid ""
+"It’s critical – Something is broken and I can’t use Thunderbird Pro at all."
+msgstr ""
+"La situazione è critica. Un problema mi impedisce del tutto di usare "
+"Thunderbird Pro."
+
+#: src/thunderbird_accounts/support/zendesk.py:18
+msgid "What service do you need help with?"
+msgstr "Per quale servizio hai bisogno di assistenza?"
+
+#: src/thunderbird_accounts/support/zendesk.py:20
+msgid ""
+"Select the service your question relates to so we can get you the right "
+"support as quickly as possible."
+msgstr ""
+"Seleziona il servizio a cui si riferisce la tua domanda per ricevere al più "
+"presto l’assistenza di cui hai bisogno."
+
+#: src/thunderbird_accounts/support/zendesk.py:139
+msgid "Zendesk upload failed"
+msgstr "Impossibile caricare il file su Zendesk."
+
+#: src/thunderbird_accounts/telemetry/views.py:38
+msgid "webhook not configured"
+msgstr "Il webhook non è configurato."
+
+#: src/thunderbird_accounts/telemetry/views.py:40
+msgid "invalid signature"
+msgstr "Firma non valida"
+
+#: src/thunderbird_accounts/telemetry/views.py:45
+msgid "invalid json"
+msgstr "Dati JSON non validi"
