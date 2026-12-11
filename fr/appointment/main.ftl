@@ -7,8 +7,6 @@ locale = fr
 
 # Exemple d’heure : 20:23
 time-format = %H:%M
-# Exemple de date : jeudi 4 avril 2024
-date-format = %A %-d %B %Y
 
 ## Health Check
 
@@ -19,7 +17,6 @@ health-bad = Service défaillant
 ## General Exceptions
 
 unknown-error = Une erreur inconnue est survenue. Veuillez réessayer plus tard.
-unknown-error-short = une erreur inconnue
 
 appointment-not-found = Rendez-vous introuvable.
 calendar-already-exists = Cet agenda existe déjà.
@@ -32,7 +29,6 @@ subscriber-not-found = Compte d’abonné introuvable.
 appointment-not-auth = Vous n’avez pas l’autorisation de consulter ou de modifier ce rendez-vous.
 calendar-not-auth = Vous n’avez pas l’autorisation de consulter ou de modifier cet agenda.
 schedule-not-auth = Vous n’avez pas l’autorisation de consulter ou de modifier ce planning.
-slot-not-auth = Vous n’avez pas l’autorisation de consulter ou de modifier ce créneau.
 
 account-delete-fail = Un problème est survenu lors de la suppression de vos données. L’incident a été consigné et vos données seront supprimées manuellement.
 protected-route-fail = Aucun identifiant de connexion valide n’a été fourni.
@@ -44,7 +40,6 @@ calendar-sync-fail = Une erreur est survenue lors de la synchronisation des agen
 calendar-not-active = La connexion à l’agenda est inactive.
 no-available-slots = Aucun créneau n’est disponible à la réservation.
 slot-already-taken = Le créneau sélectionné n’est plus disponible. Veuillez réessayer.
-slot-invalid-email = L’adresse e-mail que vous avez saisie n’est pas valide. Veuillez réessayer.
 not-in-allow-list = Votre adresse e-mail ne figure pas dans la liste des adresses autorisées.
 schedule-availability-invalid = Les disponibilités personnalisées ne sont pas valides. Vérifiez tous les horaires.
 
@@ -63,8 +58,6 @@ remote-calendar-reason-invalid-response = Le serveur a renvoyé une réponse inv
 event-could-not-be-accepted = Une erreur est survenue lors de l’acceptation de la réservation. Veuillez réessayer plus tard.
 event-could-not-be-deleted = Une erreur est survenue lors de la suppression du rendez-vous provisoire. Veuillez réessayer plus tard.
 
-failed-to-create-subscriber = Impossible de créer le compte d’abonné. Veuillez réessayer plus tard.
-subscriber-already-exists = Un compte d’abonné existe déjà pour cette adresse e-mail.
 subscriber-already-deleted = Ce compte d’abonné a déjà été supprimé.
 subscriber-already-enabled = Ce compte d’abonné est déjà activé.
 subscriber-self-delete = Vous ne pouvez pas supprimer votre propre compte ici.
@@ -97,7 +90,6 @@ google-connection-error = Impossible de se connecter à l’API Google. Reconnec
 google-scope-changed = Autorisez l’accès à vos agendas et à vos évènements pour utiliser Thunderbird Appointment.
 google-invalid-creds = Les identifiants Google ne sont pas valides.
 google-auth-fail = L’authentification auprès de Google a échoué.
-google-auth-expired = Votre session d’authentification Google a expiré. Veuillez réessayer.
 google-sync-fail = Une erreur est survenue lors de la synchronisation des agendas. Veuillez réessayer plus tard.
 google-connect-to-continue = Connectez au moins un compte Google pour continuer.
 google-caldav-not-supported = La connexion aux agendas Google via CalDAV n’est pas prise en charge.

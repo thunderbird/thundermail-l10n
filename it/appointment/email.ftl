@@ -3,9 +3,6 @@
 ## General
 
 -brand-name = Thunderbird Appointment
--brand-slogan = Pianifica meno. Fai di più.
--brand-sign-up-with-url = Registrati su appointment.day
--brand-sign-up-with-no-url = Registrati su
 -brand-footer = Ricevi questa email perché hai aderito alla versione beta di Thunderbird Appointment sul nostro sito.
 
                 Copyright © 2025 MZLA Technologies. Tutti i diritti riservati.
@@ -13,7 +10,6 @@
 
 mail-brand-logo = Appointment
 mail-brand-contact-form = modulo di contatto
-mail-brand-support-hint = Hai domande? Thunderbird è qui per aiutarti. Rispondi a questa email per ricevere assistenza.
 mail-brand-reply-hint = Hai domande? Thunderbird è qui per aiutarti. Scrivici tramite il { $contact_form_link }.
 
 mail-brand-footer = Thunderbird fa parte di { $mzla_link }, una società interamente controllata da Mozilla.org, un’organizzazione senza fini di lucro.
@@ -62,11 +58,6 @@ new-booking-plain = { $name } ({ $email }) ha appena prenotato un appuntamento p
 
 # $schedule_name is the name of the booking page chosen by the owner.
 new-booking-html-heading = { $name } ({ $email }) ha appena prenotato un appuntamento dalla pagina “{ $schedule_name }”:
-new-booking-html-heading-name = { $name }
-new-booking-html-heading-email = ({ $email })
-new-booking-html-heading-text = ha appena prenotato un appuntamento dalla pagina “{ $schedule_name }”:
-new-booking-html-time = { $duration } min
-
 ## Booker Cancelled Appointment
 
 # $name and $email identify the person who cancelled the booking.
@@ -75,11 +66,6 @@ booker-cancelled-plain = { $name } ({ $email }) ha annullato la sua prenotazione
                          { $day }, { $time_range } { $timezone }
 
 booker-cancelled-html-heading = { $name } ({ $email }) ha annullato la prenotazione effettuata dalla pagina “{ $schedule_name }”:
-booker-cancelled-html-heading-name = { $name }
-booker-cancelled-html-heading-email = ({ $email })
-booker-cancelled-html-heading-text = ha annullato la prenotazione effettuata dalla pagina “{ $schedule_name }”:
-booker-cancelled-html-time = { $duration } min
-
 ## Confirm Appointment
 
 confirm-mail-subject = Azione richiesta: conferma la richiesta di prenotazione di { $name }
@@ -87,7 +73,7 @@ confirm-mail-subject = Azione richiesta: conferma la richiesta di prenotazione d
 # $confirm_url and $deny_url are separate actions available to the calendar owner.
 confirm-mail-plain = { $name } ({ $email }) chiede di prenotare un appuntamento dalla pagina “{ $schedule_name }”.
 
-                    { $duration } min
+                    { mail-html-time }
                     { $day }
                     { $time_range } { $timezone }
 
@@ -148,14 +134,3 @@ zoom-invite-failed-subject = Errore nella creazione del link alla riunione Zoom
 zoom-invite-failed-html-heading = Si è verificato un errore durante la creazione della riunione Zoom per il tuo prossimo appuntamento “{ $title }”.
 zoom-invite-failed-plain = Si è verificato un errore durante la creazione della riunione Zoom per il tuo prossimo appuntamento “{ $title }”.
                            { -brand-footer }
-
-## Support Request
-
-support-mail-subject = Richiesta di assistenza: { $topic }
-support-mail-html-heading = { $requestee_name } ({ $requestee_email }) ha inviato la seguente richiesta tramite il modulo di assistenza di { -brand-name }.
-support-mail-html-topic = { $topic }
-support-mail-html-details = { $details }
-support-mail-plain = { $requestee_name } ({ $requestee_email }) ha inviato la seguente richiesta tramite il modulo di assistenza di { -brand-name }.
-                    Argomento: { $topic }
-                    Dettagli: { $details }
-                    { -brand-footer }

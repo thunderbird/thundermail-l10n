@@ -7,7 +7,7 @@ Each language has its own folder. For example, `fr/stormbox/messages.json` conta
 | `accounts/messages.json` | [Thunderbird Accounts][accounts] | The account dashboard and other web pages built with Vue |
 | `accounts/django.po` | [Thunderbird Accounts][accounts] | Messages from Django, including admin pages and emails |
 | `appointment/messages.json` | [Thunderbird Appointment][appointment] | The booking interface, settings, and Zoom help |
-| `appointment/main.ftl`, `appointment/fields.ftl`, `appointment/email.ftl` | [Thunderbird Appointment][appointment] | Calendar events, API errors, field names, and booking emails |
+| `appointment/main.ftl`, `appointment/email.ftl` | [Thunderbird Appointment][appointment] | Calendar events, API errors, and booking emails |
 | `keycloak/messages.properties` | [Thunderbird Accounts][accounts] | Custom text on Keycloak sign-in pages |
 | `services-ui/messages.json` | [Services UI][services-ui] | Shared interface components |
 | `stormbox/messages.json` | [Stormbox][stormbox] | The webmail interface |

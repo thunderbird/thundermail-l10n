@@ -3,9 +3,6 @@
 ## General
 
 -brand-name = Thunderbird Appointment
--brand-slogan = Moins de temps à planifier, plus de temps pour agir.
--brand-sign-up-with-url = Inscrivez-vous sur appointment.day
--brand-sign-up-with-no-url = Inscrivez-vous sur
 -brand-footer =
     Vous recevez cet e-mail à la suite de votre inscription sur notre site à la version bêta de Thunderbird Appointment.
 
@@ -14,14 +11,13 @@
 
 mail-brand-logo = Appointment
 mail-brand-contact-form = formulaire de contact
-mail-brand-support-hint = Des questions ? Thunderbird est là pour vous aider. Répondez à cet e-mail pour contacter l’assistance.
 mail-brand-reply-hint = Des questions ? Thunderbird est là pour vous aider. Contactez-nous via le { $contact_form_link }.
 
 mail-brand-footer = Thunderbird fait partie de { $mzla_link }, une filiale détenue à 100 % par l’organisme à but non lucratif Mozilla.org.
 mail-brand-footer-privacy = Politique de confidentialité
 mail-brand-footer-legal = Mentions légales
 mail-brand-footer-participation = Directives relatives à la participation
-mail-brand-footer-support = Besoin d’aide ? Contactez l’assistance
+mail-brand-footer-support = Besoin d’aide ? Consultez l’assistance
 
 # Variables:
 # $duration (Number) - Length of minutes the appointment will be
@@ -78,11 +74,6 @@ new-booking-plain =
 # $schedule_name (String) - The name of the schedule used to book the appointment
 # $duration (Number) - Length of minutes the appointment will be
 new-booking-html-heading = { $name } ({ $email }) vient de réserver un créneau sur la page « { $schedule_name } » :
-new-booking-html-heading-name = { $name }
-new-booking-html-heading-email = ({ $email })
-new-booking-html-heading-text = vient de réserver un créneau sur la page « { $schedule_name } » :
-new-booking-html-time = { $duration } min
-
 ## Booker Cancelled Appointment
 
 # Variables:
@@ -101,16 +92,11 @@ booker-cancelled-plain = { $name } ({ $email }) a annulé sa réservation du { $
 # $schedule_name (String) - The name of the schedule used to book the appointment
 # $duration (Number) - Length of minutes the appointment would have been
 booker-cancelled-html-heading = { $name } ({ $email }) a annulé sa réservation sur la page « { $schedule_name } » :
-booker-cancelled-html-heading-name = { $name }
-booker-cancelled-html-heading-email = ({ $email })
-booker-cancelled-html-heading-text = a annulé sa réservation sur la page « { $schedule_name } » :
-booker-cancelled-html-time = { $duration } min
-
 ## Confirm Appointment
 
 # Variables
 # $name (String) - Name of the person who requested the appointment
-confirm-mail-subject = Action requise : confirmez la demande de réservation de { $name }
+confirm-mail-subject = Action requise : confirmez la demande de réservation envoyée par { $name }
 # Variables:
 # $name (String) - Name of the person who requested the appointment
 # $email (String) - Email of the person who requested the appointment
@@ -124,7 +110,7 @@ confirm-mail-subject = Action requise : confirmez la demande de réservation de
 confirm-mail-plain =
     { $name } ({ $email }) souhaite réserver un créneau sur la page « { $schedule_name } ».
 
-    { $duration } min
+    { mail-html-time }
     { $time_range } { $timezone }
     { $day }
 
@@ -220,30 +206,4 @@ zoom-invite-failed-html-heading = Impossible de créer la réunion Zoom pour vot
 # $title - The appointment's title
 zoom-invite-failed-plain =
     Impossible de créer la réunion Zoom pour votre prochain rendez-vous « { $title } ».
-    { -brand-footer }
-
-## Support Request
-
-# Variables:
-# $topic (String) - Custom subject from the requestee
-support-mail-subject = Demande d’assistance : { $topic }
-# Variables:
-# $requestee_name (String) - Name of the person who did the request
-# $requestee_email (String) - Email address of the person who did the request
-support-mail-html-heading = { $requestee_name } ({ $requestee_email }) a envoyé la demande suivante via le formulaire d’assistance de { -brand-name }.
-# Variables:
-# $topic (String) - Topic selected by the person who did the request
-support-mail-html-topic = { $topic }
-# Variables:
-# $details (String) - Detailed description given by the person who did the request
-support-mail-html-details = { $details }
-# Variables:
-# $requestee_name (String) - Name of the person who did the request
-# $requestee_email (String) - Email address of the person who did the request
-# $topic (String) - Topic selected by the person who did the request
-# $details (String) - Detailed description given by the person who did the request
-support-mail-plain =
-    { $requestee_name } ({ $requestee_email }) a envoyé la demande suivante via le formulaire d’assistance de { -brand-name }.
-    Sujet : { $topic }
-    Détails : { $details }
     { -brand-footer }

@@ -5,7 +5,6 @@ locale = it
 
 # Format strings (Python strftime).
 time-format = %H:%M
-date-format = %A %d %B %Y
 
 ## Health Check
 
@@ -15,7 +14,6 @@ health-bad = Servizio non disponibile
 ## General Exceptions
 
 unknown-error = Si è verificato un errore sconosciuto. Riprovare più tardi.
-unknown-error-short = un errore sconosciuto
 
 appointment-not-found = Appuntamento non trovato.
 calendar-already-exists = Il calendario esiste già.
@@ -28,7 +26,6 @@ subscriber-not-found = Abbonato non trovato.
 appointment-not-auth = Non si dispone dell’autorizzazione per visualizzare o modificare questo appuntamento.
 calendar-not-auth = Non si dispone dell’autorizzazione per visualizzare o modificare questo calendario.
 schedule-not-auth = Non si dispone dell’autorizzazione per visualizzare o modificare questo programma degli appuntamenti.
-slot-not-auth = Non si dispone dell’autorizzazione per visualizzare o modificare questa fascia oraria.
 
 account-delete-fail = Si è verificato un problema durante l’eliminazione dei tuoi dati. Il problema è stato registrato e i dati verranno rimossi manualmente.
 protected-route-fail = Non sono state fornite credenziali di autenticazione valide.
@@ -40,7 +37,6 @@ calendar-sync-fail = Si è verificato un errore durante la sincronizzazione dei 
 calendar-not-active = La connessione al calendario non è attiva.
 no-available-slots = Non ci sono fasce orarie disponibili per la prenotazione.
 slot-already-taken = La fascia oraria selezionata non è più disponibile. Riprovare.
-slot-invalid-email = L’indirizzo email inserito non è valido. Riprovare.
 not-in-allow-list = L’indirizzo email non compare nell’elenco degli indirizzi consentiti.
 schedule-availability-invalid = La disponibilità personalizzata non è valida. Verificare tutti gli orari.
 
@@ -59,8 +55,6 @@ remote-calendar-reason-invalid-response = Il server ha restituito una risposta n
 event-could-not-be-accepted = Si è verificato un errore durante la conferma dei dettagli della prenotazione. Riprovare più tardi.
 event-could-not-be-deleted = Si è verificato un errore durante la rimozione dell’evento provvisorio. Riprovare più tardi.
 
-failed-to-create-subscriber = Si è verificato un errore durante la creazione dell’account dell’abbonato. Riprovare più tardi.
-subscriber-already-exists = Esiste già un abbonato con questo indirizzo email.
 subscriber-already-deleted = L’abbonato è già stato eliminato.
 subscriber-already-enabled = L’account dell’abbonato è già attivo.
 subscriber-self-delete = Da qui non è possibile eliminare il proprio account.
@@ -93,7 +87,6 @@ google-connection-error = Errore di connessione alle API di Google. Connettere n
 google-scope-changed = Per utilizzare Thunderbird Appointment è necessario consentire l’accesso ai calendari e agli eventi.
 google-invalid-creds = Le credenziali di autenticazione Google non sono valide.
 google-auth-fail = Autenticazione con Google non riuscita.
-google-auth-expired = La sessione di autenticazione con Google è scaduta. Riprovare.
 google-sync-fail = Si è verificato un errore durante la sincronizzazione dei calendari. Riprovare più tardi.
 google-connect-to-continue = Per continuare, connettere almeno un account Google.
 google-caldav-not-supported = La connessione ai calendari Google tramite CalDAV non è supportata.
@@ -148,5 +141,5 @@ account-data-readme = ============================================
                        - external_connections.csv: elenco delle tue connessioni esterne in Appointment
                        - schedules.csv: informazioni registrate sul tuo programma degli appuntamenti
                        - slots.csv: elenco delle fasce orarie per i tuoi appuntamenti
-                       - subscriber.csv: informazioni personali registrate sul tuo conto
+                       - subscriber.csv: informazioni personali che conserviamo su di te
                        - readme.txt: questo documento

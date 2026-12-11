@@ -7,8 +7,6 @@ locale = ja
 
 # Time Format: 20:23
 time-format = %H:%M
-# Date Format: 2024年4月7日 (日曜日)
-date-format = %Y年%-m月%-d日 (%A)
 
 ## Health Check
 
@@ -19,7 +17,6 @@ health-bad = サービスに異常があります
 ## General Exceptions
 
 unknown-error = 原因不明のエラーが発生しました。しばらくしてから再度試してください。
-unknown-error-short = 原因不明のエラー
 
 appointment-not-found = 予定が見つかりませんでした。
 calendar-already-exists = このカレンダーはすでに登録されています。
@@ -32,7 +29,6 @@ subscriber-not-found = 登録ユーザーが見つかりませんでした。
 appointment-not-auth = この予定を表示または変更する権限がありません。
 calendar-not-auth = このカレンダーを表示または変更する権限がありません。
 schedule-not-auth = この予約スケジュールを表示または変更する権限がありません。
-slot-not-auth = この予約枠を表示または変更する権限がありません。
 
 account-delete-fail = データの削除中に問題が発生しました。この問題は記録されました。データは担当者が手動で削除します。
 protected-route-fail = 有効な認証情報が指定されていません。
@@ -44,7 +40,6 @@ calendar-sync-fail = カレンダーの同期中にエラーが発生しまし�
 calendar-not-active = カレンダーへの接続が無効です。
 no-available-slots = 予約できる時間帯はありません。
 slot-already-taken = 選択した時間帯はすでに予約されています。再度試してください。
-slot-invalid-email = 入力したメールアドレスが正しくありません。確認してから再度試してください。
 not-in-allow-list = このメールアドレスは許可リストに登録されていません。
 schedule-availability-invalid = 指定した空き時間に誤りがあります。すべての時刻を確認してください。
 
@@ -63,8 +58,6 @@ remote-calendar-reason-invalid-response = サーバーから無効な応答が�
 event-could-not-be-accepted = 予約内容を承諾する際にエラーが発生しました。しばらくしてから再度試してください。
 event-could-not-be-deleted = 仮押さえの予定を削除する際にエラーが発生しました。しばらくしてから再度試してください。
 
-failed-to-create-subscriber = 登録ユーザーの作成中にエラーが発生しました。しばらくしてから再度試してください。
-subscriber-already-exists = このメールアドレスのユーザーはすでに登録されています。
 subscriber-already-deleted = この登録ユーザーは削除済みです。
 subscriber-already-enabled = この登録ユーザーはすでに有効です。
 subscriber-self-delete = この画面から自分のアカウントは削除できません。
@@ -97,7 +90,6 @@ google-connection-error = Google API に接続できませんでした。再接�
 google-scope-changed = Thunderbird Appointment を利用するには、カレンダーと予定へのアクセスを許可してください。
 google-invalid-creds = Google の認証情報が無効です。
 google-auth-fail = Google での認証に失敗しました。
-google-auth-expired = Google の認証セッションの有効期限が切れました。再度試してください。
 google-sync-fail = カレンダーの同期中にエラーが発生しました。しばらくしてから再度試してください。
 google-connect-to-continue = 続けるには、Google アカウントを 1 つ以上接続してください。
 google-caldav-not-supported = CalDAV を使った Google カレンダーへの接続には対応していません。
@@ -105,8 +97,8 @@ google-caldav-not-supported-details = 「Google カレンダーを接続」を�
 
 ## Frontend Facing Strings
 
-event-title-template = { $name1 } さんと { $name2 } さんの打ち合わせ
-event-title-hold = 【仮押さえ】{ $name1 } さんと { $name2 } さんの打ち合わせ
+event-title-template = { $name1 } と { $name2 } の打ち合わせ
+event-title-hold = 【仮押さえ】{ $name1 } と { $name2 } の打ち合わせ
 # If the calendar event does not have a title this will be used instead
 event-summary-default = 無題の予定
 

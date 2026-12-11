@@ -7,8 +7,6 @@ locale = de
 
 # Time Format: 20:23
 time-format = %H:%M
-# Date Format: Sunday, 04. April 2024
-date-format = %A, %d. %B %Y
 
 ## Health Check
 
@@ -19,7 +17,6 @@ health-bad = Zustand schlecht
 ## General Exceptions
 
 unknown-error = Ein unbekannter Fehler ist aufgetreten. Bitte später noch einmal versuchen.
-unknown-error-short = Unbekannter Fehler
 
 appointment-not-found = Der Termin konnte nicht gefunden werden.
 calendar-already-exists = Dieser Kalender ist bereits vorhanden.
@@ -32,7 +29,6 @@ subscriber-not-found = Der Benutzer konnte nicht gefunden werden.
 appointment-not-auth = Keine Berechtigung, diesen Termin einzusehen oder zu ändern.
 calendar-not-auth = Keine Berechtigung, diesen Kalender anzusehen oder zu ändern.
 schedule-not-auth = Keine Berechtigung, diesen Zeitplan einzusehen oder zu ändern.
-slot-not-auth = Keine Berechtigung, dieses Zeitfenster zu sehen oder zu ändern.
 
 account-delete-fail = Bei der Löschung der Daten ist ein Problem aufgetreten. Dieser Vorfall wurde protokolliert und die Daten werden manuell gelöscht.
 protected-route-fail = Keine gültigen Authentifizierungsdaten angegeben.
@@ -44,7 +40,6 @@ calendar-sync-fail = Bei der Synchronisierung von Kalendern ist ein Fehler aufge
 calendar-not-active = Der Kalender ist nicht verbunden.
 no-available-slots = Es gibt keine freien Zeitfenster zu buchen.
 slot-already-taken = Das gewählte Zeitfenster ist nicht mehr verfügbar. Bitte erneut versuchen.
-slot-invalid-email = Die angegebene E-Mail-Adresse war nicht gültig. Bitte erneut versuchen.
 not-in-allow-list = Deine E-Mail-Adresse ist nicht in der Liste erlaubter Adressen enthalten.
 schedule-availability-invalid = Die benutzerdefinierte Verfügbarkeit ist nicht gültig. Bitte alle eingegebenen Zeiten prüfen. 
 
@@ -63,8 +58,6 @@ remote-calendar-reason-invalid-response = Der Server hat eine ungültige Antwort
 event-could-not-be-accepted = Es ist ein Fehler bei der Annahme der Buchungsdaten aufgetreten. Bitte später noch einmal versuchen.
 event-could-not-be-deleted = Es ist ein Fehler beim Entfernen des vorläufigen Termins aufgetreten. Bitte später noch einmal versuchen.
 
-failed-to-create-subscriber = Es gab einen Fehler beim Anlegen der Person. Bitte später erneut versuchen.
-subscriber-already-exists = Eine Person mit dieser E-Mail-Adresse existiert bereits.
 subscriber-already-deleted = Die Person ist bereits gelöscht.
 subscriber-already-enabled = Die Person ist bereits aktiv.
 subscriber-self-delete = Die Löschung des eigenen Benutzerkontos ist hier nicht möglich.
@@ -97,11 +90,10 @@ google-connection-error = Fehler bei der Verbindung mit Google API, bitte Verbin
 google-scope-changed = Der Zugriff auf Kalender und Termine muss aktiviert sein, um Thunderbird Appointment verwenden zu können.
 google-invalid-creds = Die Anmeldedaten für die Google-Authentifizierung sind nicht gültig.
 google-auth-fail = Google-Authentifizierung fehlgeschlagen.
-google-auth-expired = Die Google-Authentifizierungssitzung ist abgelaufen, bitte erneut versuchen.
 google-sync-fail = Bei der Synchronisierung von Kalendern ist ein Fehler aufgetreten. Bitte später noch einmal versuchen.
 google-connect-to-continue = Zum Fortfahren muss mindestens ein Google-Konto verbunden werden.
 google-caldav-not-supported = Google CalDAV wird nicht unterstützt.
-google-caldav-not-supported-details = Bitte 'Google Kalender verbinden' benutzen.
+google-caldav-not-supported-details = Wähle „Mit Google Kalender verbinden“, um deinen Kalender zu verbinden.
 
 ## Frontend Facing Strings
 

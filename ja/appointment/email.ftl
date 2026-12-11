@@ -3,9 +3,6 @@
 ## General
 
 -brand-name = Thunderbird Appointment
--brand-slogan = 日程調整は手短に。やりたいことに、もっと時間を。
--brand-sign-up-with-url = appointment.day で登録
--brand-sign-up-with-no-url = 登録はこちら:
 -brand-footer = Thunderbird Appointment ベータ版にウェブサイトからご登録いただいた方に、このメールをお送りしています。
 
                 Copyright © 2025 MZLA Technologies. All rights reserved.
@@ -13,7 +10,6 @@
 
 mail-brand-logo = Appointment
 mail-brand-contact-form = お問い合わせフォーム
-mail-brand-support-hint = ご不明な点がありましたら、このメールにご返信ください。Thunderbird がサポートします。
 mail-brand-reply-hint = ご不明な点がありましたら、{ $contact_form_link }からご連絡ください。Thunderbird がサポートします。
 
 mail-brand-footer = Thunderbird は、非営利団体 Mozilla.org の完全子会社である { $mzla_link } の一部です。
@@ -40,7 +36,7 @@ invite-mail-subject = { -brand-name } からのお知らせ: 予約が確定し�
 invite-mail-plain = { -brand-footer }
 
 # $name and $email identify the person meeting the recipient.
-invite-mail-html-heading = お申し込みの { $name } さん ({ $email }) との打ち合わせが確定しました。
+invite-mail-html-heading = { $name } さん ({ $email }) との予約が確定しました。
 invite-mail-html-subheading = このメールに招待状を添付しました。
 invite-mail-html-badge = 確定済み
 # $meeting_link_url (String) - URL for the meeting.
@@ -58,11 +54,6 @@ new-booking-plain = { $name } さん ({ $email }) が { $date } の時間帯を�
 
 # $name, $email, $schedule_name, $duration - Attendee information, schedule name and duration in minutes.
 new-booking-html-heading = { $name } さん ({ $email }) が「{ $schedule_name }」で以下の時間帯を予約しました。
-new-booking-html-heading-name = { $name } さん
-new-booking-html-heading-email = ({ $email })
-new-booking-html-heading-text = 「{ $schedule_name }」に以下の予約が入りました。
-new-booking-html-time = { $duration } 分
-
 ## Booker Cancelled Appointment
 
 # $name (String) - Name of the person who cancelled the appointment.
@@ -71,11 +62,6 @@ booker-cancelled-subject = { $name } さんが予約をキャンセルしまし�
 booker-cancelled-plain = { $name } さん ({ $email }) が { $day } { $time_range } { $timezone } の予約をキャンセルしました。
 # $schedule_name - The schedule used to book the meeting.
 booker-cancelled-html-heading = { $name } さん ({ $email }) が「{ $schedule_name }」で以下の予約をキャンセルしました。
-booker-cancelled-html-heading-name = { $name } さん
-booker-cancelled-html-heading-email = ({ $email })
-booker-cancelled-html-heading-text = 「{ $schedule_name }」の以下の予約がキャンセルされました。
-booker-cancelled-html-time = { $duration } 分
-
 ## Confirm Appointment
 
 # $name (String) - Name of the person who requested the booking.
@@ -85,7 +71,7 @@ confirm-mail-subject = 【要確認】{ $name } さんからの予約リクエ�
 # $confirm_url and $deny_url are the links for responding to the request.
 confirm-mail-plain = { $name } さん ({ $email }) から「{ $schedule_name }」に予約リクエストが届きました。
 
-                    { $duration } 分
+                    { mail-html-time }
                     { $day }
                     { $time_range } { $timezone }
 
@@ -139,16 +125,3 @@ zoom-invite-failed-subject = Zoom ミーティングリンクを作成できま�
 zoom-invite-failed-html-heading = 予定「{ $title }」の Zoom ミーティングを作成できませんでした。
 zoom-invite-failed-plain = 予定「{ $title }」の Zoom ミーティングを作成できませんでした。
                            { -brand-footer }
-
-## Support Request
-
-# $topic (String) - Subject of the support request.
-support-mail-subject = お問い合わせ: { $topic }
-# $requestee_name and $requestee_email identify the person who contacted support.
-support-mail-html-heading = { $requestee_name } さん ({ $requestee_email }) から { -brand-name } のサポートフォームに以下のお問い合わせが届きました。
-support-mail-html-topic = { $topic }
-support-mail-html-details = { $details }
-support-mail-plain = { $requestee_name } さん ({ $requestee_email }) から { -brand-name } のサポートフォームに以下のお問い合わせが届きました。
-                    件名: { $topic }
-                    詳細: { $details }
-                    { -brand-footer }
