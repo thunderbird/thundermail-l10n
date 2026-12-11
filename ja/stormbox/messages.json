@@ -1526,5 +1526,22 @@
     "sessionMissingLimit": "JMAP セッションに有効な {property} がありません",
     "accountMissingLimit": "JMAP アカウント {accountId} に有効な {property} がありません",
     "unknownAccountMissingLimit": "JMAP アカウント（不明）に有効な {property} がありません"
+  },
+  "folderNames": {
+    "inbox": "受信トレイ",
+    "drafts": "下書き",
+    "scheduled": "送信予約",
+    "sent": "送信済みトレイ",
+    "archive": "アーカイブ",
+    "spam": "迷惑メール",
+    "trash": "ごみ箱",
+    "withServerName": "{name}（{serverName}）"
+  },
+  "defaultTags": {
+    "important": "重要",
+    "work": "仕事",
+    "personal": "プライベート",
+    "toDo": "ToDo",
+    "later": "後で"
   }
 }

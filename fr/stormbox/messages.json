@@ -1526,5 +1526,22 @@
     "sessionMissingLimit": "La session JMAP ne contient pas de valeur valide pour {property}",
     "accountMissingLimit": "Le compte JMAP {accountId} ne contient pas de valeur valide pour {property}",
     "unknownAccountMissingLimit": "Le compte JMAP (inconnu) ne contient pas de valeur valide pour {property}"
+  },
+  "folderNames": {
+    "inbox": "Courrier entrant",
+    "drafts": "Brouillons",
+    "scheduled": "Messages programmés",
+    "sent": "Envoyés",
+    "archive": "Archives",
+    "spam": "Indésirables",
+    "trash": "Corbeille",
+    "withServerName": "{name} ({serverName})"
+  },
+  "defaultTags": {
+    "important": "Important",
+    "work": "Travail",
+    "personal": "Personnel",
+    "toDo": "À faire",
+    "later": "En attente"
   }
 }
