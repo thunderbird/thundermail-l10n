@@ -621,7 +621,10 @@
     "subscribe": {
       "loadingPlan": "Tarif wird geladen…",
       "lineItems": {
+        "annual": "Jährlich",
         "annualLong": "Jahresabonnement",
+        "monthly": "Monatlich",
+        "monthlyLong": "Monatsabonnement",
         "dueOn": "Fällig: {0}",
         "quantity": "Anzahl: {0}",
         "subtotal": "Zwischensumme",

@@ -621,7 +621,10 @@
     "subscribe": {
       "loadingPlan": "プランを読み込み中…",
       "lineItems": {
+        "annual": "年払い",
         "annualLong": "年間サブスクリプション",
+        "monthly": "月払い",
+        "monthlyLong": "月間サブスクリプション",
         "dueOn": "{0}のお支払い額",
         "quantity": "数量: {0}",
         "subtotal": "小計",

@@ -1366,6 +1366,10 @@ msgstr "履歴"
 msgid "View on Paddle"
 msgstr "Paddle で表示"
 
+#: src/thunderbird_accounts/subscription/utils.py:12
+msgid "Our initial offering, ideal for most users"
+msgstr "サービス開始時から提供している、多くの方におすすめのプランです。"
+
 #: src/thunderbird_accounts/subscription/views.py:221
 msgid ""
 "There was a problem retrieving a secure login link for our customer portal. "

@@ -621,7 +621,10 @@
     "subscribe": {
       "loadingPlan": "Chargement de l’offre…",
       "lineItems": {
+        "annual": "Annuel",
         "annualLong": "Abonnement annuel",
+        "monthly": "Mensuel",
+        "monthlyLong": "Abonnement mensuel",
         "dueOn": "À payer {0}",
         "quantity": "Quantité : {0}",
         "subtotal": "Sous-total",
