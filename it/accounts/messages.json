@@ -440,7 +440,7 @@
             "action": "Configura account",
             "notInterested": "Non mi interessa",
             "planInfoError": "Mancano le informazioni sul piano o il token di Paddle.",
-            "paddleError": "Impossibile recuperare le informazioni sul prezzo. {error}"
+            "paddleError": "Impossibile recuperare le informazioni sul prezzo."
           },
           "step2": {
             "title": "Imposta una password",
@@ -448,6 +448,7 @@
             "passwordHelp": "Usa una password sicura che non hai mai usato altrove.",
             "confirmPasswordHelp": "Inserisci di nuovo la password per confermarla.",
             "yourNameHelp": "Inserisci il nome che i destinatari vedranno quando invii un messaggio.",
+            "passwordRequirementsError": "La password non soddisfa i requisiti. Scegli un’altra password e riprova.",
             "confirmPasswordDoesNotMatchError": "La password di conferma deve corrispondere alla password scelta.",
             "action": "Avanti"
           },
@@ -469,6 +470,12 @@
       "multiFactorAuthentication": "Autenticazione a più fattori",
       "multiFactorAuthenticationDescription": "L’autenticazione a più fattori (MFA) protegge il tuo account richiedendo, oltre alla password, un’altra verifica per accedere. Ti consigliamo di configurare almeno due metodi per evitare di perdere l’accesso. Puoi modificare o rimuovere i metodi di autenticazione in qualsiasi momento da questa schermata.",
       "multiFactorAuthenticationLearnMore": "Ulteriori informazioni sull’autenticazione a più fattori",
+      "supportLinks": {
+        "setUp": "Come configurare l’autenticazione a più fattori (MFA)",
+        "recoverAccess": "Come recuperare l’accesso all’account se perdi il dispositivo MFA",
+        "manageMethods": "Gestire i metodi di autenticazione a più fattori (telefono, email e applicazione)",
+        "backupCodes": "A cosa servono i codici di recupero e come usarli"
+      },
       "authenticationMethods": "Metodi di autenticazione",
       "confirmRemoveAuthenticatorApp": "Rimuovere l’applicazione di autenticazione?",
       "confirmRemoveAuthenticatorAppDescription": "Verranno rimossi anche i codici di recupero. Per riattivare l’autenticazione a più fattori dovrai configurare una nuova applicazione di autenticazione.",
@@ -575,6 +582,12 @@
       }
     },
     "privacyAndData": {
+      "supportLinks": {
+        "accountHelp": "Hai bisogno di aiuto con il tuo account?",
+        "emailHelp": "Problemi con la ricezione o l’invio di email?",
+        "changeEmailAddress": "Cambia il tuo indirizzo email",
+        "exportData": "Esporta i tuoi dati"
+      },
       "deleteAccountData": "Elimina i dati dell’account",
       "deleteAccountDataText": "Il tuo account Thundermail e tutti i dati verranno eliminati definitivamente. Non potrai riattivare l’account.",
       "deleteAccountWill": "Se elimini il tuo account Thundermail:",
@@ -606,8 +619,12 @@
       "errorDeclining": "Impossibile registrare il rifiuto. Riprova."
     },
     "subscribe": {
+      "loadingPlan": "Caricamento del piano…",
       "lineItems": {
+        "annual": "Annuale",
         "annualLong": "Abbonamento annuale",
+        "monthly": "Mensile",
+        "monthlyLong": "Abbonamento mensile",
         "dueOn": "Da pagare {0}",
         "quantity": "Quantità: {0}",
         "subtotal": "Subtotale",
@@ -641,6 +658,7 @@
       "emailAddressLabel": "Il tuo indirizzo email",
       "nameLabel": "Come preferisci farti chiamare?",
       "fileUploadLabel": "File",
+      "uploadFiles": "Carica file",
       "dragAndDropFilesText": "Trascina qui i file o fai clic per caricarli",
       "filesSelectedText": "File selezionati: {count}. Trascina qui altri file o fai clic per caricarli",
       "remove": "Rimuovi",

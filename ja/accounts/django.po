@@ -593,9 +593,14 @@ msgstr[0] "登録許可リストにメールアドレスを {add_amount} 件イ�
 msgid "status page"
 msgstr "稼働状況ページ"
 
-#: src/thunderbird_accounts/core/templates/errors/tbpro_500.html:23
-msgid "Please visit our {{ website }} for more information."
-msgstr "詳しくは、{{ website }}をご覧ください。"
+#: src/thunderbird_accounts/core/templates/errors/tbpro_500.html:22
+#, python-format
+msgid ""
+"Please visit our <a href=\"https://status.tb.pro/\">%(link_text)s</a> for "
+"more information."
+msgstr ""
+"詳しくは、<a href=\"https://status.tb.pro/\">%(link_text)s</a>をご覧くださ"
+"い。"
 
 #: src/thunderbird_accounts/core/templates/index.html:12
 msgid "Thunderbird Accounts Hub"
@@ -1361,6 +1366,10 @@ msgstr "履歴"
 msgid "View on Paddle"
 msgstr "Paddle で表示"
 
+#: src/thunderbird_accounts/subscription/utils.py:12
+msgid "Our initial offering, ideal for most users"
+msgstr "サービス開始時から提供している、多くの方におすすめのプランです。"
+
 #: src/thunderbird_accounts/subscription/views.py:221
 msgid ""
 "There was a problem retrieving a secure login link for our customer portal. "
@@ -1434,3 +1443,185 @@ msgstr "利用可能な言語を選択してください。"
 #: src/thunderbird_accounts/authentication/api.py:102
 msgid "Could not save your language preference."
 msgstr "表示言語の設定を保存できませんでした。"
+
+#: src/thunderbird_accounts/mail/views.py:404
+msgid ""
+"An error occurred while creating the custom domain. Please try again later."
+msgstr "独自ドメインの作成中にエラーが発生しました。しばらくしてからもう一度お試しください。"
+
+#: src/thunderbird_accounts/mail/views.py:437
+msgid ""
+"An error occurred while getting the DNS records. Please try again later."
+msgstr "DNS レコードの取得中にエラーが発生しました。しばらくしてからもう一度お試しください。"
+
+#: src/thunderbird_accounts/mail/views.py:468
+msgid "An error occurred while verifying the domain. Please try again later."
+msgstr "ドメインの確認中にエラーが発生しました。しばらくしてからもう一度お試しください。"
+
+#: src/thunderbird_accounts/mail/views.py:602
+msgid ""
+"An error occurred while removing the custom domain. Please try again later."
+msgstr "独自ドメインの削除中にエラーが発生しました。しばらくしてからもう一度お試しください。"
+
+#: src/thunderbird_accounts/authentication/templates/authentication/oidc_callback_success.html:8
+msgid "Logging you in"
+msgstr "ログインしています"
+
+#: src/thunderbird_accounts/authentication/templates/authentication/oidc_callback_success.html:12
+msgid "Continue to complete your login"
+msgstr "次へ進んでログインを完了する"
+
+#: src/thunderbird_accounts/subscription/templates/close_window.html:4
+msgid "You may close this window."
+msgstr "このウィンドウは閉じてもかまいません。"
+
+#: src/thunderbird_accounts/subscription/templates/close_window.html:5
+msgid ""
+"…you’ll need to close the window manually because you do not have JavaScript"
+" enabled. Sorry!"
+msgstr "…申し訳ありませんが、JavaScript が無効になっているため、このウィンドウを手動で閉じてください。"
+
+#: src/thunderbird_accounts/authentication/api.py:125
+#: src/thunderbird_accounts/authentication/api.py:139
+#: src/thunderbird_accounts/authentication/api.py:423
+#: src/thunderbird_accounts/authentication/api.py:441
+msgid "OIDC session has expired"
+msgstr "OIDC セッションの有効期限が切れました。"
+
+#: src/thunderbird_accounts/authentication/api.py:419
+msgid "session_id is required"
+msgstr "session_id は必須です。"
+
+#: src/thunderbird_accounts/authentication/api.py:437
+msgid "client_id is required"
+msgstr "client_id は必須です。"
+
+#: src/thunderbird_accounts/authentication/api.py:449
+msgid "Connected app not found"
+msgstr "連携アプリが見つかりませんでした。"
+
+#: src/thunderbird_accounts/authentication/middleware.py:531
+msgid "the authentication session has expired"
+msgstr "認証セッションの有効期限が切れました。"
+
+#: src/thunderbird_accounts/authentication/rest_authentication.py:17
+msgid "User is inactive"
+msgstr "ユーザーアカウントが無効です。"
+
+#: src/thunderbird_accounts/authentication/sessions.py:55
+msgid "session_id is not a valid Keycloak session id"
+msgstr "session_id は有効な Keycloak セッション ID ではありません。"
+
+#: src/thunderbird_accounts/core/exceptions.py:22
+msgid "Internal server error"
+msgstr "サーバー内部でエラーが発生しました。"
+
+#: src/thunderbird_accounts/subscription/views.py:354
+msgid "Send storage information is unavailable"
+msgstr "Send の保存容量に関する情報は利用できません。"
+
+#: src/thunderbird_accounts/subscription/views.py:364
+msgid "Error getting Send storage usage"
+msgstr "Send の使用容量を取得できませんでした。"
+
+#: src/thunderbird_accounts/support/customer.py:39
+msgid "Customer is not available."
+msgstr "顧客情報を表示できません。"
+
+#: src/thunderbird_accounts/support/customer.py:43
+msgid "This email matches multiple users"
+msgstr "このメールアドレスに一致するユーザーが複数見つかりました。"
+
+#: src/thunderbird_accounts/support/customer.py:350
+msgid "You do not have permission to view support customer data."
+msgstr "サポート用の顧客情報を閲覧する権限がありません。"
+
+#: src/thunderbird_accounts/support/views.py:130
+#, python-brace-format
+msgid "{field_title} is required"
+msgstr "「{field_title}」は必須です"
+
+#: src/thunderbird_accounts/support/views.py:140
+msgid "Email is required"
+msgstr "メールアドレスを入力してください"
+
+#: src/thunderbird_accounts/support/views.py:143
+msgid "Subject is required"
+msgstr "件名を入力してください"
+
+#: src/thunderbird_accounts/support/views.py:146
+msgid "Description is required"
+msgstr "お問い合わせの内容を入力してください"
+
+#: src/thunderbird_accounts/support/zendesk.py:9
+msgid "Subject"
+msgstr "件名"
+
+#: src/thunderbird_accounts/support/zendesk.py:10
+msgid "How can we help?"
+msgstr "どのようなご用件ですか？"
+
+#: src/thunderbird_accounts/support/zendesk.py:11
+msgid ""
+"Please provide details about your request or the issue you're experiencing."
+msgstr "お問い合わせの内容や、お困りの状況を詳しくご記入ください。"
+
+#: src/thunderbird_accounts/support/zendesk.py:12
+msgid "How urgent is this for you?"
+msgstr "どのくらいお急ぎですか？"
+
+#: src/thunderbird_accounts/support/zendesk.py:13
+msgid ""
+"This helps us understand how quickly you need a response. We’ll always do "
+"our best to help."
+msgstr ""
+"いつごろまでに回答が必要かを把握するためにお尋ねしています。どの場合も、でき"
+"る限りサポートします。"
+
+#: src/thunderbird_accounts/support/zendesk.py:14
+msgid "It’s not urgent – I just have a question or suggestion."
+msgstr "急いでいません。質問や提案があります。"
+
+#: src/thunderbird_accounts/support/zendesk.py:15
+msgid ""
+"I’d like help soon – It’s inconvenient, but I can still use Thunderbird Pro."
+msgstr ""
+"早めの対応を希望します。不便ですが、Thunderbird Pro は引き続き利用できます。"
+
+#: src/thunderbird_accounts/support/zendesk.py:16
+msgid "It’s pretty urgent – I’m blocked and really need help to keep working."
+msgstr ""
+"かなり急いでいます。作業が止まっていて、再開するにはサポートが必要です。"
+
+#: src/thunderbird_accounts/support/zendesk.py:17
+msgid ""
+"It’s critical – Something is broken and I can’t use Thunderbird Pro at all."
+msgstr "緊急です。不具合のため、Thunderbird Pro をまったく利用できません。"
+
+#: src/thunderbird_accounts/support/zendesk.py:18
+msgid "What service do you need help with?"
+msgstr "どのサービスについてのお問い合わせですか？"
+
+#: src/thunderbird_accounts/support/zendesk.py:20
+msgid ""
+"Select the service your question relates to so we can get you the right "
+"support as quickly as possible."
+msgstr ""
+"速やかに適切なサポートをご案内できるよう、お問い合わせの対象となるサービスを"
+"選択してください。"
+
+#: src/thunderbird_accounts/support/zendesk.py:139
+msgid "Zendesk upload failed"
+msgstr "Zendesk にファイルをアップロードできませんでした。"
+
+#: src/thunderbird_accounts/telemetry/views.py:38
+msgid "webhook not configured"
+msgstr "Webhook が設定されていません。"
+
+#: src/thunderbird_accounts/telemetry/views.py:40
+msgid "invalid signature"
+msgstr "署名が正しくありません。"
+
+#: src/thunderbird_accounts/telemetry/views.py:45
+msgid "invalid json"
+msgstr "JSON の形式が正しくありません。"

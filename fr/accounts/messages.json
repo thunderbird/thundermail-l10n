@@ -440,7 +440,7 @@
             "action": "Configurer le compte",
             "notInterested": "Cette offre ne m’intéresse pas",
             "planInfoError": "Les informations sur l’offre ou le jeton Paddle sont manquants.",
-            "paddleError": "Impossible de récupérer les tarifs. Erreur : {error}"
+            "paddleError": "Impossible de récupérer les tarifs."
           },
           "step2": {
             "title": "Définir un mot de passe",
@@ -448,6 +448,7 @@
             "passwordHelp": "Utilisez un mot de passe robuste que vous n’avez jamais utilisé ailleurs.",
             "confirmPasswordHelp": "Saisissez à nouveau votre mot de passe pour le confirmer.",
             "yourNameHelp": "Choisissez le nom que vos destinataires verront lorsque vous leur enverrez des messages.",
+            "passwordRequirementsError": "Votre mot de passe ne répond pas aux exigences. Choisissez-en un autre et réessayez.",
             "confirmPasswordDoesNotMatchError": "Les deux mots de passe doivent être identiques.",
             "action": "Suivant"
           },
@@ -469,6 +470,12 @@
       "multiFactorAuthentication": "Authentification multifacteur",
       "multiFactorAuthenticationDescription": "L’authentification multifacteur (MFA) renforce la sécurité de votre compte en exigeant une vérification en plus du mot de passe à la connexion. Nous vous recommandons de configurer au moins deux méthodes pour éviter de perdre l’accès à votre compte. Vous pouvez modifier ou supprimer ces méthodes à tout moment sur cette page.",
       "multiFactorAuthenticationLearnMore": "En savoir plus sur l’authentification multifacteur",
+      "supportLinks": {
+        "setUp": "Configurer l’authentification multifacteur (MFA)",
+        "recoverAccess": "Retrouver l’accès à votre compte si vous perdez votre appareil d’authentification",
+        "manageMethods": "Gérer vos méthodes d’authentification multifacteur (téléphone, e-mail, application)",
+        "backupCodes": "À quoi servent les codes de récupération et comment les utiliser"
+      },
       "authenticationMethods": "Méthodes d’authentification",
       "confirmRemoveAuthenticatorApp": "Supprimer l’application d’authentification ?",
       "confirmRemoveAuthenticatorAppDescription": "Vos codes de récupération seront également supprimés. Pour réactiver l’authentification multifacteur, vous devrez configurer une nouvelle application d’authentification.",
@@ -575,6 +582,12 @@
       }
     },
     "privacyAndData": {
+      "supportLinks": {
+        "accountHelp": "Besoin d’aide pour votre compte ?",
+        "emailHelp": "Des difficultés à recevoir ou à envoyer des messages ?",
+        "changeEmailAddress": "Changer d’adresse e-mail",
+        "exportData": "Exporter vos données"
+      },
       "deleteAccountData": "Supprimer les données du compte",
       "deleteAccountDataText": "Votre compte Thundermail et toutes ses données seront définitivement supprimés. Vous ne pourrez pas réactiver votre compte.",
       "deleteAccountWill": "La suppression de votre compte Thundermail aura les conséquences suivantes :",
@@ -606,8 +619,12 @@
       "errorDeclining": "Impossible d’enregistrer votre refus. Veuillez réessayer."
     },
     "subscribe": {
+      "loadingPlan": "Chargement de l’offre…",
       "lineItems": {
+        "annual": "Annuel",
         "annualLong": "Abonnement annuel",
+        "monthly": "Mensuel",
+        "monthlyLong": "Abonnement mensuel",
         "dueOn": "À payer {0}",
         "quantity": "Quantité : {0}",
         "subtotal": "Sous-total",
@@ -641,6 +658,7 @@
       "emailAddressLabel": "Votre adresse e-mail",
       "nameLabel": "Nom à utiliser pour vous répondre",
       "fileUploadLabel": "Fichiers",
+      "uploadFiles": "Envoyer des fichiers",
       "dragAndDropFilesText": "Glissez-déposez vos fichiers ici ou cliquez pour les sélectionner.",
       "filesSelectedText": "Fichiers sélectionnés : {count}. Pour en ajouter d’autres, glissez-déposez-les ici ou cliquez pour les sélectionner.",
       "remove": "Retirer",

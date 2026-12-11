@@ -440,7 +440,7 @@
             "action": "Konto einrichten",
             "notInterested": "Kein Interesse",
             "planInfoError": "Die Tarifinformationen oder das Paddle-Token fehlen.",
-            "paddleError": "Die Preisinformationen konnten nicht abgerufen werden. Fehler: {error}"
+            "paddleError": "Die Preisinformationen konnten nicht abgerufen werden."
           },
           "step2": {
             "title": "Passwort festlegen",
@@ -448,6 +448,7 @@
             "passwordHelp": "Wählen Sie ein starkes Passwort, das Sie noch für keinen anderen Dienst verwendet haben.",
             "confirmPasswordHelp": "Geben Sie Ihr Passwort zur Bestätigung erneut ein.",
             "yourNameHelp": "Geben Sie den Namen ein, der beim Versand Ihrer E-Mails als Absendername angezeigt werden soll.",
+            "passwordRequirementsError": "Ihr Passwort erfüllt die Anforderungen nicht. Wählen Sie ein anderes Passwort und versuchen Sie es erneut.",
             "confirmPasswordDoesNotMatchError": "Die beiden Passwörter müssen übereinstimmen.",
             "action": "Weiter"
           },
@@ -469,6 +470,12 @@
       "multiFactorAuthentication": "Multi-Faktor-Authentifizierung",
       "multiFactorAuthenticationDescription": "Die Multi-Faktor-Authentifizierung (MFA) schützt Ihr Konto, indem sie bei der Anmeldung zusätzlich zum Passwort einen weiteren Nachweis verlangt. Wir empfehlen, mindestens zwei Methoden einzurichten, damit Sie den Zugriff auf Ihr Konto behalten. Hier können Sie Ihre MFA-Methoden jederzeit ändern oder entfernen.",
       "multiFactorAuthenticationLearnMore": "Mehr über MFA erfahren",
+      "supportLinks": {
+        "setUp": "Multi-Faktor-Authentifizierung (MFA) einrichten",
+        "recoverAccess": "Kontozugriff nach Verlust des MFA-Geräts wiederherstellen",
+        "manageMethods": "MFA-Methoden verwalten (Telefon, E-Mail, App)",
+        "backupCodes": "Was Wiederherstellungscodes sind und wie Sie sie verwenden"
+      },
       "authenticationMethods": "Authentifizierungsmethoden",
       "confirmRemoveAuthenticatorApp": "Authenticator-Anwendung entfernen?",
       "confirmRemoveAuthenticatorAppDescription": "Damit werden auch Ihre Wiederherstellungscodes entfernt. Die Multi-Faktor-Authentifizierung ist erst wieder aktiv, wenn Sie eine neue Authenticator-Anwendung eingerichtet haben.",
@@ -575,6 +582,12 @@
       }
     },
     "privacyAndData": {
+      "supportLinks": {
+        "accountHelp": "Benötigen Sie Hilfe zu Ihrem Konto?",
+        "emailHelp": "Probleme beim Empfangen oder Senden von E-Mails?",
+        "changeEmailAddress": "E-Mail-Adresse ändern",
+        "exportData": "Eigene Daten exportieren"
+      },
       "deleteAccountData": "Kontodaten löschen",
       "deleteAccountDataText": "Ihr Thundermail-Konto und alle zugehörigen Daten werden dauerhaft gelöscht. Sie können Ihr Konto danach nicht wieder aktivieren.",
       "deleteAccountWill": "Wenn Sie Ihr Thundermail-Konto löschen, hat das folgende Auswirkungen:",
@@ -606,8 +619,12 @@
       "errorDeclining": "Ihre Ablehnung konnte nicht gespeichert werden. Bitte versuchen Sie es erneut."
     },
     "subscribe": {
+      "loadingPlan": "Tarif wird geladen…",
       "lineItems": {
+        "annual": "Jährlich",
         "annualLong": "Jahresabonnement",
+        "monthly": "Monatlich",
+        "monthlyLong": "Monatsabonnement",
         "dueOn": "Fällig: {0}",
         "quantity": "Anzahl: {0}",
         "subtotal": "Zwischensumme",
@@ -641,6 +658,7 @@
       "emailAddressLabel": "Ihre E-Mail-Adresse",
       "nameLabel": "Mit welchem Namen möchten Sie angesprochen werden?",
       "fileUploadLabel": "Dateien",
+      "uploadFiles": "Dateien hochladen",
       "dragAndDropFilesText": "Ziehen Sie Dateien hierher oder klicken Sie hier, um Dateien hochzuladen.",
       "filesSelectedText": "Ausgewählte Dateien: {count}. Ziehen Sie weitere Dateien hierher oder klicken Sie hier, um sie hochzuladen.",
       "remove": "Entfernen",

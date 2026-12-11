@@ -673,9 +673,14 @@ msgstr[1] ""
 msgid "status page"
 msgstr "page d’état des services"
 
-#: src/thunderbird_accounts/core/templates/errors/tbpro_500.html:23
-msgid "Please visit our {{ website }} for more information."
-msgstr "Pour en savoir plus, consultez notre {{ website }}."
+#: src/thunderbird_accounts/core/templates/errors/tbpro_500.html:22
+#, python-format
+msgid ""
+"Please visit our <a href=\"https://status.tb.pro/\">%(link_text)s</a> for "
+"more information."
+msgstr ""
+"Pour en savoir plus, consultez notre <a href=\"https://status.tb.pro/\">"
+"%(link_text)s</a>."
 
 #: src/thunderbird_accounts/core/templates/index.html:12
 msgid "Thunderbird Accounts Hub"
@@ -1521,6 +1526,10 @@ msgstr "Historique"
 msgid "View on Paddle"
 msgstr "Voir dans Paddle"
 
+#: src/thunderbird_accounts/subscription/utils.py:12
+msgid "Our initial offering, ideal for most users"
+msgstr "Notre première offre, idéale pour le plus grand nombre"
+
 #: src/thunderbird_accounts/subscription/views.py:221
 msgid ""
 "There was a problem retrieving a secure login link for our customer portal. "
@@ -1601,3 +1610,201 @@ msgstr "Veuillez sélectionner l’une des langues proposées."
 #: src/thunderbird_accounts/authentication/api.py:102
 msgid "Could not save your language preference."
 msgstr "Impossible d’enregistrer votre choix de langue."
+
+#: src/thunderbird_accounts/mail/views.py:404
+msgid ""
+"An error occurred while creating the custom domain. Please try again later."
+msgstr ""
+"Une erreur est survenue lors de la création du domaine personnalisé. "
+"Veuillez réessayer plus tard."
+
+#: src/thunderbird_accounts/mail/views.py:437
+msgid ""
+"An error occurred while getting the DNS records. Please try again later."
+msgstr ""
+"Une erreur est survenue lors de la récupération des enregistrements DNS. "
+"Veuillez réessayer plus tard."
+
+#: src/thunderbird_accounts/mail/views.py:468
+msgid "An error occurred while verifying the domain. Please try again later."
+msgstr ""
+"Une erreur est survenue lors de la vérification du domaine. Veuillez "
+"réessayer plus tard."
+
+#: src/thunderbird_accounts/mail/views.py:602
+msgid ""
+"An error occurred while removing the custom domain. Please try again later."
+msgstr ""
+"Une erreur est survenue lors de la suppression du domaine personnalisé. "
+"Veuillez réessayer plus tard."
+
+#: src/thunderbird_accounts/authentication/templates/authentication/oidc_callback_success.html:8
+msgid "Logging you in"
+msgstr "Connexion en cours"
+
+#: src/thunderbird_accounts/authentication/templates/authentication/oidc_callback_success.html:12
+msgid "Continue to complete your login"
+msgstr "Continuer pour terminer la connexion"
+
+#: src/thunderbird_accounts/subscription/templates/close_window.html:4
+msgid "You may close this window."
+msgstr "Vous pouvez fermer cette fenêtre."
+
+#: src/thunderbird_accounts/subscription/templates/close_window.html:5
+msgid ""
+"…you’ll need to close the window manually because you do not have JavaScript"
+" enabled. Sorry!"
+msgstr ""
+"… vous devez fermer la fenêtre manuellement, car JavaScript est désactivé. "
+"Toutes nos excuses !"
+
+#: src/thunderbird_accounts/authentication/api.py:125
+#: src/thunderbird_accounts/authentication/api.py:139
+#: src/thunderbird_accounts/authentication/api.py:423
+#: src/thunderbird_accounts/authentication/api.py:441
+msgid "OIDC session has expired"
+msgstr "La session OIDC a expiré."
+
+#: src/thunderbird_accounts/authentication/api.py:419
+msgid "session_id is required"
+msgstr "Le paramètre session_id est obligatoire."
+
+#: src/thunderbird_accounts/authentication/api.py:437
+msgid "client_id is required"
+msgstr "Le paramètre client_id est obligatoire."
+
+#: src/thunderbird_accounts/authentication/api.py:449
+msgid "Connected app not found"
+msgstr "L’application connectée est introuvable."
+
+#: src/thunderbird_accounts/authentication/middleware.py:531
+msgid "the authentication session has expired"
+msgstr "La session d’authentification a expiré."
+
+#: src/thunderbird_accounts/authentication/rest_authentication.py:17
+msgid "User is inactive"
+msgstr "Le compte utilisateur est inactif."
+
+#: src/thunderbird_accounts/authentication/sessions.py:55
+msgid "session_id is not a valid Keycloak session id"
+msgstr ""
+"La valeur de session_id n’est pas un identifiant de session Keycloak valide."
+
+#: src/thunderbird_accounts/core/exceptions.py:22
+msgid "Internal server error"
+msgstr "Erreur interne du serveur"
+
+#: src/thunderbird_accounts/subscription/views.py:354
+msgid "Send storage information is unavailable"
+msgstr ""
+"Les informations sur l’espace de stockage de Send ne sont pas disponibles."
+
+#: src/thunderbird_accounts/subscription/views.py:364
+msgid "Error getting Send storage usage"
+msgstr "Impossible de déterminer l’espace de stockage utilisé dans Send."
+
+#: src/thunderbird_accounts/support/customer.py:39
+msgid "Customer is not available."
+msgstr "Les données du client ne sont pas disponibles."
+
+#: src/thunderbird_accounts/support/customer.py:43
+msgid "This email matches multiple users"
+msgstr "Cette adresse e-mail correspond à plusieurs comptes."
+
+#: src/thunderbird_accounts/support/customer.py:350
+msgid "You do not have permission to view support customer data."
+msgstr ""
+"Vous n’avez pas l’autorisation de consulter les données des clients dans "
+"l’outil d’assistance."
+
+#: src/thunderbird_accounts/support/views.py:130
+#, python-brace-format
+msgid "{field_title} is required"
+msgstr "Le champ « {field_title} » est obligatoire"
+
+#: src/thunderbird_accounts/support/views.py:140
+msgid "Email is required"
+msgstr "L’adresse e-mail est obligatoire"
+
+#: src/thunderbird_accounts/support/views.py:143
+msgid "Subject is required"
+msgstr "Le sujet est obligatoire"
+
+#: src/thunderbird_accounts/support/views.py:146
+msgid "Description is required"
+msgstr "La description est obligatoire"
+
+#: src/thunderbird_accounts/support/zendesk.py:9
+msgid "Subject"
+msgstr "Sujet"
+
+#: src/thunderbird_accounts/support/zendesk.py:10
+msgid "How can we help?"
+msgstr "Comment pouvons-nous vous aider ?"
+
+#: src/thunderbird_accounts/support/zendesk.py:11
+msgid ""
+"Please provide details about your request or the issue you're experiencing."
+msgstr "Décrivez en détail votre demande ou le problème que vous rencontrez."
+
+#: src/thunderbird_accounts/support/zendesk.py:12
+msgid "How urgent is this for you?"
+msgstr "Quel est le degré d’urgence de votre demande ?"
+
+#: src/thunderbird_accounts/support/zendesk.py:13
+msgid ""
+"This helps us understand how quickly you need a response. We’ll always do "
+"our best to help."
+msgstr ""
+"Cela nous aide à savoir dans quel délai vous avez besoin d’une réponse. Dans "
+"tous les cas, nous ferons de notre mieux pour vous aider."
+
+#: src/thunderbird_accounts/support/zendesk.py:14
+msgid "It’s not urgent – I just have a question or suggestion."
+msgstr "Ce n’est pas urgent. J’ai simplement une question ou une suggestion."
+
+#: src/thunderbird_accounts/support/zendesk.py:15
+msgid ""
+"I’d like help soon – It’s inconvenient, but I can still use Thunderbird Pro."
+msgstr ""
+"J’aimerais recevoir de l’aide rapidement. Le problème est gênant, mais je "
+"peux encore utiliser Thunderbird Pro."
+
+#: src/thunderbird_accounts/support/zendesk.py:16
+msgid "It’s pretty urgent – I’m blocked and really need help to keep working."
+msgstr "C’est assez urgent. Sans aide, je ne peux pas poursuivre mon travail."
+
+#: src/thunderbird_accounts/support/zendesk.py:17
+msgid ""
+"It’s critical – Something is broken and I can’t use Thunderbird Pro at all."
+msgstr ""
+"La situation est critique. Un problème m’empêche complètement d’utiliser "
+"Thunderbird Pro."
+
+#: src/thunderbird_accounts/support/zendesk.py:18
+msgid "What service do you need help with?"
+msgstr "Pour quel service avez-vous besoin d’aide ?"
+
+#: src/thunderbird_accounts/support/zendesk.py:20
+msgid ""
+"Select the service your question relates to so we can get you the right "
+"support as quickly as possible."
+msgstr ""
+"Sélectionnez le service concerné par votre question. Nous pourrons ainsi "
+"vous apporter l’aide dont vous avez besoin au plus vite."
+
+#: src/thunderbird_accounts/support/zendesk.py:139
+msgid "Zendesk upload failed"
+msgstr "L’envoi du fichier vers Zendesk a échoué."
+
+#: src/thunderbird_accounts/telemetry/views.py:38
+msgid "webhook not configured"
+msgstr "Le webhook n’est pas configuré."
+
+#: src/thunderbird_accounts/telemetry/views.py:40
+msgid "invalid signature"
+msgstr "Signature invalide"
+
+#: src/thunderbird_accounts/telemetry/views.py:45
+msgid "invalid json"
+msgstr "Données JSON invalides"
