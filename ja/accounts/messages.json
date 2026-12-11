@@ -448,6 +448,7 @@
             "passwordHelp": "他のサービスで使ったことのない、推測されにくいパスワードを設定してください。",
             "confirmPasswordHelp": "確認のため、パスワードをもう一度入力してください。",
             "yourNameHelp": "メールを送信したときに、受信者に表示される名前を入力してください。",
+            "passwordRequirementsError": "パスワードが要件を満たしていません。別のパスワードを入力して、もう一度お試しください。",
             "confirmPasswordDoesNotMatchError": "パスワードと確認用のパスワードが一致しません。",
             "action": "次へ"
           },
@@ -575,6 +576,12 @@
       }
     },
     "privacyAndData": {
+      "supportLinks": {
+        "accountHelp": "アカウントについてお困りですか？",
+        "emailHelp": "メールの送受信でお困りですか？",
+        "changeEmailAddress": "メールアドレスを変更する",
+        "exportData": "データをエクスポートする"
+      },
       "deleteAccountData": "アカウントデータの削除",
       "deleteAccountDataText": "Thundermail アカウントとすべてのデータを完全に削除します。アカウントを再び有効にすることはできません。",
       "deleteAccountWill": "Thundermail アカウントを削除すると、次のようになります。",
@@ -641,6 +648,7 @@
       "emailAddressLabel": "メールアドレス",
       "nameLabel": "ご希望の呼び名",
       "fileUploadLabel": "ファイル",
+      "uploadFiles": "ファイルをアップロード",
       "dragAndDropFilesText": "ここにファイルをドラッグ＆ドロップするか、クリックしてアップロードしてください。",
       "filesSelectedText": "{count} 個のファイルを選択しました。追加するには、ここにファイルをドラッグ＆ドロップするか、クリックしてアップロードしてください。",
       "remove": "削除",

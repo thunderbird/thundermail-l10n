@@ -448,6 +448,7 @@
             "passwordHelp": "Wählen Sie ein starkes Passwort, das Sie noch für keinen anderen Dienst verwendet haben.",
             "confirmPasswordHelp": "Geben Sie Ihr Passwort zur Bestätigung erneut ein.",
             "yourNameHelp": "Geben Sie den Namen ein, der beim Versand Ihrer E-Mails als Absendername angezeigt werden soll.",
+            "passwordRequirementsError": "Ihr Passwort erfüllt die Anforderungen nicht. Wählen Sie ein anderes Passwort und versuchen Sie es erneut.",
             "confirmPasswordDoesNotMatchError": "Die beiden Passwörter müssen übereinstimmen.",
             "action": "Weiter"
           },
@@ -575,6 +576,12 @@
       }
     },
     "privacyAndData": {
+      "supportLinks": {
+        "accountHelp": "Benötigen Sie Hilfe zu Ihrem Konto?",
+        "emailHelp": "Probleme beim Empfangen oder Senden von E-Mails?",
+        "changeEmailAddress": "E-Mail-Adresse ändern",
+        "exportData": "Eigene Daten exportieren"
+      },
       "deleteAccountData": "Kontodaten löschen",
       "deleteAccountDataText": "Ihr Thundermail-Konto und alle zugehörigen Daten werden dauerhaft gelöscht. Sie können Ihr Konto danach nicht wieder aktivieren.",
       "deleteAccountWill": "Wenn Sie Ihr Thundermail-Konto löschen, hat das folgende Auswirkungen:",
@@ -641,6 +648,7 @@
       "emailAddressLabel": "Ihre E-Mail-Adresse",
       "nameLabel": "Mit welchem Namen möchten Sie angesprochen werden?",
       "fileUploadLabel": "Dateien",
+      "uploadFiles": "Dateien hochladen",
       "dragAndDropFilesText": "Ziehen Sie Dateien hierher oder klicken Sie hier, um Dateien hochzuladen.",
       "filesSelectedText": "Ausgewählte Dateien: {count}. Ziehen Sie weitere Dateien hierher oder klicken Sie hier, um sie hochzuladen.",
       "remove": "Entfernen",

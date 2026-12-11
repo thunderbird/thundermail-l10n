@@ -1582,3 +1582,249 @@ msgstr "Seleziona una delle lingue disponibili."
 #: src/thunderbird_accounts/authentication/api.py:102
 msgid "Could not save your language preference."
 msgstr "Impossibile salvare la lingua di visualizzazione selezionata."
+
+#: src/thunderbird_accounts/mail/views.py:404
+msgid ""
+"An error occurred while creating the custom domain. Please try again later."
+msgstr ""
+"Si è verificato un errore durante la creazione del dominio personalizzato. "
+"Riprova più tardi."
+
+#: src/thunderbird_accounts/mail/views.py:437
+msgid ""
+"An error occurred while getting the DNS records. Please try again later."
+msgstr ""
+"Si è verificato un errore durante il recupero dei record DNS. Riprova più "
+"tardi."
+
+#: src/thunderbird_accounts/mail/views.py:468
+msgid "An error occurred while verifying the domain. Please try again later."
+msgstr ""
+"Si è verificato un errore durante la verifica del dominio. Riprova più "
+"tardi."
+
+#: src/thunderbird_accounts/mail/views.py:602
+msgid ""
+"An error occurred while removing the custom domain. Please try again later."
+msgstr ""
+"Si è verificato un errore durante la rimozione del dominio personalizzato. "
+"Riprova più tardi."
+
+#: src/thunderbird_accounts/authentication/templates/authentication/oidc_callback_success.html:8
+msgid "Logging you in"
+msgstr "Accesso in corso"
+
+#: src/thunderbird_accounts/authentication/templates/authentication/oidc_callback_success.html:12
+msgid "Continue to complete your login"
+msgstr "Continua per completare l’accesso"
+
+#: src/thunderbird_accounts/subscription/templates/close_window.html:4
+msgid "You may close this window."
+msgstr "Puoi chiudere questa finestra."
+
+#: src/thunderbird_accounts/subscription/templates/close_window.html:5
+msgid ""
+"…you’ll need to close the window manually because you do not have JavaScript"
+" enabled. Sorry!"
+msgstr ""
+"… devi chiudere la finestra manualmente perché JavaScript è disattivato. Ci "
+"dispiace!"
+
+#: src/thunderbird_accounts/authentication/templates/admin/login.html:17
+msgid "Log in with Thunderbird Accounts"
+msgstr "Accedi con Thunderbird Accounts"
+
+#: src/thunderbird_accounts/authentication/templates/admin/authentication/allowlistentry/import.html:6
+msgid "Allow List Entry Bulk Importer"
+msgstr ""
+"Importazione in blocco di voci nell’elenco degli indirizzi autorizzati"
+
+#: src/thunderbird_accounts/authentication/templates/admin/authentication/allowlistentry/import.html:9
+msgid "Enter allow list entries below."
+msgstr ""
+"Inserisci qui sotto le voci da aggiungere all’elenco degli indirizzi "
+"autorizzati."
+
+#: src/thunderbird_accounts/authentication/templates/admin/authentication/allowlistentry/import.html:9
+#, python-format
+msgid ""
+"Each line is one CSV row. Use %(email_example)s or %(discount_example)s."
+msgstr ""
+"Inserisci un record CSV per riga. Usa %(email_example)s oppure "
+"%(discount_example)s."
+
+#: src/thunderbird_accounts/authentication/templates/admin/authentication/allowlistentry/import.html:10
+msgid ""
+"Discount IDs are optional. Enter a full Paddle discount ID in the format "
+"dsc_ followed by 26 lowercase letters or numbers."
+msgstr ""
+"Gli ID sconto sono facoltativi. Inserisci un ID sconto Paddle completo nel "
+"formato dsc_ seguito da 26 caratteri, ciascuno dei quali deve essere una "
+"lettera minuscola o una cifra."
+
+#: src/thunderbird_accounts/authentication/templates/admin/authentication/allowlistentry/import.html:13
+msgid "Duplicates will be ignored and spaces around values will be removed."
+msgstr ""
+"I duplicati verranno ignorati e gli spazi all’inizio e alla fine di ogni "
+"valore verranno rimossi."
+
+#: src/thunderbird_accounts/authentication/views.py:167
+#, python-brace-format
+msgid "{email} has too many columns. Use email or email,discount_id."
+msgstr ""
+"La riga relativa a {email} contiene troppe colonne. Usa «email» o "
+"«email,discount_id»."
+
+#: src/thunderbird_accounts/authentication/views.py:173
+#, python-brace-format
+msgid "{email} is not a valid email address."
+msgstr "{email} non è un indirizzo email valido."
+
+#: src/thunderbird_accounts/authentication/views.py:178
+#, python-brace-format
+msgid ""
+"{discount_id} is not a valid discount ID. Enter a full Paddle discount ID in"
+" the format dsc_ followed by 26 lowercase letters or numbers."
+msgstr ""
+"{discount_id} non è un ID sconto valido. Inserisci un ID sconto Paddle "
+"completo nel formato dsc_ seguito da 26 caratteri, ciascuno dei quali deve "
+"essere una lettera minuscola o una cifra."
+
+#: src/thunderbird_accounts/authentication/views.py:185
+#, python-brace-format
+msgid "{email} already exists in the allow list."
+msgstr "{email} è già presente nell’elenco degli indirizzi autorizzati."
+
+#: src/thunderbird_accounts/authentication/views.py:195
+#, python-brace-format
+msgid "{email} could not be added to the allow list: {error}"
+msgstr ""
+"Impossibile aggiungere {email} all’elenco degli indirizzi autorizzati: "
+"{error}"
+
+#: src/thunderbird_accounts/authentication/views.py:203
+#, python-format
+msgid "Imported %(count)d email address to the allow list."
+msgid_plural "Imported %(count)d email addresses to the allow list."
+msgstr[0] ""
+"Importato %(count)d indirizzo email nell’elenco degli indirizzi autorizzati."
+msgstr[1] ""
+"Importati %(count)d indirizzi email nell’elenco degli indirizzi autorizzati."
+
+#: src/thunderbird_accounts/authentication/views.py:209
+msgid "Could not import any emails into the allow list."
+msgstr ""
+"Non è stato possibile importare alcun indirizzo email nell’elenco degli "
+"indirizzi autorizzati."
+
+#: src/thunderbird_accounts/authentication/admin/forms.py:33
+#, python-brace-format
+msgid ""
+"This is the primary Thundermail address. It must end with {domain} and be "
+"unique."
+msgstr ""
+"Questo è l’indirizzo Thundermail principale. Deve terminare con {domain} ed "
+"essere univoco."
+
+#: src/thunderbird_accounts/authentication/admin/forms.py:69
+#, python-brace-format
+msgid "Thundermail address must end with {domain}"
+msgstr "L’indirizzo Thundermail deve terminare con {domain}"
+
+#: src/thunderbird_accounts/authentication/admin/actions.py:435
+#, python-brace-format
+msgid "Encountered the following errors: {errors}"
+msgstr "Si sono verificati i seguenti errori: {errors}"
+
+#: src/thunderbird_accounts/authentication/admin/models.py:158
+#, python-brace-format
+msgid ""
+"The user was marked active here, but the change did not reach every system. "
+"Tell a developer: {error}"
+msgstr ""
+"Qui l’utente è stato contrassegnato come attivo, ma la modifica non è stata "
+"trasmessa a tutti i sistemi. Segnala questo errore a uno sviluppatore: "
+"{error}"
+
+#: src/thunderbird_accounts/authentication/admin/models.py:158
+#, python-brace-format
+msgid ""
+"The user was marked inactive here, but the change did not reach every "
+"system. Tell a developer: {error}"
+msgstr ""
+"Qui l’utente è stato contrassegnato come inattivo, ma la modifica non è "
+"stata trasmessa a tutti i sistemi. Segnala questo errore a uno sviluppatore:"
+" {error}"
+
+#: src/thunderbird_accounts/mail/admin/forms.py:10
+msgid "The * symbol is not allowed in an email address."
+msgstr "Il simbolo * non è consentito negli indirizzi email."
+
+#: src/thunderbird_accounts/mail/admin/forms.py:34
+#, python-brace-format
+msgid "The account name must use the {domain} domain."
+msgstr "Il nome dell’account deve usare il dominio {domain}."
+
+#: src/thunderbird_accounts/mail/admin/forms.py:66
+#, python-brace-format
+msgid "The primary email must use the {domain} domain."
+msgstr "L’indirizzo email principale deve usare il dominio {domain}."
+
+#: src/thunderbird_accounts/mail/admin/forms.py:69
+msgid "The primary email must match the account name."
+msgstr "L’indirizzo email principale deve corrispondere al nome dell’account."
+
+#: src/thunderbird_accounts/mail/templates/admin_stalwart_view.html:4
+msgid "Stalwart Principals"
+msgstr "Oggetti principal di Stalwart"
+
+#: src/thunderbird_accounts/mail/templates/admin_stalwart_view.html:5
+msgid "This is a read-only view of the data in Stalwart/Thundermail."
+msgstr "Questa vista mostra i dati di Stalwart/Thundermail in sola lettura."
+
+#: src/thunderbird_accounts/mail/templates/admin_stalwart_view.html:8
+#, python-format
+msgid "Displaying %(count)d principal object"
+msgid_plural "Displaying %(count)d principal objects"
+msgstr[0] "Visualizzato %(count)d oggetto principal"
+msgstr[1] "Visualizzati %(count)d oggetti principal"
+
+#: src/thunderbird_accounts/mail/templates/admin_stalwart_view.html:12
+msgid "ID"
+msgstr "ID"
+
+#: src/thunderbird_accounts/mail/templates/admin_stalwart_view.html:13
+msgid "Type"
+msgstr "Tipo"
+
+#: src/thunderbird_accounts/mail/templates/admin_stalwart_view.html:14
+msgid "Name"
+msgstr "Nome"
+
+#: src/thunderbird_accounts/mail/templates/admin_stalwart_view.html:15
+msgid "Description (Keycloak username for users)"
+msgstr "Descrizione (per gli utenti, il nome utente di Keycloak)"
+
+#: src/thunderbird_accounts/mail/templates/admin_stalwart_view.html:16
+msgid "Emails"
+msgstr "Indirizzi email"
+
+#: src/thunderbird_accounts/mail/templates/admin_stalwart_view.html:17
+msgid "Roles"
+msgstr "Ruoli"
+
+#: src/thunderbird_accounts/mail/templates/admin_stalwart_view.html:18
+msgid "Members"
+msgstr "Membri"
+
+#: src/thunderbird_accounts/mail/templates/admin_stalwart_view.html:19
+msgid "Used Quota / Quota (bytes)"
+msgstr "Spazio utilizzato / quota (byte)"
+
+#: src/thunderbird_accounts/mail/templates/admin_stalwart_view.html:45
+msgid ""
+"A principal is a general-purpose object in Stalwart. Principals differ by "
+"type, but share most of their fields."
+msgstr ""
+"In Stalwart un principal è un oggetto di uso generale. I diversi tipi di "
+"oggetti principal hanno in comune la maggior parte dei campi."
