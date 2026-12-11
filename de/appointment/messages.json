@@ -176,7 +176,6 @@
     "createNewAppointment": "Neuen Termin erstellen",
     "deleteAppointmentData": "Termin-Daten löschen",
     "discoverCaldavcalendars": "CalDAV-Kalender abfragen",
-    "displayInformation": "Anzeige-Informationen",
     "eventBooked": "Event gebucht!",
     "externalConnections": "Verbindungen",
     "frequentlyAskedQuestions": "Häufig gestellte Fragen",
@@ -582,7 +581,6 @@
     "shareMyLink": "Meinen Link teilen"
   },
   "placeholder": {
-    "biWeeklyCafeDates": "Zweiwöchentliche Café-Treffen …",
     "bookingNotesPlaceholder": "Füge alle Notizen hinzu, die du mit deiner Antwort möchtest",
     "emailAddress": "max.muster{'@'}beispiel.de",
     "firstAndLastName": "Vor- und Nachname",

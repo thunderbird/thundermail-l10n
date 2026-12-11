@@ -176,7 +176,6 @@
     "createNewAppointment": "新しい予定を作成",
     "deleteAppointmentData": "Appointment のデータを削除",
     "discoverCaldavcalendars": "CalDAV カレンダーを検索",
-    "displayInformation": "表示情報",
     "eventBooked": "予定を予約しました",
     "externalConnections": "接続",
     "frequentlyAskedQuestions": "よくある質問",
@@ -582,7 +581,6 @@
     "shareMyLink": "自分のリンクを共有"
   },
   "placeholder": {
-    "biWeeklyCafeDates": "隔週のカフェミーティング…",
     "bookingNotesPlaceholder": "返信に添えるメモを入力",
     "emailAddress": "taro.yamada{'@'}example.com",
     "firstAndLastName": "姓と名",

@@ -176,7 +176,6 @@
     "createNewAppointment": "Crea un nuovo appuntamento",
     "deleteAppointmentData": "Elimina i dati di Appointment",
     "discoverCaldavcalendars": "Cerca calendari CalDAV",
-    "displayInformation": "Informazioni visualizzate",
     "eventBooked": "Evento prenotato!",
     "externalConnections": "Connessioni",
     "frequentlyAskedQuestions": "Domande più frequenti",
@@ -582,7 +581,6 @@
     "shareMyLink": "Condividi il mio link"
   },
   "placeholder": {
-    "biWeeklyCafeDates": "Un caffè ogni due settimane…",
     "bookingNotesPlaceholder": "Aggiungi eventuali note da includere nella risposta",
     "emailAddress": "mario.rossi{'@'}example.com",
     "firstAndLastName": "Nome e cognome",

@@ -176,7 +176,6 @@
     "createNewAppointment": "Créer un rendez-vous",
     "deleteAppointmentData": "Supprimer les données d’Appointment",
     "discoverCaldavcalendars": "Rechercher des agendas CalDAV",
-    "displayInformation": "Informations affichées",
     "eventBooked": "Évènement réservé !",
     "externalConnections": "Connexions",
     "frequentlyAskedQuestions": "Questions fréquentes",
@@ -582,7 +581,6 @@
     "shareMyLink": "Partager mon lien"
   },
   "placeholder": {
-    "biWeeklyCafeDates": "Un café toutes les deux semaines…",
     "bookingNotesPlaceholder": "Ajoutez les notes que vous souhaitez joindre à votre réponse",
     "emailAddress": "camille.dupont{'@'}example.com",
     "firstAndLastName": "Prénom et nom",
