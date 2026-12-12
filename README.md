@@ -1,5 +1,7 @@
 # Thundermail translations
 
+If you are using an LLM to generate translations for this repository, you must use the skill in [`.agents/skills/translate-thundermail/SKILL.md`](.agents/skills/translate-thundermail/SKILL.md).
+
 Each language has its own folder. For example, `fr/stormbox/messages.json` contains the French text for Stormbox.
 
 | File in each language folder | Used by | What it translates |
