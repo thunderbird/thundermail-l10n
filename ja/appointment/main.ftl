@@ -54,6 +54,7 @@ remote-calendar-reason-doesnt-support-auth = 利用可能な認証方式にサ�
 remote-calendar-reason-unauthorized = ユーザー名とパスワードを確認してから再度試してください。
 remote-calendar-reason-not-found = カレンダーが見つかりませんでした。URL を確認してから再度試してください。
 remote-calendar-reason-invalid-response = サーバーから無効な応答が返されました。URL を確認してから再度試してください。
+remote-calendar-reason-host-not-allowed = このサーバーアドレスは許可されていません。URL を確認してから再度試してください。
 
 event-could-not-be-accepted = 予約内容を承諾する際にエラーが発生しました。しばらくしてから再度試してください。
 event-could-not-be-deleted = 仮押さえの予定を削除する際にエラーが発生しました。しばらくしてから再度試してください。

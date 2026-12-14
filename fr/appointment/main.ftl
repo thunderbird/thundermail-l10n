@@ -54,6 +54,7 @@ remote-calendar-reason-doesnt-support-auth = Le serveur ne prend en charge aucun
 remote-calendar-reason-unauthorized = Vérifiez votre nom d’utilisateur et votre mot de passe, puis réessayez.
 remote-calendar-reason-not-found = Agenda introuvable. Vérifiez l’URL, puis réessayez.
 remote-calendar-reason-invalid-response = Le serveur a renvoyé une réponse invalide. Vérifiez l’URL, puis réessayez.
+remote-calendar-reason-host-not-allowed = Cette adresse de serveur n’est pas autorisée. Vérifiez l’URL, puis réessayez.
 
 event-could-not-be-accepted = Une erreur est survenue lors de l’acceptation de la réservation. Veuillez réessayer plus tard.
 event-could-not-be-deleted = Une erreur est survenue lors de la suppression du rendez-vous provisoire. Veuillez réessayer plus tard.
