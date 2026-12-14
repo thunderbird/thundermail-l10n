@@ -13,7 +13,7 @@ mail-brand-logo = Appointment
 mail-brand-contact-form = formulaire de contact
 mail-brand-reply-hint = Des questions ? Thunderbird est là pour vous aider. Contactez-nous via le { $contact_form_link }.
 
-mail-brand-footer = Thunderbird fait partie de { $mzla_link }, une filiale détenue à 100 % par l’organisme à but non lucratif Mozilla.org.
+mail-brand-footer = Thunderbird Technologies Corporation. Fait partie de la famille Mozilla.
 mail-brand-footer-privacy = Politique de confidentialité
 mail-brand-footer-legal = Mentions légales
 mail-brand-footer-participation = Directives relatives à la participation

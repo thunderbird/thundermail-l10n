@@ -51,6 +51,7 @@ remote-calendar-reason-doesnt-support-auth = Il server non supporta nessuno dei 
 remote-calendar-reason-unauthorized = Controllare il nome utente e la password, quindi riprovare.
 remote-calendar-reason-not-found = Calendario non trovato. Controllare l’URL e riprovare.
 remote-calendar-reason-invalid-response = Il server ha restituito una risposta non valida. Controllare l’URL e riprovare.
+remote-calendar-reason-host-not-allowed = Indirizzo del server non consentito. Controllare l’URL e riprovare.
 
 event-could-not-be-accepted = Si è verificato un errore durante la conferma dei dettagli della prenotazione. Riprovare più tardi.
 event-could-not-be-deleted = Si è verificato un errore durante la rimozione dell’evento provvisorio. Riprovare più tardi.

@@ -12,7 +12,7 @@ mail-brand-logo = Appointment
 mail-brand-contact-form = お問い合わせフォーム
 mail-brand-reply-hint = ご不明な点がありましたら、{ $contact_form_link }からご連絡ください。Thunderbird がサポートします。
 
-mail-brand-footer = Thunderbird は、非営利団体 Mozilla.org の完全子会社である { $mzla_link } の一部です。
+mail-brand-footer = Thunderbird Technologies Corporation は、Mozilla ファミリーの一員であることを誇りに思います。
 mail-brand-footer-privacy = プライバシーポリシー
 mail-brand-footer-legal = 法的情報
 mail-brand-footer-participation = 参加ガイドライン
